@@ -17,3 +17,26 @@ The "osu!" and "ppy" branding is protected by trademark and is not covered by th
 ```
 dotnet pack typebeat.Game.Resources/typebeat.Game.Resources.csproj -c Release -p:Version=<yyyy.Mdd.r> -o artifacts
 ```
+
+## Publishing to nuget.org
+
+Publishing is done by GitHub Actions (`.github/workflows/deploy.yml`) with nuget.org
+[Trusted Publishing](https://learn.microsoft.com/en-gb/nuget/nuget-org/trusted-publishing), so no
+nuget.org API key is stored anywhere. Push a tag named for the version and the workflow packs and
+publishes it:
+
+```
+git tag 2026.1025.0
+git push origin 2026.1025.0
+```
+
+Then bump `typebeat.Game.Resources` in the game's `typebeat.Game/typebeat.Game.csproj` to that version.
+
+One-time setup this relies on:
+
+- On nuget.org (signed in as the package owner): username menu, Trusted Publishing, add a policy with
+  Repository Owner `Sparpp`, Repository `typebeat-assets`, Workflow File `deploy.yml`, Environment
+  `production`.
+- On GitHub, in this repository's settings: an environment named `production` (add required reviewers
+  to it if every release should wait for approval), and an Actions secret `NUGET_USER` holding the
+  nuget.org profile name (not the email address) of the package owner.
