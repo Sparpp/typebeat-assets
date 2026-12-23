@@ -8,7 +8,9 @@ This is a modified fork of [ppy/osu-resources](https://github.com/ppy/osu-resour
 
 All original resources are copyright (c) ppy Pty Ltd, licensed under [CC-BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode); see [the licence file](LICENCE.md). This fork is likewise non-commercial and retains that licence.
 
-Some fonts have separate licencing; check their local licence files before distributing them.
+Some fonts have separate licencing; check their local licence files before distributing them. The fonts in
+`Fonts/Torus`, `Fonts/Torus-Alternate` and `Fonts/Venera` are rendered from Sora and Michroma (SIL Open Font
+License 1.1) by `tools/open-fonts/make_fonts.py`; they keep the old names because the game loads them by those paths.
 
 The "osu!" and "ppy" branding is protected by trademark and is not covered by the licence.
 
