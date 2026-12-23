@@ -12,6 +12,10 @@ Some fonts have separate licencing; check their local licence files before distr
 `Fonts/Torus`, `Fonts/Torus-Alternate` and `Fonts/Venera` are rendered from Sora and Michroma (SIL Open Font
 License 1.1) by `tools/open-fonts/make_fonts.py`; they keep the old names because the game loads them by those paths.
 
+The icons listed in `typebeat.Game.Resources/Textures/LICENCE-ICONS.txt` come from open icon sets (MIT, ISC and Apache 2.0);
+that file has their sources and licences. The digits in `Textures/Gameplay/Fonts` are drawn from Michroma (SIL Open Font
+License 1.1).
+
 The "osu!" and "ppy" branding is protected by trademark and is not covered by the licence.
 
 ## Building the package
