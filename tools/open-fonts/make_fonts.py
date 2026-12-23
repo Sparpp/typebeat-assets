@@ -7,13 +7,14 @@ white with the glyph in the alpha channel, 100 px to the em.
 The files keep the folder and file names the game already loads (Fonts/Torus, Fonts/Torus-Alternate,
 Fonts/Venera), so no game code changes. Each replacement is sized so its capitals are as tall as the
 font it replaces and sits on the same baseline, and it carries the same character set (charsets.json),
-so text keeps its size and position on screen.
+so text keeps its size and position on screen. Sora's weights are the ones whose upright strokes are as
+thick as the font replaced, and the space is as wide as that font's.
 
-    Torus, Torus-Alternate  ->  Sora (variable, weights 250 / 400 / 600 / 750)
+    Torus, Torus-Alternate  ->  Sora (variable weight)
     Venera                  ->  Michroma (one weight; Bold and Black are thickened with an outline;
                                  lowercase letters draw as capitals, as Venera's did)
 
-Needs Pillow built with libraqm (for kerning) and fontTools.
+Needs Pillow and fontTools.
 
     python3 make_fonts.py <path to typebeat.Game.Resources/Fonts>
 """
@@ -25,7 +26,8 @@ import struct
 import sys
 
 from fontTools.ttLib import TTFont
-from PIL import Image, ImageDraw, ImageFont, features
+from fontTools.varLib import instancer
+from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
@@ -38,36 +40,74 @@ SPACING = 4
 SORA = os.path.join(SRC, "Sora-Variable.ttf")
 MICHROMA = os.path.join(SRC, "Michroma-Regular.ttf")
 
-# (folder, file name, extension, source, weight, outline in px at 1x, cap height, baseline, capitals only)
+# (folder, file name, extension, source, weight, outline in px at 1x, cap height, baseline, width of a space, capitals only)
 TARGETS = [
-    ("Torus", "Torus-Light", "bin", SORA, 250, 0, 56, 84, False),
-    ("Torus", "Torus-Regular", "bin", SORA, 400, 0, 56, 84, False),
-    ("Torus", "Torus-SemiBold", "bin", SORA, 600, 0, 56, 84, False),
-    ("Torus", "Torus-Bold", "bin", SORA, 750, 0, 56, 84, False),
-    ("Torus-Alternate", "Torus-Alternate-Light", "fnt", SORA, 250, 0, 56, 84, False),
-    ("Torus-Alternate", "Torus-Alternate-Regular", "fnt", SORA, 400, 0, 56, 84, False),
-    ("Torus-Alternate", "Torus-Alternate-SemiBold", "fnt", SORA, 600, 0, 56, 84, False),
-    ("Torus-Alternate", "Torus-Alternate-Bold", "fnt", SORA, 750, 0, 56, 84, False),
-    ("Venera", "Venera-Light", "bin", MICHROMA, None, 0, 69, 75, True),
-    ("Venera", "Venera-Bold", "bin", MICHROMA, None, 1.25, 69, 75, True),
-    ("Venera", "Venera-Black", "bin", MICHROMA, None, 3.0, 69, 75, True),
+    ("Torus", "Torus-Light", "bin", SORA, 220, 0, 56, 84, 24, False),
+    ("Torus", "Torus-Regular", "bin", SORA, 374, 0, 56, 84, 23, False),
+    ("Torus", "Torus-SemiBold", "bin", SORA, 552, 0, 56, 84, 22, False),
+    ("Torus", "Torus-Bold", "bin", SORA, 746, 0, 56, 84, 20, False),
+    ("Torus-Alternate", "Torus-Alternate-Light", "fnt", SORA, 209, 0, 56, 84, 24, False),
+    ("Torus-Alternate", "Torus-Alternate-Regular", "fnt", SORA, 368, 0, 56, 84, 23, False),
+    ("Torus-Alternate", "Torus-Alternate-SemiBold", "fnt", SORA, 544, 0, 56, 84, 22, False),
+    ("Torus-Alternate", "Torus-Alternate-Bold", "fnt", SORA, 725, 0, 56, 84, 20, False),
+    ("Venera", "Venera-Light", "bin", MICHROMA, None, 0, 69, 75, 33, True),
+    ("Venera", "Venera-Bold", "bin", MICHROMA, None, 1.25, 69, 75, 31, True),
+    ("Venera", "Venera-Black", "bin", MICHROMA, None, 3.0, 69, 75, 30, True),
 ]
 
 
 def load(source, weight, size):
-    font = ImageFont.truetype(source, size, layout_engine=ImageFont.Layout.RAQM)
+    font = ImageFont.truetype(source, size, layout_engine=ImageFont.Layout.BASIC)
     if weight is not None:
         font.set_variation_by_axes([weight])
     return font
 
 
-def make(fonts_dir, charsets, folder, name, ext, source, weight, outline, cap, base, caps_only):
+def pair_kerning(font):
+    """The kerning of a font (at one weight) between two glyphs, in font units: its GPOS "kern" feature, or its kern table."""
+    if "GPOS" not in font:
+        tables = [t.kernTable for t in font["kern"].kernTables] if "kern" in font else []
+        return lambda a, b: next((t[a, b] for t in tables if (a, b) in t), 0)
+
+    gpos = font["GPOS"].table
+    scripts = {s.ScriptTag: s.Script for s in gpos.ScriptList.ScriptRecord}
+    language = (scripts.get("latn") or scripts["DFLT"]).DefaultLangSys
+    features = [gpos.FeatureList.FeatureRecord[i] for i in language.FeatureIndex]
+    lookups = sorted({i for f in features if f.FeatureTag == "kern" for i in f.Feature.LookupListIndex})
+    lookups = [[getattr(t, "ExtSubTable", t) for t in gpos.LookupList.Lookup[i].SubTable] for i in lookups]
+    covered = {id(t): set(t.Coverage.glyphs) for tables in lookups for t in tables}
+
+    def value(a, b):
+        total = 0
+        for tables in lookups:
+            for t in tables:  # in each lookup, the first table that covers the pair decides
+                if t.LookupType != 2 or a not in covered[id(t)]:
+                    continue
+                if t.Format == 1:
+                    pairs = t.PairSet[t.Coverage.glyphs.index(a)].PairValueRecord
+                    record = next((p for p in pairs if p.SecondGlyph == b), None)
+                    if record is None:
+                        continue
+                else:
+                    record = t.Class1Record[t.ClassDef1.classDefs.get(a, 0)].Class2Record[t.ClassDef2.classDefs.get(b, 0)]
+                total += getattr(record.Value1, "XAdvance", 0) if record.Value1 else 0
+                break
+        return total
+
+    return value
+
+
+def make(fonts_dir, charsets, folder, name, ext, source, weight, outline, cap, base, space, caps_only):
     probe = load(source, weight, EM * SUPERSAMPLE)
     _, top, _, bottom = probe.getbbox("H", anchor="ls")
     size = round(EM * SUPERSAMPLE * cap * SUPERSAMPLE / (bottom - top))
     font = load(source, weight, size)
     stroke = round(outline * SUPERSAMPLE)
-    cmap = TTFont(source).getBestCmap()
+    outlines = TTFont(source)
+    if weight is not None:
+        outlines = instancer.instantiateVariableFont(outlines, {"wght": weight})
+    cmap = outlines.getBestCmap()
+    scale = size / outlines["head"].unitsPerEm / SUPERSAMPLE  # font units to pixels at 1x
 
     def drawn(ch):
         if caps_only and ch.islower() and len(ch.upper()) == 1:
@@ -79,9 +119,9 @@ def make(fonts_dir, charsets, folder, name, ext, source, weight, outline, cap, b
         ch = drawn(chr(cid))
         if cid != 32 and ord(ch) not in cmap:
             continue  # left to the fallback fonts, as before for anything Torus lacked
-        advance = round((font.getlength(ch) + 2 * stroke) / SUPERSAMPLE)
+        advance = round(outlines["hmtx"][cmap[ord(ch)]][0] * scale + 2 * stroke / SUPERSAMPLE)
         if ch.isspace():
-            glyphs.append(dict(id=cid, img=None, xo=0, yo=0, xa=advance))
+            glyphs.append(dict(id=cid, img=None, xo=0, yo=0, xa=space))
             continue
         l, t, r, b = font.getbbox(ch, anchor="ls", stroke_width=stroke)
         x0, x1 = math.floor(l / SUPERSAMPLE), math.ceil(r / SUPERSAMPLE)
@@ -112,13 +152,14 @@ def make(fonts_dir, charsets, folder, name, ext, source, weight, outline, cap, b
         g.update(x=x, y=y, w=w, h=h, page=len(pages) - 1)
         x, shelf = x + w + SPACING, max(shelf, h)
 
-    # kerning between every pair of characters kept, as the shaper applies it
+    # kerning between every pair of characters kept
     ids = [g["id"] for g in glyphs if not chr(g["id"]).isspace()]
-    single = {cid: font.getlength(drawn(chr(cid))) for cid in ids}
+    names = {cid: cmap[ord(drawn(chr(cid)))] for cid in ids}
+    kern = pair_kerning(outlines)
     kerning = []
     for a in ids:
         for b in ids:
-            k = round((font.getlength(drawn(chr(a)) + drawn(chr(b))) - single[a] - single[b]) / SUPERSAMPLE)
+            k = round(kern(names[a], names[b]) * scale)
             if k:
                 kerning.append((a, b, k))
 
@@ -148,8 +189,6 @@ def make(fonts_dir, charsets, folder, name, ext, source, weight, outline, cap, b
 
 
 def main():
-    if not features.check("raqm"):
-        sys.exit("Pillow needs libraqm for kerning.")
     fonts_dir = sys.argv[1]
     with open(os.path.join(HERE, "charsets.json")) as f:
         charsets = json.load(f)
