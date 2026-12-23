@@ -53,6 +53,7 @@ Meteor Icons
 MingCute Icon
   Icons/clock.png: clock-3-line
   Icons/Mods/mod-no-fail.png: angel-line (changed: the mouth was removed and the eyes became X shapes)
+  Online/avatar-guest.png: user-3-fill (changed: placed on a dark tile)
 
 Myna UI Icons
   Icons/Mods/mod-autopilot.png: plane
@@ -69,6 +70,7 @@ Tabler Icons
   Icons/BeatmapDetails/mod-icon.png: hexagon-filled (changed: turned on its side and stretched)
   Icons/Mods/mod-double-time.png: circle-chevrons-right
   Icons/Mods/mod-hard-rock.png: hand-rock
+  Online/not-found.png: mood-confuzed
 
 --------------------------------------------------------------------------------
 Huge Icons
