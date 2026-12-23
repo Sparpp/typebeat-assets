@@ -65,6 +65,7 @@ Phosphor
   Icons/Mods/mod-wind-down.png: wind-bold
 
 Tabler Icons
+  Icons/LeftCircle.png: circle-chevron-left
   Icons/input.png: keyboard (changed: a short wire was added on top)
   Icons/BeatmapDetails/mod-icon-extender.png: label-important-filled (changed: enlarged and stretched)
   Icons/BeatmapDetails/mod-icon.png: hexagon-filled (changed: turned on its side and stretched)
