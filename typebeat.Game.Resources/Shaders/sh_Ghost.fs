@@ -11,69 +11,61 @@ layout(location = 2) in highp vec2 v_TexCoord;
 
 layout(std140, set = 0, binding = 0) uniform m_GhostParameters
 {
-    highp float g_Time;
+    mediump float time;
 };
 
 layout(location = 0) out vec4 o_Colour;
 
-const float pi = 3.14159265359;
+const highp float GHOST_PI = 3.14159265;
+const highp float CORNER_RADIUS = 0.0625;
 
-highp float distanceToBox(in vec2 pos, in vec2 size)
+// Coverage from a signed distance in drawn units (positive on the filled side).
+highp float coverage(highp float d)
 {
-    vec2 d = abs(pos) - size;
-    return length(max(d, 0.0)) + min(max(d.x, d.y), 0.0);
+    if (v_BlendRange.x <= 0.0)
+        return step(0.0, d);
+
+    return clamp(d / v_BlendRange.x, 0.0, 1.0);
 }
 
-highp float easeInCirc(in float x) {
-    return 1.0 - sqrt(1.0 - x * x);
+// Coverage of an edge from an implicit value f (positive on the filled side)
+// and its gradient, both in texture units. Converted to drawn units first.
+highp float edgeAlpha(highp float f, highp vec2 grad, highp vec2 size)
+{
+    return coverage(f / max(length(grad / size), 1e-6));
 }
-
-highp float mainBody(in vec2 pos) {
-    highp float topCircle = distance(pos, vec2(0.5, 0.375)) - 0.375;
-
-    highp float box = distanceToBox(pos - vec2(0.5, 0.75), vec2(0.375, 0.375));
-
-    return min(topCircle, box);
-}
-
-highp float eyes(in vec2 pos) {
-    const vec2 eye_position = vec2(0.125, 0.375);
-
-    return distance(vec2(abs(pos.x - 0.5), pos.y), eye_position) - 0.0625;
-}
-
-highp float zigzag(in vec2 pos) {
-    const int num_spikes = 4;
-    const float scale = pi * 2 * num_spikes;
-    const float corner_radius = 0.0625;
-
-    highp float strength = sin(pos.x * pi);
-
-    highp float threshold = 0.875 + (cos((pos.x - g_Time) * scale) * 0.5 + 0.5) * 0.125 * strength;
-
-    highp float distanceToEdge = 0.375 - abs(pos.x - 0.5);
-
-    if (distanceToEdge < corner_radius) {
-        threshold -= easeInCirc(1.0 - distanceToEdge / corner_radius) * corner_radius;
-    }
-
-    return pos.y - threshold;
-}
-
 
 void main(void)
 {
-    highp float blendRange = v_BlendRange.x / v_TexRect.z;
+    highp vec2 size = max(v_TexRect.zw - v_TexRect.xy, vec2(1e-6));
+    highp vec2 uv = v_TexCoord;
+    highp float ax = abs(uv.x - 0.5);
 
-    vec2 pos = v_TexCoord;
+    // Dome and straight sides: a circle stretched downwards.
+    highp vec2 o = vec2(uv.x - 0.5, min(uv.y - 0.375, 0.0));
+    highp float ol = max(length(o), 1e-6);
+    highp float body = edgeAlpha(0.375 - ol, o / ol, size);
 
-    highp float dst = mainBody(pos);
-    dst = max(dst, -eyes(pos));
-    dst = max(dst, zigzag(pos));
+    // Wavy bottom.
+    highp float phase = 8.0 * GHOST_PI * (uv.x - 0.5 - time);
+    highp float wave = 0.875 + 0.125 * sin(GHOST_PI * uv.x) * (0.5 + 0.5 * cos(phase));
 
-    highp float alpha = blendRange.x == 0.0 ? float(dst < 0.0) : (clamp(-dst, 0.0, blendRange.x) / blendRange.x);
+    // Rounded bottom corners: circular lift above the wave, by distance in from the side.
+    highp float s = clamp(0.375 - ax, 0.0, CORNER_RADIUS);
+    highp float k = CORNER_RADIUS - s;
+    highp float lift = CORNER_RADIUS - sqrt(max(CORNER_RADIUS * CORNER_RADIUS - k * k, 0.0));
 
-    o_Colour = getRoundedColor(vec4(vec3(1.0), alpha), vec2(0.0));
+    // Bottom softness is measured straight up, in drawn units.
+    highp float bottom = coverage((wave - lift - uv.y) * size.y);
+
+    // Eyes, using the nearer one.
+    highp vec2 e = vec2(ax - 0.125, uv.y - 0.375);
+    highp float el = max(length(e), 1e-6);
+    highp float eyes = edgeAlpha(el - 0.0625, e / el, size);
+
+    lowp float alpha = min(min(body, bottom), eyes);
+
+    o_Colour = getRoundedColor(vec4(vec3(1.0), alpha), mix(v_TexRect.xy, v_TexRect.zw, v_TexCoord));
 }
 
 #endif

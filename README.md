@@ -16,6 +16,8 @@ The icons listed in `typebeat.Game.Resources/Textures/LICENCE-ICONS.txt` come fr
 that file has their sources and licences. The digits in `Textures/Gameplay/Fonts` are drawn from Michroma (SIL Open Font
 License 1.1).
 
+The shaders in `typebeat.Game.Resources/Shaders` were written for type!beat and are not osu!'s.
+
 The "osu!" and "ppy" branding is protected by trademark and is not covered by the licence.
 
 ## Building the package
