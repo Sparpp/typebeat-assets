@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} ditambah</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Carta sudah sama seperti dalam v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Audio v{0} bukan audio yang dimiliki map ini sekarang, jadi masa mungkin tidak sesuai</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>latar belakang</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Perubahan: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>Perubahan: 1</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Banding</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>ditambah</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} tiada kesukaran ini</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>dibuang</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Perubahan anda telah dimasukkan, tetapi ID dalam talian map tidak dapat dikekalkan. Sebelum menghantar, kembali ke versi itu sekali lagi dan buat semula perubahan anda.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>muat naik pertama</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>fon</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Kesukaran ini: meletakkan carta v{0} dalam editor, sebagai satu perubahan yang boleh dibuat asal. Butiran lagu dan fail kekal seperti sedia ada.
+Seluruh set: menggantikan salinan setempat anda dengan v{0}.
+Tiada apa-apa berubah dalam talian sehingga anda menghantar.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>v{0} tidak dapat dimuatkan, jadi tiada apa-apa diubah</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Map ini tidak boleh kembali sekarang, jadi tiada apa-apa diubah</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Kembali ke v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Sejarah versi tidak dapat dimuatkan</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Mencari kesukaran ini dalam v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Sejarah versi...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Tiada perubahan pada map</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Tiada versi terdahulu untuk dibandingkan</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Telah kembali ke v{0}, tetapi ID dalam talian tidak dapat dikekalkan. Kembali kepadanya sekali lagi sebelum menghantar.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>lain-lain</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} dibuang</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Ini menggantikan salinan setempat anda dengan v{0}. Perubahan yang belum pernah dihantar akan hilang. Tiada apa-apa berubah dalam talian sehingga anda menghantar.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Kesukaran ini</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Kesukaran ini juga</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Sejarah versi</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Tiada sejarah versi untuk map ini</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>vokal</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Seluruh set</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Anda</value>
+  </data>
+</root>

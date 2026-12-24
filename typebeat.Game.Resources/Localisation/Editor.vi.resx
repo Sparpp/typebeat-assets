@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,97 +7,136 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Trình chỉnh sửa beatmap</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Hoàn tất chỉnh sửa và nhập thay đổi</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Độ mờ phổ âm thanh</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Thêm dấu trang</value>
   </data>
-  <data name="show_storyboard" xml:space="preserve">
-    <value>Hiển thị storyboard</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Tự động lưu</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Hiện các mốc đánh dấu trúng</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmap đang được gắn ngoài</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Tự động di chuyển con trỏ sau khi đặt nốt</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Chưa có gì để chơi: hãy thêm một dòng lời trước khi thử gameplay</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Thời gian</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Đặt mốc thời gian hiện tại làm điểm xem trước</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Di chuyển các đối tượng đã đặt khi thay đổi thời gian</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Cho việc chỉnh sửa (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>Cho tính tương thích (.osz)</value>
-  </data>
-  <data name="export_guest_difficulty" xml:space="preserve">
-    <value>Độ khó khách mời (.osu)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Tạo độ khó mới</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Dấu trang</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
-    <value>Thay đổi độ khó</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Xóa độ khó</value>
-  </data>
-  <data name="edit_externally" xml:space="preserve">
-    <value>Sửa ở bên ngoài</value>
-  </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Gửi beatmap</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>thiết lập</value>
+    <value>Đổi độ khó</value>
   </data>
   <data name="compose_screen" xml:space="preserve">
     <value>soạn</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>thiết kế</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Tạo độ khó mới</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>timing</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Xóa độ khó...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>xác minh</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Chỉnh sửa bên ngoài...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Xuất thất bại!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Để chỉnh sửa (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Đang dọn dẹp...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Đang xuất để chỉnh sửa...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Mọi thay đổi trong thư mục đã xuất sẽ được nhập vào game, gồm cả tệp thêm, sửa và xóa</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Không phân tích được liên kết trình chỉnh sửa</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Nhập thất bại!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Phải ở trong chế độ chỉnh sửa để xử lý liên kết trình chỉnh sửa</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Mở thư mục</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Chơi từ đầu bản nhạc</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
-    <value>Tốc độ phát lại</value>
+    <value>Tốc độ phát</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Thử!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Xóa dấu trang gần nhất</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Đặt lại dấu trang...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Đặt lại về 100%</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (căn lưới)</value>
   </data>
   <data name="rotation_unsnapped" xml:space="preserve">
     <value>{0:0}°</value>
   </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (đã snap)</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Ruleset này chưa hỗ trợ lưu, xin lỗi bạn!</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Giới hạn làm tròn khoảng cách đến thời điểm hiện tại</value>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Tua lùi</value>
   </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Thu gọn các thanh bên khi không di chuột vào</value>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Tua tới</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Phải ở chế độ chỉnh sửa để xử lý các liên kết của trình chỉnh sửa</value>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Tua đến đối tượng cuối / cuối bản nhạc</value>
   </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Không thể phân tích liên kết của trình chỉnh sửa</value>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Tua đến dấu trang kế tiếp</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Tua đến điểm timing kế tiếp</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Tua đến dấu trang trước</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Tua đến điểm timing trước</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Tua đến đối tượng đầu / đầu bản nhạc</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Chọn</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Đặt điểm xem trước tại thời điểm hiện tại</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>thiết lập</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Hiện storyboard</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Đăng beatmap...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Thử!</value>
   </data>
   <data name="timeline" xml:space="preserve">
     <value>Dòng thời gian</value>
@@ -151,43 +144,52 @@
   <data name="timeline_show_timing_changes" xml:space="preserve">
     <value>Hiện thay đổi timing</value>
   </data>
-  <data name="Finish editing and import changes" xml:space="preserve">
-    <value>Hoàn thành chỉnh sửa và xuất thay đổi</value>
+  <data name="timing" xml:space="preserve">
+    <value>Timing</value>
   </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Hiển thị các điểm ngắt</value>
+  <data name="timing_screen" xml:space="preserve">
+    <value>timing</value>
   </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Hiện dấu tích</value>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu bổ sung thành tự động</value>
   </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Các dấu trang</value>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu bổ sung thành drum</value>
   </data>
-  <data name="add_bookmark" xml:space="preserve">
-    <value>Thêm dấu trang</value>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu bổ sung thành normal</value>
   </data>
-  <data name="remove_closest_bookmark" xml:space="preserve">
-    <value>Xoá dấu trang gần nhất</value>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu bổ sung thành soft</value>
   </data>
-  <data name="seek_to_previous_bookmark" xml:space="preserve">
-    <value>Chuyển về dấu trang trước</value>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Bật/tắt âm clap</value>
   </data>
-  <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Chuyển sang dấu trang tiếp theo</value>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Bật/tắt âm finish</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Đặt lại dấu trang</value>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Bật/tắt combo mới</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Mở trang thông tin beatmap</value>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu normal thành tự động</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Mở trang thảo luận beatmap</value>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu normal thành drum</value>
   </data>
-  <data name="check_current_difficulty" xml:space="preserve">
-    <value>Độ khó hiện tại</value>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu normal thành normal</value>
   </data>
-  <data name="check_entire_beatmap_set" xml:space="preserve">
-    <value>Cả bộ beatmap</value>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Đặt ngân hàng mẫu normal thành soft</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Bật/tắt tạm dừng</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Bật/tắt âm whistle</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Độ mờ dạng sóng</value>
   </data>
 </root>

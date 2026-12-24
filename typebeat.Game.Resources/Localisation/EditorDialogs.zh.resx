@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,51 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>要创建一个空白难度吗？</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>所有书签</value>
   </data>
-  <data name="create_new" xml:space="preserve">
-    <value>是，从头开始！</value>
+  <data name="continue_editing" xml:space="preserve">
+    <value>哎呀，继续编辑</value>
   </data>
   <data name="create_copy" xml:space="preserve">
-    <value>否，创建当前难度的副本</value>
+    <value>不，创建此难度的完全副本</value>
   </data>
-  <data name="keep_editing" xml:space="preserve">
-    <value>我改主意了，继续编辑这个难度</value>
+  <data name="create_new" xml:space="preserve">
+    <value>好，从头开始！</value>
   </data>
-  <data name="save_dialog_header" xml:space="preserve">
-    <value>要保存这些更改吗？</value>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>难度“{0}”，含 {1} 个物件</value>
   </data>
-  <data name="save" xml:space="preserve">
-    <value>是，保存我的作品！</value>
+  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
+    <value>丢弃所有未保存的更改？此操作无法撤销</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>需要重新加载编辑器才能应用此更改。谱面将被保存</value>
   </data>
   <data name="forget_all_changes" xml:space="preserve">
     <value>放弃所有更改</value>
   </data>
-  <data name="continue_editing" xml:space="preserve">
-    <value>否，继续编辑</value>
+  <data name="keep_editing" xml:space="preserve">
+    <value>我改主意了，继续编辑此难度</value>
   </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>必须重新载入编辑器才能应用此更改，谱面将会保存。</value>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>要创建空白难度吗？</value>
   </data>
-  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>确定放弃所有未保存的更改？此操作无法撤销。</value>
+  <data name="save" xml:space="preserve">
+    <value>保存我的杰作！</value>
+  </data>
+  <data name="save_dialog_header" xml:space="preserve">
+    <value>要保存更改吗？</value>
   </data>
   <data name="save_required_dialog_header" xml:space="preserve">
-    <value>执行此操作时将保存当前谱面。</value>
+    <value>需要保存谱面才能继续此操作</value>
   </data>
   <data name="sounds_good" xml:space="preserve">
-    <value>没问题，继续！</value>
+    <value>听着不错，走吧！</value>
   </data>
-  <data name="delete_difficulty_details" xml:space="preserve">
-    <value>难度“{0}”，物件数 {1}</value>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>这将覆盖所有其他难度的艺术家、标题、来源和标签。此操作无法撤销</value>
   </data>
-  <data name="all_bookmarks" xml:space="preserve">
-    <value>所有书签</value>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>选择要从此难度同步到所有其他难度的时间点属性。此操作无法撤销</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>同步时间点属性？</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>书签</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>预览点</value>
   </data>
 </root>

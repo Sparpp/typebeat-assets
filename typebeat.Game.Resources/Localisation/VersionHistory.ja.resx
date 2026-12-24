@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0}を追加</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>譜面はv{0}と同じです</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>音声</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>v{0}の音声は現在のマップの音声と異なるため、タイミングが合わない場合があります</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>変更: {0}件</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>変更: 1件</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0}にはこの難易度がありません</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>変更は反映されましたが、マップのオンラインIDを保持できませんでした。投稿する前に、もう一度そのバージョンに戻して変更をやり直してください。</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>初回アップロード</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>フォント</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>この難易度: v{0}の譜面をエディターに読み込みます。元に戻せる1回の変更として扱われます。曲の詳細とファイルはそのままです。
+セット全体: ローカルのコピーをv{0}に置き換えます。
+投稿するまでオンラインは変更されません。</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>v{0}を読み込めなかったため、何も変更されていません</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>このマップは現在戻せないため、何も変更されていません</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>v{0}に戻す</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>バージョン履歴を読み込めませんでした</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>v{0}でこの難易度を検索中...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>バージョン履歴...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>マップに変更はありません</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>比較できる以前のバージョンがありません</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>v{0}に戻しましたが、オンラインIDを保持できませんでした。投稿する前に、もう一度戻してください。</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0}を削除</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>ローカルのコピーがv{0}に置き換わります。投稿していない変更は失われます。投稿するまでオンラインは変更されません。</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>この難易度</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>それでもこの難易度</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>バージョン履歴</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>このマップにはバージョン履歴がありません</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>動画</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>ボーカル</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>セット全体</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>あなた</value>
+  </data>
+</root>

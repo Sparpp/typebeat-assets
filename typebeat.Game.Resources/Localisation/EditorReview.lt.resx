@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} jau atnaujinamas</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Atšaukti</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Tavo pakeitimai pradėti nuo v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Tavo pakeitimai pradėti nuo senesnės versijos</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Tęsti</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Nepavyko konvertuoti tavo pakeitimų</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Konvertuoti vietinius pakeitimus į pastabas</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Tavo pakeitimai pradėti nuo senesnės šio mapo versijos, todėl konvertuojant pastabomis bus pažymėta ir tai, ką maperis pakeitė nuo tada, tarsi tai reikėtų atšaukti. Vis tiek konvertuoti?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Šio tipo mapo konvertuoti negalima</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>Jau pažymėta pakeitimų: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>Jau pažymėtas 1 pakeitimas</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>pasiektas maks. pastabų limitas, praleista pakeitimų: {0}</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>pasiektas maks. pastabų limitas, praleistas 1 pakeitimas</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>Iš tavo pakeitimų sukurta pastabų: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>Iš tavo pakeitimų sukurta 1 pastaba</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Konvertuojami tavo vietiniai pakeitimai...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Ištrinti mano peržiūrą</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Ištrinti peržiūrą: {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Ištrinti tavo peržiūrą?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Ištrinti</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Šis sudėtingumas nebėra mapo dalis</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Peržiūrėti galima tik įkeltus sudėtingumus</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Atmesti pakeitimus</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Perrašyti tavo kopiją serverio mapu? Tavo pakeitimai bus prarasti</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Pašalinta pastabų: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Pašalinta 1 pastaba</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Ankstesnės versijos ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Gaunamas mapas...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Gaunamas mapas ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>Pastabų: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 pastaba</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Pastaba atnaujinta</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Pažymėta kaip ištaisyta</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Pastaba perkelta. Pateik peržiūrą, kad ją išsiųstum dar kartą</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Pastaba atidaryta iš naujo</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Pastaba atsiimta</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Pažymėta kaip netaisoma</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Tavo neišsaugoti pakeitimai paliekami</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Atkurti neišsaugoti pakeitimai</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Atkurti neišsaugoti pakeitimai, bet šis sudėtingumas nuo to laiko pasikeitė, todėl patikrink juos prieš išsaugodamas</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Paslėpta ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Slėpti</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Įkeliamos peržiūros...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Tavo vietinis mapas skiriasi nuo serverio mapo</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Konvertuojant mapas buvo atnaujintas, bandyk dar kartą</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Peržiūra turi būti atliekama originaliame mape</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Įkelta naujesnė šio mapo versija</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Tokios peržiūros ar pastabos nebėra</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Peržiūrų dar nėra</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Šio mapo dabar peržiūrėti negalima</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Visi tavo pakeitimai jau pažymėti</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nėra ką konvertuoti, tavo vietinis mapas atitinka serverio mapą</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Tavo kopija yra senesnė mapo versija</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Tavo kopija nebeatitinka serverio mapo</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Savo mapo peržiūrėti negali</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (tu)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>peržiūra</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>peržiūrima</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Peržiūra ištrinta</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>pasiektas maks. pastabų limitas</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tavo peržiūra pilna (pastabų: {0})</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Peržiūra paslėpta</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Peržiūra išsiųsta</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Peržiūra rodoma</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Šio sudėtingumo serveryje nėra</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>dabar peržiūrima (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Šiam mapui peržiūros nepasiekiamos</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Peržiūrėti galima tik įkeltus mapus</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Rodyti atsakytas pastabas</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Prisijunk, kad peržiūrėtum mapus</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Prisijunk, kad matytum ir rašytum peržiūras</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Pradėti peržiūrą</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Peržiūros dar įkeliamos</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Baigti peržiūrą</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Pateikti</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Ši versija</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Bandyti dar kartą</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Rodyti</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Nežinomas žaidėjas</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>Neišsiųstų pastabų: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 neišsiųsta pastaba</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Tavo pastabų dabar išsiųsti negalima</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Atnaujinimas perrašo tavo kopiją ir prarandi neišsaugotus pakeitimus: {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Atnaujinti mano kopiją</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Atnaujinama {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Kažkas nepavyko. Bandyk dar kartą po akimirkos</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tavo peržiūra</value>
+  </data>
+</root>

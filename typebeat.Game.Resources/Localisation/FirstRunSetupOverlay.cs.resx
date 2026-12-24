@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
+    <value>Kliknutím můžeš kdykoli pokračovat v prvotním nastavení</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>V editoru můžeš přes Zobrazení -&gt; Zpěv přepínat zobrazení vlnového průběhu mezi celým zvukem a zvukem jen se zpěvem. K oddělení stopy je nutné mít lokálně nainstalovaný model Demucs</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>Nastav type!beat podle sebe</value>
+  </data>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Prvotní nastavení</value>
+  </data>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Předvolba gameplaye</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Vyber, jak má gameplay vypadat. Vše můžeš později změnit v Nastavení &gt; Gameplay.</value>
+  </data>
   <data name="get_started" xml:space="preserve">
     <value>Začít</value>
   </data>
-  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Klikněte pro obnovení nastavení pro první spuštění v libovolném bodě</value>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Nainstalovat Demucs</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Nastavení prvního spuštění</value>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Nainstalovat místní auto-aligner</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Nastav si hru tak, aby ti vyhovovala</value>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Auto-aligner</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Při vytváření mapy může type!beat použít ML aligner k načasování textu písně na zvuk.
+
+Aligner běží na tvém počítači, stahuje se zhruba 4-5 GB a vyplatí se ho instalovat, pokud máš slušnou grafickou kartu nebo rychlý procesor.
+
+Aligner můžeš kdykoli nainstalovat později v nastavení.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Doporučené mapy</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>Velikost uživatelského rozhraní type!beat si můžeš upravit podle sebe</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>Vítej v průvodci prvotním nastavením!
+
+type!beat je velmi přizpůsobitelná hra a skočit rovnou do nastavení může být občas ohromující. Tento průvodce ti pomůže vyřešit důležité volby předem, aby tvůj první zážitek byl skvělý!</value>
   </data>
   <data name="welcome_title" xml:space="preserve">
     <value>Vítej</value>
-  </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Vítej v průvodci nastavením prvního spuštění!
-
-osu! je velmi nastavitelná hra a přechod přímo do nastavení může být někdy trošku ohromující. Tento průvodce ti pomůže dostat důležitá rozhodnutí z cesty k zajištění perfektní první zkušenosti!</value>
-  </data>
-  <data name="ui_scale_description" xml:space="preserve">
-    <value>Velikost uživatelského rozhraní může být upravena podle tvého přání.</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Chování hry</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Byly implementovány nové výchozí hodnoty pro nastavení s cílem zlepšit herní zážitek a udělat hru více přístupnou pro všechny.
-
-Doporučujeme vyzkoušet nová výchozí nastavení, ale pokud raději chceš mít nastavení více jako v klasické verzi osu!, můžeš snadno použít klasická nastavení níže.</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Nová výchozí nastavení</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Klasická výchozí nastavení</value>
   </data>
 </root>

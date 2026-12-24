@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,141 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Beatmap-Editor</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Bearbeitung beenden und Änderungen importieren</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Deckkraft der Wellenform</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Lesezeichen hinzufügen</value>
   </data>
-  <data name="show_storyboard" xml:space="preserve">
-    <value>Storyboard anzeigen</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Autospeichern</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Treffermarkierungen anzeigen</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmap ist extern eingebunden</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Nach dem Platzieren von Objekten automatisch positionieren</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Es gibt noch nichts zu spielen: Füge eine Songtext-Zeile hinzu, bevor du das Gameplay testest</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Timing</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Vorschau auf aktuelle Zeit setzen</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Verschiebe bereits platzierte Objekte beim Verändern des Timings</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Zum Bearbeiten (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>Zur Kompatibilität (.osz)</value>
-  </data>
-  <data name="export_guest_difficulty" xml:space="preserve">
-    <value>Guest-Difficulty (.osu)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Neuen Schwierigkeitsgrad anlegen</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Lesezeichen</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
-    <value>Schwierigkeitsgrad wechseln</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Schwierigkeitsgrad löschen</value>
-  </data>
-  <data name="edit_externally" xml:space="preserve">
-    <value>Extern bearbeiten</value>
-  </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Beatmap hochladen</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>einrichten</value>
+    <value>Schwierigkeit wechseln</value>
   </data>
   <data name="compose_screen" xml:space="preserve">
     <value>komponieren</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>design</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Neue Schwierigkeit erstellen</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>timing</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Schwierigkeit löschen...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>überprüfen</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Extern bearbeiten...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Export fehlgeschlagen!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Zum Bearbeiten (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Wird aufgeräumt...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Export zur Bearbeitung...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Alle Änderungen am exportierten Ordner werden ins Spiel importiert, einschließlich hinzugefügter, geänderter und gelöschter Dateien</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Editor-Link konnte nicht gelesen werden</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Import fehlgeschlagen!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Editor-Links lassen sich nur im Bearbeitungsmodus verarbeiten</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Ordner öffnen</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Ab Titelanfang spielen</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
     <value>Wiedergabegeschwindigkeit</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Test!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Nächstgelegenes Lesezeichen entfernen</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Lesezeichen zurücksetzen...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Auf 100% zurücksetzen</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (eingerastet)</value>
   </data>
   <data name="rotation_unsnapped" xml:space="preserve">
     <value>{0:0}°</value>
   </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (in 15°-Schritten)</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Speichern wird für dieses Ruleset noch nicht unterstützt, sorry!</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Beschränke die Platzierung im Distanzraster auf die aktuelle Zeit</value>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Rückwärts springen</value>
   </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Seitenleisten verkleinern, wenn der Mauszeiger nicht darüber gehalten wird</value>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Vorwärts springen</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Der Bearbeitungsmodus muss aktiviert sein, um Editorlinks zu bearbeiten.</value>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Zum letzten Objekt / Titelende springen</value>
   </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Fehler beim Parsen des Editorlinks</value>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Zum nächsten Lesezeichen springen</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Zum nächsten Timing-Punkt springen</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Zum vorherigen Lesezeichen springen</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Zum vorherigen Timing-Punkt springen</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Zum ersten Objekt / Titelanfang springen</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Auswählen</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Vorschaupunkt auf aktuelle Zeit setzen</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>setup</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Storyboard anzeigen</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Beatmap einreichen...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Test!</value>
   </data>
   <data name="timeline" xml:space="preserve">
     <value>Zeitleiste</value>
   </data>
   <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>Zeige Timing Änderungen</value>
+    <value>Timing-Änderungen anzeigen</value>
   </data>
-  <data name="Finish editing and import changes" xml:space="preserve">
-    <value>Bearbeitung beenden und Änderungen importieren</value>
+  <data name="timing" xml:space="preserve">
+    <value>Timing</value>
   </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Pausen anzeigen</value>
+  <data name="timing_screen" xml:space="preserve">
+    <value>timing</value>
   </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Zeige Taktangaben</value>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Addition-Sample-Bank auf Auto setzen</value>
   </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Lesezeichen</value>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Addition-Sample-Bank auf Drum setzen</value>
   </data>
-  <data name="add_bookmark" xml:space="preserve">
-    <value>Lesezeichen hinzufügen</value>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Addition-Sample-Bank auf Normal setzen</value>
   </data>
-  <data name="remove_closest_bookmark" xml:space="preserve">
-    <value>Nächstes Lesezeichen entfernen</value>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Addition-Sample-Bank auf Soft setzen</value>
   </data>
-  <data name="seek_to_previous_bookmark" xml:space="preserve">
-    <value>Zum vorherigen Lesezeichen springen</value>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Clap-Sound umschalten</value>
   </data>
-  <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Zum nächsten Lesezeichen springen</value>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Finish-Sound umschalten</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Lesezeichen zurücksetzen</value>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Neue Combo umschalten</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Beatmap-Informationsseite öffnen</value>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Normal-Sample-Bank auf Auto setzen</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Beatmap-Diskussionsseite öffnen</value>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Normal-Sample-Bank auf Drum setzen</value>
   </data>
-  <data name="check_current_difficulty" xml:space="preserve">
-    <value>Aktueller Schwierigkeitsgrad</value>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Normal-Sample-Bank auf Normal setzen</value>
   </data>
-  <data name="check_entire_beatmap_set" xml:space="preserve">
-    <value>Gesamtes Beatmap-Set</value>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Normal-Sample-Bank auf Soft setzen</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Pause umschalten</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Whistle-Sound umschalten</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Wellenform-Deckkraft</value>
   </data>
 </root>

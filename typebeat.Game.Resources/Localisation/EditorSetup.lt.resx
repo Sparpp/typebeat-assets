@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,144 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_setup" xml:space="preserve">
-    <value>Beatmap'o Nuostatos</value>
-  </data>
-  <data name="beatmap_setup_description" xml:space="preserve">
-    <value>pakeisti bendruosius beatmap'o nustatymus</value>
-  </data>
-  <data name="colours_header" xml:space="preserve">
-    <value>Spalvos</value>
-  </data>
-  <data name="hit_circle_slider_combos" xml:space="preserve">
-    <value>Apskritimų / Slidukų Kombo</value>
-  </data>
-  <data name="design_header" xml:space="preserve">
-    <value>Dizainas</value>
-  </data>
-  <data name="enable_countdown" xml:space="preserve">
-    <value>Įjungti skaičiavimą</value>
-  </data>
-  <data name="countdown_description" xml:space="preserve">
-    <value> Įjungtus, „Ar pasiruošęs? 3, 2, 1, Varyk!“ skaičiuotė bus įterpta į beatmap'o pradžią, jei bus laiko šiam intarpui.</value>
-  </data>
-  <data name="countdown_speed" xml:space="preserve">
-    <value>Skaičiuotės greitis</value>
-  </data>
-  <data name="countdown_offset_description" xml:space="preserve">
-    <value>Jei skaičiuotė nepritinka ritmui, su šiuo nustatymu gali ją atitraukti vienu ar daugiau dužiu.</value>
-  </data>
-  <data name="countdown_offset" xml:space="preserve">
-    <value>Skaičiouklės poslinkis</value>
-  </data>
-  <data name="widescreen_support" xml:space="preserve">
-    <value>Plačiuju ekranu palaikymas</value>
-  </data>
-  <data name="widescreen_support_description" xml:space="preserve">
-    <value>Leidžia foninėms animacijoms naudoti visa ekrano erdvę, vietoj to kad būtu suvaržyta 4:3 santykio erdvės.</value>
-  </data>
-  <data name="epilepsy_warning" xml:space="preserve">
-    <value>Epilepsijos perspėjimas</value>
-  </data>
-  <data name="epilepsy_warning_description" xml:space="preserve">
-    <value>Rekomenduojama, jei foninėje animacijoje ar vaizdo įraše yra bliksiojančios spalvos.</value>
-  </data>
-  <data name="letterbox_during_breaks" xml:space="preserve">
-    <value>Cinematiniai titrai per pertraukas</value>
-  </data>
-  <data name="letterbox_during_breaks_description" xml:space="preserve">
-    <value>Prideda horizontalius cinematinius titrus per pertraukas.</value>
-  </data>
-  <data name="samples_match_playback_rate" xml:space="preserve">
-    <value>Pavyzdžiai prisitaiko prie atgrojimo greičio</value>
-  </data>
-  <data name="samples_match_playback_rate_description" xml:space="preserve">
-    <value>Kai įjungta, visi pavyzdžiai pagreitės arba sulėtės priklausomai nuo pasirinkto greiti kečiančio modo.</value>
-  </data>
-  <data name="circle_size_description" xml:space="preserve">
-    <value>Visų paspaudimo objektų dydis</value>
-  </data>
-  <data name="drain_rate_description" xml:space="preserve">
-    <value>Gyvybių senkimo greitis per žaidimo laiką</value>
-  </data>
-  <data name="approach_rate_description" xml:space="preserve">
-    <value>Objektu parodymo žaidėjui greitis</value>
-  </data>
-  <data name="overall_difficulty_description" xml:space="preserve">
-    <value>Paspaudimo paklaidos griežtumas ir specialiu objektu sukumas (pvz. suktukai)</value>
-  </data>
-  <data name="tick_rate" xml:space="preserve">
-    <value>Tiksėjimo dažnis</value>
-  </data>
-  <data name="tick_rate_description" xml:space="preserve">
-    <value>Numato kiek "tiksėjimų" yra sugeneruota ilgame paspaudimo objekte. Tiksėjimo dažnis 1, sugeneruos tiksėjimus ant kiekvieno takto, 2 bus du kartus per taktą ir t. t.</value>
-  </data>
-  <data name="base_velocity" xml:space="preserve">
-    <value>Įprastinis Greitis</value>
-  </data>
-  <data name="base_velocity_description" xml:space="preserve">
-    <value>Beatmap'o įprastinis greitis įtakoja tokius dalykus kaip slidukų greitį ir kai kurių rėžimų slinkimo greitį.</value>
-  </data>
-  <data name="metadata_header" xml:space="preserve">
-    <value>Metaduomenys</value>
-  </data>
-  <data name="romanised_artist" xml:space="preserve">
-    <value>Romanizuotas Atlikėjas</value>
-  </data>
-  <data name="romanised_title" xml:space="preserve">
-    <value>Romanizuotas Pavadinimas</value>
-  </data>
-  <data name="creator" xml:space="preserve">
-    <value>Kūrėjas</value>
-  </data>
-  <data name="source" xml:space="preserve">
-    <value>Šaltinis</value>
-  </data>
-  <data name="difficulty_name" xml:space="preserve">
-    <value>Sunkumo Pavadinimas</value>
-  </data>
-  <data name="resources_header" xml:space="preserve">
-    <value>Ištekliai</value>
-  </data>
-  <data name="audio_track" xml:space="preserve">
-    <value>Audio Takelis</value>
-  </data>
-  <data name="click_to_select_track" xml:space="preserve">
-    <value>Spausk, kad pasirinkti takelį</value>
-  </data>
-  <data name="click_to_select_background" xml:space="preserve">
-    <value>Spausk, kad pasirinkti fono paveikslą</value>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>Akcento spalvos iš beatmapo fono:</value>
   </data>
   <data name="application_scope_selection_title" xml:space="preserve">
-    <value>Taikyti šį pakeitimą visiems sunkumams?</value>
+    <value>Pritaikyti šį pakeitimą visiems sudėtingumams?</value>
   </data>
   <data name="apply_to_all_difficulties" xml:space="preserve">
-    <value>Taikyti visiems sunkumams</value>
+    <value>Pritaikyti visiems sudėtingumams</value>
   </data>
   <data name="apply_to_this_difficulty" xml:space="preserve">
-    <value>Taikyti tik šiam sunkumui</value>
+    <value>Taikyti tik šiam sudėtingumui</value>
   </data>
-  <data name="ruleset" xml:space="preserve">
-    <value>Rėžimų nustatymai ({0})</value>
-  </data>
-  <data name="combo_colour_prefix" xml:space="preserve">
-    <value>Kombo</value>
+  <data name="approach_rate_description" xml:space="preserve">
+    <value>Greitis, kuriuo objektai pateikiami žaidėjui</value>
   </data>
   <data name="artist" xml:space="preserve">
     <value>Atlikėjas</value>
   </data>
+  <data name="audio_track" xml:space="preserve">
+    <value>Garso takelis</value>
+  </data>
+  <data name="base_velocity" xml:space="preserve">
+    <value>Bazinis greitis</value>
+  </data>
+  <data name="base_velocity_description" xml:space="preserve">
+    <value>Beatmapo bazinis greitis, turintis įtakos tokiems dalykams kaip slankiklio greitis ir slinkimo greitis kai kuriose taisyklių sistemose</value>
+  </data>
+  <data name="beatmap_setup" xml:space="preserve">
+    <value>Beatmapo sąranka</value>
+  </data>
+  <data name="beatmap_setup_description" xml:space="preserve">
+    <value>keisti bendrus beatmapo nustatymus</value>
+  </data>
+  <data name="circle_size_description" xml:space="preserve">
+    <value>Visų smūgio objektų dydis</value>
+  </data>
+  <data name="click_to_select_background" xml:space="preserve">
+    <value>Spustelėk, kad pasirinktum fono paveikslėlį</value>
+  </data>
+  <data name="click_to_select_track" xml:space="preserve">
+    <value>Spustelėk, kad pasirinktum takelį</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>Spustelėk, kad pasirinktum vaizdo įrašą</value>
+  </data>
+  <data name="colours_header" xml:space="preserve">
+    <value>Spalvos</value>
+  </data>
+  <data name="countdown_description" xml:space="preserve">
+    <value>Jei įjungta, beatmapo pradžioje bus įterptas atgalinis skaičiavimas „Pasiruošęs? 3, 2, 1, PIRMYN!“, jei užteks laiko</value>
+  </data>
+  <data name="countdown_offset" xml:space="preserve">
+    <value>Atgalinio skaičiavimo poslinkis</value>
+  </data>
+  <data name="countdown_offset_description" xml:space="preserve">
+    <value>Jei atgalinis skaičiavimas skamba ne laiku, naudok tai, kad jis atsirastų vienu ar keliais dūžiais anksčiau</value>
+  </data>
+  <data name="countdown_speed" xml:space="preserve">
+    <value>Atgalinio skaičiavimo greitis</value>
+  </data>
+  <data name="creator" xml:space="preserve">
+    <value>Kūrėjas</value>
+  </data>
+  <data name="design_header" xml:space="preserve">
+    <value>Dizainas</value>
+  </data>
+  <data name="difficulty_header" xml:space="preserve">
+    <value>Sudėtingumas</value>
+  </data>
+  <data name="difficulty_name" xml:space="preserve">
+    <value>Sudėtingumo pavadinimas</value>
+  </data>
+  <data name="drag_to_set_background" xml:space="preserve">
+    <value>Nutempk paveikslėlį čia, kad nustatytum beatmapo foną!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>Nutempk vaizdo įrašą čia, kad nustatytum beatmapo vaizdo įrašą!</value>
+  </data>
+  <data name="drain_rate_description" xml:space="preserve">
+    <value>Pasyvaus gyvybės mažėjimo greitis viso žaidžiamo laiko metu</value>
+  </data>
+  <data name="enable_countdown" xml:space="preserve">
+    <value>Įjungti atgalinį skaičiavimą</value>
+  </data>
+  <data name="epilepsy_warning" xml:space="preserve">
+    <value>Epilepsijos įspėjimas</value>
+  </data>
+  <data name="epilepsy_warning_description" xml:space="preserve">
+    <value>Rekomenduojama, jei siužetinėje lentoje ar vaizdo įraše yra scenų su greitai mirksinčiomis spalvomis</value>
+  </data>
+  <data name="hit_circle_slider_combos" xml:space="preserve">
+    <value>Smūgio apskritimų / slankiklių kombo</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Kalba</value>
+  </data>
+  <data name="letterbox_during_breaks" xml:space="preserve">
+    <value>Juostos per pertraukas</value>
+  </data>
+  <data name="letterbox_during_breaks_description" xml:space="preserve">
+    <value>Pridedamos horizontalios juostos, kad pertraukų metu vaizdas atrodytų kinematografiškai</value>
+  </data>
+  <data name="metadata_header" xml:space="preserve">
+    <value>Metaduomenys</value>
+  </data>
+  <data name="overall_difficulty_description" xml:space="preserve">
+    <value>Smūgio langų griežtumas ir specialių objektų (pvz., sukiklių) sudėtingumas</value>
+  </data>
+  <data name="resources_header" xml:space="preserve">
+    <value>Ištekliai</value>
+  </data>
+  <data name="romanised_artist" xml:space="preserve">
+    <value>Atlikėjas lotyniškai</value>
+  </data>
+  <data name="romanised_title" xml:space="preserve">
+    <value>Pavadinimas lotyniškai</value>
+  </data>
+  <data name="ruleset" xml:space="preserve">
+    <value>Taisyklių sistema ({0})</value>
+  </data>
+  <data name="samples_match_playback_rate" xml:space="preserve">
+    <value>Garsai atitinka atkūrimo greitį</value>
+  </data>
+  <data name="samples_match_playback_rate_description" xml:space="preserve">
+    <value>Kai įjungta, visi garsai pagreitėja arba sulėtėja įjungus greitį keičiančius modifikatorius</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>Šaltinis</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>Sinchronizuoti metaduomenis su visais sudėtingumais</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>Nukopijuoja atlikėją, pavadinimą, šaltinį ir žymes į visus sudėtingumus</value>
+  </data>
+  <data name="tick_rate" xml:space="preserve">
+    <value>Taktų dažnis</value>
+  </data>
+  <data name="tick_rate_description" xml:space="preserve">
+    <value>Nustato, kiek „taktų“ sukuriama ilguose smūgio objektuose. Dažnis 1 sukurs taktus kiekvieną dūžį, 2 būtų du kartus per dūžį ir t. t.</value>
+  </data>
   <data name="title" xml:space="preserve">
     <value>Pavadinimas</value>
   </data>
-  <data name="difficulty_header" xml:space="preserve">
-    <value>Sunkumas</value>
+  <data name="video" xml:space="preserve">
+    <value>Vaizdo įrašas</value>
   </data>
-  <data name="drag_to_set_background" xml:space="preserve">
-    <value>Įtempkite paveikslėlį čia, kad nustatytumtėte beatmap'o foną!</value>
+  <data name="widescreen_support" xml:space="preserve">
+    <value>Plačiaekranio palaikymas</value>
+  </data>
+  <data name="widescreen_support_description" xml:space="preserve">
+    <value>Leidžia siužetinėms lentoms naudoti visą ekrano plotą, o ne apsiriboti 4:3 sritimi</value>
   </data>
 </root>

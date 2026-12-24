@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>{0}: до рецензії на {1} додано позначок: {2}</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>{0}: до рецензії на {1} додано позначок: {2} (до появи сповіщень)</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>{0}: до рецензії на {1} додано 1 позначку (до появи сповіщень)</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>{0}: до рецензії на {1} додано 1 позначку</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>Відповідь від {0} на твою рецензію на {1} ({2})</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>Відповідь від {0} на твою рецензію на {1} ({2}, до появи сповіщень)</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>Мепери відповіли на твої рецензії: {0}</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>Мепери відповіли на твої рецензії: {0} (до появи сповіщень)</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>Виправлено: {0}</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>Нових рецензій на твої мапи: {0}</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>Знову відкрито: {0}</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>{0}: рецензія на {1} (позначок: {2})</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>{0}: рецензія на {1} (позначок: {2}, до появи сповіщень)</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>{0}: рецензія на {1} (1 позначка, до появи сповіщень)</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>{0}: рецензія на {1} (1 позначка)</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>Рецензій на твої мапи: {0}</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>Рецензій на твої мапи з новими позначками: {0}</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>Не буде виправлено: {0}</value>
+  </data>
+</root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,99 +7,84 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="user_interface_section_header" xml:space="preserve">
-    <value>User Interface</value>
+  <data name="currently_online" xml:space="preserve">
+    <value>Online ngayon</value>
   </data>
   <data name="cursor_rotation" xml:space="preserve">
-    <value>Paikutin ang cursor habang dinadrag</value>
+    <value>I-rotate ang cursor kapag nagda-drag</value>
   </data>
-  <data name="menu_cursor_size" xml:space="preserve">
-    <value>Laki ng cursor sa menu</value>
+  <data name="device" xml:space="preserve">
+    <value>Device</value>
   </data>
-  <data name="show_menu_tips" xml:space="preserve">
-    <value>Menu tips</value>
-  </data>
-  <data name="parallax" xml:space="preserve">
-    <value>Paralaks</value>
+  <data name="hold_for_menu" xml:space="preserve">
+    <value>pindutin nang matagal para sa menu</value>
   </data>
   <data name="hold_to_confirm_activation_time" xml:space="preserve">
-    <value>Hold-to-confirm activation time</value>
+    <value>Tagal ng hold-to-confirm</value>
+  </data>
+  <data name="intro_random" xml:space="preserve">
+    <value>Random</value>
   </data>
   <data name="main_menu_header" xml:space="preserve">
-    <value>Main Menu</value>
+    <value>Main menu</value>
   </data>
-  <data name="interface_voices" xml:space="preserve">
-    <value>Mga boses sa interface</value>
-  </data>
-  <data name="osu_music_theme" xml:space="preserve">
-    <value>osu! music theme</value>
-  </data>
-  <data name="intro_sequence" xml:space="preserve">
-    <value>Panimulang sekwensya</value>
-  </data>
-  <data name="background_source" xml:space="preserve">
-    <value>Pinagmulan ng background</value>
-  </data>
-  <data name="seasonal_backgrounds" xml:space="preserve">
-    <value>Napapanahong background</value>
-  </data>
-  <data name="not_supporter_note" xml:space="preserve">
-    <value>Mga pagbabago sa setting na ito ay magkaka-epekto lamang kapag may aktibong osu!supporter tag.</value>
-  </data>
-  <data name="song_select_header" xml:space="preserve">
-    <value>Song Select</value>
-  </data>
-  <data name="right_mouse_scroll" xml:space="preserve">
-    <value>Right mouse drag to absolute scroll</value>
-  </data>
-  <data name="show_converted_beatmaps" xml:space="preserve">
-    <value>Ipakita ang mga beatmap na naconvert</value>
-  </data>
-  <data name="stars_minimum" xml:space="preserve">
-    <value>Ipakita ang mga beatmap mula</value>
-  </data>
-  <data name="stars_maximum" xml:space="preserve">
-    <value>hanggang sa</value>
-  </data>
-  <data name="random_selection_algorithm" xml:space="preserve">
-    <value>Random selection algorithm</value>
+  <data name="menu_cursor_size" xml:space="preserve">
+    <value>Laki ng menu cursor</value>
   </data>
   <data name="mod_select_hotkey_style" xml:space="preserve">
-    <value>Mod select hotkey style</value>
+    <value>Estilo ng hotkey sa pagpili ng mod</value>
   </data>
   <data name="mod_select_text_search_starts_active" xml:space="preserve">
-    <value>Awtomatikong ituon ang box ng search text sa pagpipilian ng mod</value>
-  </data>
-  <data name="no_limit" xml:space="preserve">
-    <value>walang limit</value>
-  </data>
-  <data name="beatmap_with_storyboard" xml:space="preserve">
-    <value>Beatmap (may storyboard / video)</value>
-  </data>
-  <data name="always_seasonal_backgrounds" xml:space="preserve">
-    <value>Palagi</value>
-  </data>
-  <data name="never_seasonal_backgrounds" xml:space="preserve">
-    <value>Hindi kailanman</value>
-  </data>
-  <data name="sometimes_seasonal_backgrounds" xml:space="preserve">
-    <value>Minsan</value>
-  </data>
-  <data name="mods_sequential_hotkeys" xml:space="preserve">
-    <value>Sunod-sunod</value>
+    <value>Awtomatikong i-focus ang search box sa pagpili ng mod</value>
   </data>
   <data name="mods_classic_hotkeys" xml:space="preserve">
-    <value>Klasiko</value>
+    <value>Classic</value>
+  </data>
+  <data name="mods_sequential_hotkeys" xml:space="preserve">
+    <value>Sequential</value>
   </data>
   <data name="never_repeat_random" xml:space="preserve">
-    <value>Huwag kailanman ulitin</value>
+    <value>Huwag ulitin</value>
+  </data>
+  <data name="no_limit" xml:space="preserve">
+    <value>walang limitasyon</value>
+  </data>
+  <data name="parallax" xml:space="preserve">
+    <value>Parallax</value>
+  </data>
+  <data name="press_for_menu" xml:space="preserve">
+    <value>pindutin para sa menu</value>
+  </data>
+  <data name="random_selection_algorithm" xml:space="preserve">
+    <value>Algorithm ng random na pagpili</value>
+  </data>
+  <data name="selected_mods" xml:space="preserve">
+    <value>Mga napiling mod</value>
+  </data>
+  <data name="separate_all_difficulties" xml:space="preserve">
+    <value>Paghiwalayin ang lahat ng hirap</value>
+  </data>
+  <data name="show_hidden" xml:space="preserve">
+    <value>Ipakita ang nakatago</value>
+  </data>
+  <data name="show_menu_tips" xml:space="preserve">
+    <value>Mga tip sa menu</value>
+  </data>
+  <data name="song_select_header" xml:space="preserve">
+    <value>Pagpili ng kanta</value>
   </data>
   <data name="true_random" xml:space="preserve">
-    <value>Totoong Random</value>
+    <value>Tunay na random</value>
+  </data>
+  <data name="user_interface_section_header" xml:space="preserve">
+    <value>User interface</value>
+  </data>
+  <data name="user_search" xml:space="preserve">
+    <value>Paghahanap ng user</value>
   </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,91 +7,121 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>Kiemelőszínek a beatmap hátteréből:</value>
+  </data>
+  <data name="application_scope_selection_title" xml:space="preserve">
+    <value>Alkalmazod a módosítást az összes nehézségre?</value>
+  </data>
+  <data name="apply_to_all_difficulties" xml:space="preserve">
+    <value>Alkalmazás az összes nehézségre</value>
+  </data>
+  <data name="apply_to_this_difficulty" xml:space="preserve">
+    <value>Csak erre a nehézségre</value>
+  </data>
+  <data name="approach_rate_description" xml:space="preserve">
+    <value>Az objektumok bemutatásának sebessége a játékos számára</value>
+  </data>
+  <data name="artist" xml:space="preserve">
+    <value>Előadó</value>
+  </data>
+  <data name="audio_track" xml:space="preserve">
+    <value>Audioszám</value>
+  </data>
+  <data name="base_velocity" xml:space="preserve">
+    <value>Alapsebesség</value>
+  </data>
+  <data name="base_velocity_description" xml:space="preserve">
+    <value>A beatmap alapsebessége, amely egyes rulesetekben befolyásolja például a slider sebességét és a görgetési sebességet</value>
+  </data>
   <data name="beatmap_setup" xml:space="preserve">
-    <value>Beatmap beállítás</value>
+    <value>Beatmap beállítása</value>
   </data>
   <data name="beatmap_setup_description" xml:space="preserve">
-    <value>beatmaped általános beállításainak módosítása</value>
+    <value>a beatmap általános beállításainak módosítása</value>
+  </data>
+  <data name="circle_size_description" xml:space="preserve">
+    <value>Az összes hit objektum mérete</value>
+  </data>
+  <data name="click_to_select_background" xml:space="preserve">
+    <value>Kattints háttérkép kiválasztásához</value>
+  </data>
+  <data name="click_to_select_track" xml:space="preserve">
+    <value>Kattints szám kiválasztásához</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>Kattints videó kiválasztásához</value>
   </data>
   <data name="colours_header" xml:space="preserve">
     <value>Színek</value>
   </data>
-  <data name="hit_circle_slider_combos" xml:space="preserve">
-    <value>Ütőkör / Csúszka kombók</value>
-  </data>
-  <data name="design_header" xml:space="preserve">
-    <value>Dizájn</value>
-  </data>
-  <data name="enable_countdown" xml:space="preserve">
-    <value>Visszaszámlálás engedélyezése</value>
-  </data>
   <data name="countdown_description" xml:space="preserve">
-    <value>Engedélyezve, egy "Készen állsz? 3, 2, 1, GYERÜNK!" visszaszámlálás lesz beillesztve a beatmaped elejére, amennyiben van elég hely.</value>
-  </data>
-  <data name="countdown_speed" xml:space="preserve">
-    <value>Visszaszámlálás sebessége</value>
-  </data>
-  <data name="countdown_offset_description" xml:space="preserve">
-    <value>Ha a visszaszámlálás nem hangzik az ütemen, használd ezt, hogy egy vagy több ütemmel előrébb vagy hátrébb kerüljön.</value>
+    <value>Ha be van kapcsolva, a beatmap elején egy "Készen állsz? 3, 2, 1, INDULJ!" visszaszámlálás szólal meg, ha van rá elég idő</value>
   </data>
   <data name="countdown_offset" xml:space="preserve">
     <value>Visszaszámlálás eltolása</value>
   </data>
-  <data name="widescreen_support" xml:space="preserve">
-    <value>Széles képernyő támogatása</value>
+  <data name="countdown_offset_description" xml:space="preserve">
+    <value>Ha a visszaszámlálás nincs ütemben, ezzel egy vagy több ütemmel korábban jelenik meg</value>
   </data>
-  <data name="widescreen_support_description" xml:space="preserve">
-    <value>Engedélyezze a storyboardoknak, hogy a teljes képernyő területet használja, ahelyett, hogy egy 4:3 területre legyen korlátozva.</value>
+  <data name="countdown_speed" xml:space="preserve">
+    <value>Visszaszámlálás sebessége</value>
   </data>
-  <data name="epilepsy_warning" xml:space="preserve">
-    <value>Epilepszia figyelmeztetés</value>
+  <data name="creator" xml:space="preserve">
+    <value>Készítő</value>
   </data>
-  <data name="epilepsy_warning_description" xml:space="preserve">
-    <value>Ajánlott, hogyha a storyboard vagy videó használ villámgyorsan villanó színeket.</value>
+  <data name="design_header" xml:space="preserve">
+    <value>Megjelenés</value>
   </data>
-  <data name="letterbox_during_breaks" xml:space="preserve">
-    <value>Letterboxoljon szünetekkor</value>
+  <data name="difficulty_header" xml:space="preserve">
+    <value>Nehézség</value>
   </data>
-  <data name="letterbox_during_breaks_description" xml:space="preserve">
-    <value>Add vízszintes letterboxolást, hogy egy filmes kinézete legyen a szüneteknek.</value>
+  <data name="difficulty_name" xml:space="preserve">
+    <value>Nehézség neve</value>
   </data>
-  <data name="samples_match_playback_rate" xml:space="preserve">
-    <value>Hangminták megegyeznek a visszajátszási rátával</value>
+  <data name="drag_to_set_background" xml:space="preserve">
+    <value>Húzd ide a képet a beatmap hátterének beállításához!</value>
   </data>
-  <data name="samples_match_playback_rate_description" xml:space="preserve">
-    <value>Engedélyezéskor, az összes hangminta felgyorsul vagy lelassul amikor ráta-módosító modok engedélyezve vannak.</value>
-  </data>
-  <data name="circle_size_description" xml:space="preserve">
-    <value>Az ütő objektumok mérete</value>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>Húzd ide a videót a beatmap videójának beállításához!</value>
   </data>
   <data name="drain_rate_description" xml:space="preserve">
-    <value>A passzív életvesztés rátája a játszási időn keresztül</value>
+    <value>Az élet passzív fogyásának üteme a játszható idő alatt</value>
   </data>
-  <data name="approach_rate_description" xml:space="preserve">
-    <value>Az objektumok játékosnak való megjelenítésének sebessége</value>
+  <data name="enable_countdown" xml:space="preserve">
+    <value>Visszaszámlálás engedélyezése</value>
   </data>
-  <data name="overall_difficulty_description" xml:space="preserve">
-    <value>Az ütések elfogadásának időablakának szigorúsága és speciális objektumok (pl. pörgennytűk) nehézsége</value>
+  <data name="epilepsy_warning" xml:space="preserve">
+    <value>Epilepsziafigyelmeztetés</value>
   </data>
-  <data name="tick_rate" xml:space="preserve">
-    <value>Tick ráta</value>
+  <data name="epilepsy_warning_description" xml:space="preserve">
+    <value>Ajánlott, ha a storyboard vagy a videó gyorsan villogó színű jeleneteket tartalmaz</value>
   </data>
-  <data name="tick_rate_description" xml:space="preserve">
-    <value>Megállapítja mennyi "tick" lesz generálva hosszú hit objektumokban. Egy 1 értékű tick ráta generál tickeket minden ütemen, míg 2 esetén kétszer egy ütemben, stb.</value>
+  <data name="hit_circle_slider_combos" xml:space="preserve">
+    <value>Hit circle / slider kombók</value>
   </data>
-  <data name="base_velocity" xml:space="preserve">
-    <value>Alapsebesség </value>
+  <data name="language" xml:space="preserve">
+    <value>Nyelv</value>
   </data>
-  <data name="base_velocity_description" xml:space="preserve">
-    <value>Az alapsebessége a beatmapnek, ami hatással van slider sebesség vagy scroll sebességre néhány ruleszettben.</value>
+  <data name="letterbox_during_breaks" xml:space="preserve">
+    <value>Letterbox a szünetek alatt</value>
+  </data>
+  <data name="letterbox_during_breaks_description" xml:space="preserve">
+    <value>Vízszintes sávokat ad hozzá, hogy a szünetek alatt filmes hatást keltsen</value>
   </data>
   <data name="metadata_header" xml:space="preserve">
     <value>Metaadatok</value>
+  </data>
+  <data name="overall_difficulty_description" xml:space="preserve">
+    <value>A találati ablakok szigorúsága és a különleges objektumok (pl. spinnerek) nehézsége</value>
+  </data>
+  <data name="resources_header" xml:space="preserve">
+    <value>Erőforrások</value>
   </data>
   <data name="romanised_artist" xml:space="preserve">
     <value>Romanizált előadó</value>
@@ -145,43 +129,40 @@
   <data name="romanised_title" xml:space="preserve">
     <value>Romanizált cím</value>
   </data>
-  <data name="creator" xml:space="preserve">
-    <value>Készítő</value>
+  <data name="ruleset" xml:space="preserve">
+    <value>Ruleset ({0})</value>
+  </data>
+  <data name="samples_match_playback_rate" xml:space="preserve">
+    <value>A minták igazodnak a lejátszási sebességhez</value>
+  </data>
+  <data name="samples_match_playback_rate_description" xml:space="preserve">
+    <value>Bekapcsolva az összes minta felgyorsul vagy lelassul, ha sebességet módosító modok vannak bekapcsolva</value>
   </data>
   <data name="source" xml:space="preserve">
     <value>Forrás</value>
   </data>
-  <data name="difficulty_name" xml:space="preserve">
-    <value>Nehézség neve</value>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>Metaadatok szinkronizálása az összes nehézséggel</value>
   </data>
-  <data name="resources_header" xml:space="preserve">
-    <value>Források</value>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>Az előadót, a címet, a forrást és a címkéket átmásolja az összes nehézségre</value>
   </data>
-  <data name="audio_track" xml:space="preserve">
-    <value>Hangsáv</value>
+  <data name="tick_rate" xml:space="preserve">
+    <value>Tick-ráta</value>
   </data>
-  <data name="click_to_select_track" xml:space="preserve">
-    <value>Kattints a zeneszám választásához</value>
-  </data>
-  <data name="click_to_select_background" xml:space="preserve">
-    <value>Kattints háttérkép választásához</value>
-  </data>
-  <data name="ruleset" xml:space="preserve">
-    <value>Ruleszet ({0})</value>
-  </data>
-  <data name="combo_colour_prefix" xml:space="preserve">
-    <value>Kombó</value>
-  </data>
-  <data name="artist" xml:space="preserve">
-    <value>Előadó</value>
+  <data name="tick_rate_description" xml:space="preserve">
+    <value>Meghatározza, hány "tick" jön létre a hosszú hit objektumokon belül. Az 1-es tick-ráta minden ütemre generál tickeket, a 2-es ütemenként kettőt, és így tovább</value>
   </data>
   <data name="title" xml:space="preserve">
     <value>Cím</value>
   </data>
-  <data name="difficulty_header" xml:space="preserve">
-    <value>Nehézség</value>
+  <data name="video" xml:space="preserve">
+    <value>Videó</value>
   </data>
-  <data name="drag_to_set_background" xml:space="preserve">
-    <value>Húzd ide a képet, hogy beállítsd a beatmap háttereként!</value>
+  <data name="widescreen_support" xml:space="preserve">
+    <value>Szélesvásznú támogatás</value>
+  </data>
+  <data name="widescreen_support_description" xml:space="preserve">
+    <value>Lehetővé teszi, hogy a storyboardok a teljes képernyőt használják a 4:3 arányú terület helyett</value>
   </data>
 </root>

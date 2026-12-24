@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,51 +7,57 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="scope" xml:space="preserve">
-    <value>Phạm vi</value>
-  </data>
-  <data name="local" xml:space="preserve">
-    <value>Nội Bộ</value>
-  </data>
-  <data name="global" xml:space="preserve">
-    <value>Toàn Cầu</value>
+  <data name="accuracy" xml:space="preserve">
+    <value>Độ chính xác</value>
   </data>
   <data name="country" xml:space="preserve">
-    <value>Quốc Gia</value>
-  </data>
-  <data name="friend" xml:space="preserve">
-    <value>Bạn Bè</value>
-  </data>
-  <data name="team" xml:space="preserve">
-    <value>Đội</value>
-  </data>
-  <data name="sort" xml:space="preserve">
-    <value>Sắp Xếp Theo</value>
-  </data>
-  <data name="score" xml:space="preserve">
-    <value>Điểm Số</value>
-  </data>
-  <data name="accuracy" xml:space="preserve">
-    <value>Độ Chính Xác</value>
-  </data>
-  <data name="max_combo" xml:space="preserve">
-    <value>Combo Tối Đa</value>
-  </data>
-  <data name="misses" xml:space="preserve">
-    <value>Số Lượng Miss</value>
+    <value>Quốc gia</value>
   </data>
   <data name="date" xml:space="preserve">
     <value>Ngày</value>
   </data>
+  <data name="friend" xml:space="preserve">
+    <value>Bạn bè</value>
+  </data>
+  <data name="global" xml:space="preserve">
+    <value>Toàn cầu</value>
+  </data>
+  <data name="local" xml:space="preserve">
+    <value>Cục bộ</value>
+  </data>
+  <data name="max_combo" xml:space="preserve">
+    <value>Combo tối đa</value>
+  </data>
+  <data name="misses" xml:space="preserve">
+    <value>Miss</value>
+  </data>
   <data name="personal_best" xml:space="preserve">
-    <value>Kỷ lục cá nhân</value>
+    <value>Thành tích cá nhân tốt nhất</value>
   </data>
   <data name="personal_best_with_position" xml:space="preserve">
-    <value>Kỷ lục cá nhân (#{0:N0} trong {1:N0})</value>
+    <value>Thành tích cá nhân tốt nhất (#{0:N0} trên {1:N0})</value>
+  </data>
+  <data name="scope" xml:space="preserve">
+    <value>Phạm vi</value>
+  </data>
+  <data name="score" xml:space="preserve">
+    <value>Điểm</value>
+  </data>
+  <data name="showing" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="sort" xml:space="preserve">
+    <value>Sắp xếp</value>
+  </data>
+  <data name="team" xml:space="preserve">
+    <value>Đội</value>
+  </data>
+  <data name="unranked_board" xml:space="preserve">
+    <value>Map unranked, các điểm này không được tính</value>
   </data>
 </root>

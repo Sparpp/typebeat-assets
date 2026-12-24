@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,62 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>обавештења</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Одјава је извршена због промене на твом налогу. Пријави се поново</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>чекају те</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Радња је прекинута јер је приказан дијалог</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Текући задаци</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Одјава на овом уређају је извршена због пријаве на твој налог на другом уређају</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Веза са онлајн сервисима је прекинута. type!beat ће радити са ограниченим функцијама</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat изгледа не може правилно да пушта звук.
+
+Покушај да промениш аудио уређај на онај који ради.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Батерија ти је при крају! Напуни уређај да избегнеш прекиде током гејмплеја</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>Обриши све</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Ниво батерије вам је низак! Напуните свој уређај да бисте спречили прекиде током игре.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Увоз колекција се покреће...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Јачина звука ваше игре је прениска да бисте било шта чули! Кликните овде да бисте га вратили.</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Увезено колекција: {0}</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Тренутни скуп правила нема доступан мод за аутоматску репродукцију!</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Увезено колекција: {0} од {1}</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>изгледа да osu! не може исправно да репродукује звук.
-
-Покушајте да промените свој аудио уређај на радну поставку.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Преузимање: {0}</value>
   </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Преклапање резултата је тренутно онемогућено. Ово можете да промените притиском на {0}.</value>
+  <data name="downloading_beatmap_for_replay" xml:space="preserve">
+    <value>Преузимање бит-мапе која недостаје за ову репризу...</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL {0} има неподржан или опасан протокол и неће бити отворен.</value>
+  <data name="downloading_update" xml:space="preserve">
+    <value>Преузимање ажурирања...</value>
   </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Наредне поруке су евидентиране. Кликните да видите датотеке евиденције.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Онемогућавање подршке за таблете због грешке: "{0}"</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Покретање type!beat као {0} не побољшава перформансе, може покварити интеграције и представља безбедносни ризик. Покрени игру као обичан корисник</value>
   </data>
   <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Наишло је на упозорење таблета, ваш таблет можда неће исправно функционисати. Кликните овде за листу свих подржаних таблета.</value>
+    <value>Наишло је упозорење о таблету, твој таблет можда неће радити исправно. Кликни овде за листу свих подржаних таблета</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Ова грешка је аутоматски пријављена развојном тиму</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Извезено: {0}! Кликни да погледаш</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Извоз: {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Офлајн: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Онлајн: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Јачина звука у игри је прениска да би се нешто чуло! Кликни овде да је вратиш</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>чекамо те</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>обавештења</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>Позивница за мултиплејер меч „{1}“ од: {0}! Кликни да уђеш</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Логови су извезени! Кликни да погледаш</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Извоз логова...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>На macOS-у, инсталирање type!beat у директоријум који није /Applications или {0}/Applications може изазвати проблеме при ажурирању игре. Премести инсталацију игре на једну од тих локација</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Помен</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} у {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Твоја локална копија бит-мапе за ову репризу изгледа другачије од очекиване. Можда ћеш морати да је ажурираш или поново преузмеш</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Немаш бит-мапу за ову репризу</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Мултиплејер сервер се одмах враћа...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Мултиплејер сервер се поново покреће за {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Тренутни режим игре нема доступан аутоплеј мод!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Читање колекција...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Задаци у току</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Оверлеј скора је тренутно искључен. Можеш га укључити притиском на {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Снимак екрана је сачуван! Кликни да погледаш.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Покушаваш да отпремиш снимке екрана пребрзо!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Отпремање снимка екрана није успело</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Снимак екрана је отпремљен! Веза је копирана у клипборд</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Накнадне поруке су евидентиране. Кликни да погледаш лог датотеке</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Подршка за таблет је искључена због грешке: „{0}“</value>
   </data>
   <data name="unsupported_link_type" xml:space="preserve">
-    <value>Овај тип линка још увек није подржан!</value>
+    <value>Ова врста везе још није подржана!</value>
   </data>
-  <data name="private_message_received" xml:space="preserve">
-    <value>Примили сте приватну поруку од '{0}'. Кликните да бисте је прочитали!</value>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0} има неподржан или опасан протокол и неће бити отворен</value>
   </data>
-  <data name="your_name_was_mentioned" xml:space="preserve">
-    <value>Ваше име је поменуто у ћаскању од '{0}'. Кликните да сазнате зашто!</value>
+  <data name="update_available" xml:space="preserve">
+    <value>Пронађено је ново издање type!beat ({0} → {1})</value>
   </data>
-  
-  
-  
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Кликни овде да преузмеш нову верзију, која се може инсталирати преко постојеће инсталације</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Провери код свог менаџера пакета / провајдера како да ажурираш type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Ажурирање је спремно за инсталацију. Кликни за поновно покретање!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Отпремање снимка екрана...</value>
+  </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Magsimula</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>I-click upang ipagpatuloy ang first-run setup sa anumang punto</value>
+    <value>I-click para ituloy ang first-run setup anumang oras</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>Sa editor, pumunta sa View -&gt; Vocals waveform para magpalit ng waveform view sa pagitan ng buong audio at audio na may vocals lang. Para makuha ang track, kailangang naka-install nang lokal ang Demucs model</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>I-set up ang type!beat ayon sa gusto mo</value>
   </data>
   <data name="first_run_setup_title" xml:space="preserve">
     <value>First-run setup</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Set up osu! para maging angkop sa iyo</value>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Gameplay preset</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Maligayang pagdating</value>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Piliin kung paano ang itsura ng gameplay mo. Mababago ang lahat mamaya sa Settings &gt; Gameplay.</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Maligayang pagdating sa first-run setup na patnubay!
+  <data name="get_started" xml:space="preserve">
+    <value>Magsimula</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>I-install ang Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>I-install ang local auto-aligner</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Auto-aligner</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Kapag gumawa ka ng mapa, puwedeng gumamit ang type!beat ng ML aligner para i-time ang lyrics ng kanta sa audio.
 
-osu! ay isang napaka-configurable na laro, at ang pag-dive ng diretso sa mga setting ay minsan ay nakakapanghina. Ang gabay na ito ay tutulong sa iyo na makuha ang mahahalagang pagpipilian upang matiyak ang isang mahusay na unang karanasan!</value>
+Sa sarili mong makina tumatakbo ang aligner, humigit-kumulang 4-5 GB ang download, at sulit i-install kung maayos ang graphics card mo o mabilis ang CPU.
+
+Puwede mo itong i-install anumang oras sa Settings.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Mga inirerekomendang mapa</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>Ang laki ng osu! user interface ay maaaring iakma ayon sa gusto mo.</value>
+    <value>Maaaring i-adjust ang laki ng user interface ng type!beat ayon sa gusto mo</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Pag-uugali</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Ang ilang mga bagong default para sa mga gawi ng laro ay ipinatupad, na may layuning pahusayin ang karanasan sa laro at gawin itong mas naa-access sa lahat.
+  <data name="welcome_description" xml:space="preserve">
+    <value>Welcome sa first-run setup guide!
 
-Inirerekomenda namin na subukan mo ang mga bagong default, ngunit kung gusto mong magkaroon ng mga bagay na parang mga klasikong bersyon ng osu!, madali kang makakapaglapat ng ilang matinong mga default sa ibaba.</value>
+Sobrang configurable ng type!beat, at nakakalito minsan na dumiretso agad sa mga setting. Tutulungan ka ng guide na ito na maayos ang mahahalagang pagpipilian para maganda ang unang karanasan mo!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Bagong mga default</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Klasikong mga default</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Welcome</value>
   </data>
 </root>

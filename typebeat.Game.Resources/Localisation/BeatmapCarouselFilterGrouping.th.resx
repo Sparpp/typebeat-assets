@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM ขึ้นไป</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>ต่ำกว่า {0} ดาว</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>เปิดใช้ในช่วงอินโทร</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>รายการโปรด</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>เดือนที่แล้ว</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>สัปดาห์ที่แล้ว</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>ไม่เกิน {0} นาที</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>{0} เดือนที่แล้ว</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>แมปของฉัน</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>ไม่เคย</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>ไม่ได้ตั้งอินโทร</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>ไม่ได้ตั้งภาษา</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>ไม่อยู่ในคอลเลกชัน</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>ไม่อยู่ในช่วงอินโทร</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>อื่นๆ</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>มากกว่า {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>มากกว่า {0} นาที</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>มากกว่า {0} เดือนที่แล้ว</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>มากกว่า {0} ดาว</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0} ถึง {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} ดาว</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>วันนี้</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>ต่ำกว่า {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>ต่ำกว่า {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>ยังไม่เคยเล่น</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>ไม่แรงก์</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>ไม่มีแหล่งที่มา</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>เมื่อวาน</value>
+  </data>
+</root>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Dodano {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Mapa jest już taka sama jak w wersji v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>dźwięk</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Dźwięk w wersji v{0} nie jest dźwiękiem obecnej mapy, więc timing może nie pasować</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>tło</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} zmian</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 zmiana</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Porównaj</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>dodano</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>Wersja v{0} nie ma tego poziomu trudności</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>usunięto</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Twoje zmiany zostały wprowadzone, ale nie udało się zachować identyfikatorów online mapy. Przed wysłaniem wróć ponownie do tej wersji i powtórz zmiany.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>pierwsze wysłanie</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>czcionka</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Ten poziom trudności: wczytuje mapę z wersji v{0} do edytora jako jedną zmianę, którą możesz cofnąć. Szczegóły piosenki i pliki zostają bez zmian.
+Cały zestaw: zastępuje lokalną kopię wersją v{0}.
+Nic nie zmienia się online, dopóki nie wyślesz.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Nie udało się wczytać wersji v{0}, więc nic nie zmieniono</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Ta mapa nie może teraz wrócić do wcześniejszej wersji, więc nic nie zmieniono</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Wróć do v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Nie udało się wczytać historii wersji</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Szukanie tego poziomu trudności w v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Historia wersji...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Brak zmian w mapie</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Nie ma wcześniejszej wersji do porównania</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Wrócono do v{0}, ale nie udało się zachować jej identyfikatorów online. Wróć do niej ponownie przed wysłaniem.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>inne</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Usunięto {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>To zastąpi lokalną kopię wersją v{0}. Niewysłane zmiany przepadną. Nic nie zmienia się online, dopóki nie wyślesz.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Ten poziom trudności</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Mimo to ten poziom trudności</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Historia wersji</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Brak historii wersji dla tej mapy</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>wideo</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>wokal</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Cały zestaw</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ty</value>
+  </data>
+</root>

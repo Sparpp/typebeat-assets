@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,111 +7,147 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="back" xml:space="preserve">
-    <value>Tilbake</value>
-  </data>
-  <data name="next" xml:space="preserve">
-    <value>Neste</value>
-  </data>
-  <data name="finish" xml:space="preserve">
-    <value>Fullfør</value>
-  </data>
-  <data name="enabled" xml:space="preserve">
-    <value>Aktivert</value>
-  </data>
-  <data name="disabled" xml:space="preserve">
-    <value>Deaktivert</value>
-  </data>
-  <data name="default" xml:space="preserve">
-    <value>Standard</value>
-  </data>
-  <data name="export" xml:space="preserve">
-    <value>Eksporter</value>
-  </data>
-  <data name="width" xml:space="preserve">
-    <value>Bredde</value>
-  </data>
-  <data name="height" xml:space="preserve">
-    <value>Høyde</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>Laster ned...</value>
-  </data>
-  <data name="importing" xml:space="preserve">
-    <value>Importerer...</value>
-  </data>
-  <data name="deselect_all" xml:space="preserve">
-    <value>Fjern all markering</value>
-  </data>
-  <data name="select_all" xml:space="preserve">
-    <value>Velg alle</value>
+    <value>Common.Back	Tilbake</value>
   </data>
   <data name="beatmaps" xml:space="preserve">
-    <value>Beatmaps</value>
+    <value>Common.Beatmaps	Beatmaps</value>
   </data>
-  <data name="scores" xml:space="preserve">
-    <value>Rekorder</value>
+  <data name="beatmaps_count" xml:space="preserve">
+    <value>Common.BeatmapsCount	{0} beatmap|{0} beatmaps</value>
   </data>
-  <data name="skins" xml:space="preserve">
-    <value>Stiler</value>
-  </data>
-  <data name="collections" xml:space="preserve">
-    <value>Samlinger</value>
-  </data>
-  <data name="mod_presets" xml:space="preserve">
-    <value>Mod-forholdsinnstillinger</value>
-  </data>
-  <data name="name" xml:space="preserve">
-    <value>Navn</value>
-  </data>
-  <data name="description" xml:space="preserve">
-    <value>Beskrivelse</value>
-  </data>
-  <data name="menu_bar_file" xml:space="preserve">
-    <value>Fil</value>
-  </data>
-  <data name="menu_bar_edit" xml:space="preserve">
-    <value>Rediger</value>
-  </data>
-  <data name="menu_bar_view" xml:space="preserve">
-    <value>Vis</value>
-  </data>
-  <data name="undo" xml:space="preserve">
-    <value>Angre</value>
-  </data>
-  <data name="redo" xml:space="preserve">
-    <value>Gjenta</value>
-  </data>
-  <data name="cut" xml:space="preserve">
-    <value>Klipp ut</value>
-  </data>
-  <data name="copy" xml:space="preserve">
-    <value>Kopier</value>
-  </data>
-  <data name="paste" xml:space="preserve">
-    <value>Lim inn</value>
-  </data>
-  <data name="clone" xml:space="preserve">
-    <value>Dupliser</value>
-  </data>
-  <data name="exit" xml:space="preserve">
-    <value>Avslutt</value>
+  <data name="caps_lock" xml:space="preserve">
+    <value>Common.CapsLock	Caps Lock</value>
   </data>
   <data name="caps_lock_is_active" xml:space="preserve">
-    <value>Caps lock er på</value>
+    <value>Common.CapsLockIsActive	Caps Lock er aktiv</value>
   </data>
-  <data name="revert_to_default" xml:space="preserve">
-    <value>Gjenopprett systemstandard</value>
+  <data name="clone" xml:space="preserve">
+    <value>Common.Clone	Klon</value>
   </data>
-  <data name="general" xml:space="preserve">
-    <value>Generelt</value>
+  <data name="collections" xml:space="preserve">
+    <value>Common.Collections	Samlinger</value>
+  </data>
+  <data name="copy" xml:space="preserve">
+    <value>Common.Copy	Kopier</value>
   </data>
   <data name="copy_link" xml:space="preserve">
-    <value>Kopier lenke</value>
+    <value>Common.CopyLink	Kopier lenke</value>
+  </data>
+  <data name="cut" xml:space="preserve">
+    <value>Common.Cut	Klipp ut</value>
+  </data>
+  <data name="default" xml:space="preserve">
+    <value>Common.Default	Standard</value>
+  </data>
+  <data name="delete_with_confrmation" xml:space="preserve">
+    <value>Common.DeleteWithConfirmation	Slett...</value>
+  </data>
+  <data name="description" xml:space="preserve">
+    <value>Common.Description	Beskrivelse</value>
+  </data>
+  <data name="deselect_all" xml:space="preserve">
+    <value>Common.DeselectAll	Fjern alt valg</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>Common.Details	Detaljer...</value>
+  </data>
+  <data name="disabled" xml:space="preserve">
+    <value>Common.Disabled	Deaktivert</value>
+  </data>
+  <data name="download" xml:space="preserve">
+    <value>Common.Download	Last ned</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Common.Downloading	Laster ned...</value>
+  </data>
+  <data name="enabled" xml:space="preserve">
+    <value>Common.Enabled	Aktivert</value>
+  </data>
+  <data name="exit" xml:space="preserve">
+    <value>Common.Exit	Avslutt</value>
+  </data>
+  <data name="export" xml:space="preserve">
+    <value>Common.Export	Eksporter</value>
+  </data>
+  <data name="finish" xml:space="preserve">
+    <value>Common.Finish	Fullfør</value>
+  </data>
+  <data name="general" xml:space="preserve">
+    <value>Common.General	Generelt</value>
+  </data>
+  <data name="go_to_beatmap" xml:space="preserve">
+    <value>Common.GoToBeatmap	Gå til beatmap</value>
+  </data>
+  <data name="height" xml:space="preserve">
+    <value>Common.Height	Høyde</value>
+  </data>
+  <data name="importing" xml:space="preserve">
+    <value>Common.Importing	Importerer...</value>
+  </data>
+  <data name="items_count" xml:space="preserve">
+    <value>Common.ItemsCount	{0} element|{0} elementer</value>
+  </data>
+  <data name="manage" xml:space="preserve">
+    <value>Common.Manage	Administrer...</value>
+  </data>
+  <data name="mapper" xml:space="preserve">
+    <value>Common.Mapper	Mapper</value>
+  </data>
+  <data name="menu_bar_edit" xml:space="preserve">
+    <value>Common.MenuBarEdit	Rediger</value>
+  </data>
+  <data name="menu_bar_file" xml:space="preserve">
+    <value>Common.MenuBarFile	Fil</value>
+  </data>
+  <data name="menu_bar_view" xml:space="preserve">
+    <value>Common.MenuBarView	Vis</value>
+  </data>
+  <data name="mod_presets" xml:space="preserve">
+    <value>Common.ModPresets	Forhåndsinnstillinger for mods</value>
+  </data>
+  <data name="name" xml:space="preserve">
+    <value>Common.Name	Navn</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>Common.Next	Neste</value>
+  </data>
+  <data name="open_link" xml:space="preserve">
+    <value>Common.OpenLink	Åpne</value>
+  </data>
+  <data name="paste" xml:space="preserve">
+    <value>Common.Paste	Lim inn</value>
+  </data>
+  <data name="redo" xml:space="preserve">
+    <value>Common.Redo	Gjør om</value>
+  </data>
+  <data name="rename" xml:space="preserve">
+    <value>Common.Rename	Gi nytt navn</value>
+  </data>
+  <data name="revert_to_default" xml:space="preserve">
+    <value>Common.RevertToDefault	Tilbakestill til standard</value>
+  </data>
+  <data name="scores" xml:space="preserve">
+    <value>Common.Scores	Poengsummer</value>
+  </data>
+  <data name="select_all" xml:space="preserve">
+    <value>Common.SelectAll	Velg alt</value>
+  </data>
+  <data name="skins" xml:space="preserve">
+    <value>Common.Skins	Skins</value>
+  </data>
+  <data name="undo" xml:space="preserve">
+    <value>Common.Undo	Angre</value>
+  </data>
+  <data name="view_in_browser" xml:space="preserve">
+    <value>Common.ViewInBrowser	Vis i nettleser</value>
+  </data>
+  <data name="width" xml:space="preserve">
+    <value>Common.Width	Bredde</value>
   </data>
 </root>

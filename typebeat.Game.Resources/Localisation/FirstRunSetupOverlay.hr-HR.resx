@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,24 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
+    <value>Klikni za nastavak prvog postavljanja u bilo kojem trenutku</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>U editoru možeš otići na Prikaz -&gt; Valni oblik vokala za prebacivanje valnog oblika između cijelog zvuka i zvuka samo s pjevanjem. Za izdvajanje skladbe model Demucs mora biti instaliran lokalno</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>Postavi type!beat prema sebi</value>
+  </data>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Prvo postavljanje</value>
+  </data>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Predložak igre</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Odaberi kako će tvoja igra izgledati. Sve se kasnije može promijeniti u Postavke &gt; Igra.</value>
+  </data>
   <data name="get_started" xml:space="preserve">
     <value>Započni</value>
   </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Instaliraj Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Instaliraj lokalni auto-aligner</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Auto-aligner</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Kad stvaraš mapu, type!beat može koristiti ML aligner za usklađivanje teksta pjesme sa zvukom.
+
+Aligner radi na tvom računalu, preuzimanje je veliko otprilike 4-5 GB i isplati se instalirati ako imaš dobru grafičku karticu ili brz procesor.
+
+Aligner uvijek možeš instalirati kasnije u postavkama.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Preporučene mape</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>Veličina korisničkog sučelja type!beat može se prilagoditi tvojim željama</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>Dobro došao/la u vodič za prvo postavljanje!
+
+type!beat je vrlo prilagodljiva igra, a upadanje ravno u postavke ponekad može biti zbunjujuće. Ovaj vodič pomoći će ti da riješiš važne odluke i osiguraš odlično prvo iskustvo!</value>
+  </data>
   <data name="welcome_title" xml:space="preserve">
-    <value>Dobrodošli</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Ponašanje</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Nove zadane postavke</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Klasične zadane postavke</value>
+    <value>Dobro došao/la</value>
   </data>
 </root>

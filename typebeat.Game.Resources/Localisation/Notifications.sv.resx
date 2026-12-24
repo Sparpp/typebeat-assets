@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,82 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>aviseringar</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Utloggad på grund av en ändring av kontot. Logga in igen</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>väntar på dig</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>En åtgärd avbröts eftersom en dialogruta visades</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Utför uppgifter</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Utloggad på den här enheten på grund av en inloggning på en annan enhet</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Anslutningen till onlinetjänsterna avbröts. type!beat körs med begränsad funktionalitet</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat verkar inte kunna spela upp ljud korrekt.
+
+Prova att byta ljudenhet till en som fungerar.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Batterinivån är låg! Ladda enheten för att undvika avbrott under spel</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>Rensa alla</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Din batterinivå är låg! Ladda enheten för att förhindra avbrott under spelets gång.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Importen av samlingar startar...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Spelvolymen är för låg för att höra något! Klicka här för att återställa den.</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>{0} samlingar importerade</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Den aktuella regeln har inte en automatspel mod tillgänglig!</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>{0} av {1} samlingar importerade</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! verkar inte kunna spela upp ljud korrekt.\n\nFörsök att ändra din ljudenhet till en fungerande inställning.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Poängöverlagringen är för närvarande inaktiverad. Du kan växla detta genom att trycka på {0}.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL:en {0} har en protokoll som inte är stödd eller farligt och kommer inte att öppnas.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Subsekventa meddelanden har blivit loggade. Klicka för att visa loggfiler.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Inaktiverar stöd för ritplattor på grund av fel: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Stött på en varning för ritplatta, din ritplatta kanske inte fungerar korrekt. Klicka här för en lista över alla ritplattor som stöds.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Denna länktyp stöds inte ännu!</value>
-  </data>
-  <data name="private_message_received" xml:space="preserve">
-    <value>Du fick ett privat meddelande från '{0}'. Klicka för att läsa det!</value>
-  </data>
-  <data name="your_name_was_mentioned" xml:space="preserve">
-    <value>Ditt namn nämndes i chatten av '{0}'. Klicka för att ta reda på varför!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} bjöd in dig till flerspelarmatchen "{1}"! Klicka för att gå med.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Du har inte beatmappen för den här reprisen.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Laddar ned {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Laddar ner saknad beatmap för denna repris...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Din lokala kopia av beatmapen för denna repris verkar vara annorlunda än väntat. Du kan behöva uppdatera eller ladda ner den igen.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Du kör nu osu! {0}.
-Klicka för att se vad som är nytt!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Uppdatering redo att installera. Klicka för att starta om!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Detta är inte en officiell version av spelet. Poäng kommer inte skickas in och andra onlinesystem kanske inte fungerar som de ska.</value>
+    <value>Laddar ned beatmap som saknas för denna repris...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
-    <value>Laddar ner uppdatering...</value>
+    <value>Laddar ned uppdatering...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Att köra type!beat som {0} förbättrar inte prestandan, kan störa integrationer och är en säkerhetsrisk. Kör spelet som vanlig användare</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Surfplattevarning uppstod, ritplattan kanske inte fungerar korrekt. Klicka här för en lista över alla ritplattor som stöds</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Felet har rapporterats automatiskt till utvecklingsteamet</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>{0} exporterad! Klicka för att visa</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Exporterar {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Spelvolymen är för låg för att höra något! Klicka här för att återställa den</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>här väntar vi</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>notiser</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} bjöd in till multiplayer-matchen "{1}"! Klicka för att gå med</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Loggar exporterade! Klicka för att visa</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Exporterar loggar...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>På macOS kan installation av type!beat i en annan katalog än /Applications eller {0}/Applications ge problem vid uppdatering. Flytta installationen till någon av dessa platser</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Omnämnande</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} i {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Den lokala kopian av beatmappen för denna repris verkar skilja sig från det väntade. Den kan behöva uppdateras eller laddas ned igen</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Beatmappen för denna repris saknas</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Multiplayer-servern är strax tillbaka...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Multiplayer-servern startar om om {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Aktuellt regelset saknar autospel-mod!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Läser samlingar...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Pågående uppgifter</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Poängöverlägget är inaktiverat just nu. Det kan växlas med {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Skärmdump sparad! Klicka för att visa.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Skärmdumpar laddas upp för snabbt!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Det gick inte att ladda upp skärmdumpen</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Skärmdump uppladdad! Länken har kopierats till urklipp</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Efterföljande meddelanden har loggats. Klicka för att visa loggfiler</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Stöd för ritplatta inaktiveras på grund av fel: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Denna länktyp stöds inte än!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>Webbadressen {0} har ett protokoll som inte stöds eller är farligt och öppnas inte</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>En nyare version av type!beat har hittats ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Klicka här för att ladda ned den nya versionen, som kan installeras över den befintliga installationen</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Kontrollera med pakethanteraren / leverantören för att uppdatera type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Uppdateringen är redo att installeras. Klicka för att starta om!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Laddar upp skärmdump...</value>
   </data>
 </root>

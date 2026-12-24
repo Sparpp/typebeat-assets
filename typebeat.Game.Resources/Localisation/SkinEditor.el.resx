@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,43 +7,37 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="skin_editor" xml:space="preserve">
-    <value>Επεξεργαστής skin</value>
+  <data name="anchor" xml:space="preserve">
+    <value>Άγκυρα</value>
+  </data>
+  <data name="bring_to_front" xml:space="preserve">
+    <value>Μεταφορά μπροστά</value>
+  </data>
+  <data name="closest" xml:space="preserve">
+    <value>Πλησιέστερο</value>
   </data>
   <data name="components" xml:space="preserve">
     <value>Στοιχεία</value>
   </data>
-  <data name="scene_library" xml:space="preserve">
-    <value>Βιβλιοθήκη σκηνών</value>
-  </data>
-  <data name="song_select" xml:space="preserve">
-    <value>Επιλογή Τραγουδιού</value>
-  </data>
-  <data name="gameplay" xml:space="preserve">
-    <value>Παιχνίδι</value>
-  </data>
-  <data name="settings" xml:space="preserve">
-    <value>Ρυθμίσεις ({0})</value>
+  <data name="current_working_layer" xml:space="preserve">
+    <value>Τρέχον επίπεδο εργασίας</value>
   </data>
   <data name="currently_editing" xml:space="preserve">
-    <value>Επεξεργάσεσαι το </value>
+    <value>Σε επεξεργασία</value>
   </data>
-  <data name="revert_to_default_description" xml:space="preserve">
-    <value>Όλα τα στοιχεία διάταξης για τις στρώσεις στη συγκεκριμένη οθόνη θα επανέλθουν στις προεπιλεγμένες ρυθμίσεις.</value>
+  <data name="gameplay" xml:space="preserve">
+    <value>Gameplay</value>
   </data>
-  <data name="closest" xml:space="preserve">
-    <value>Κοντινότερο</value>
-  </data>
-  <data name="anchor" xml:space="preserve">
-    <value>Άγκυρα</value>
+  <data name="navigate_to_skinnable_screen" xml:space="preserve">
+    <value>Πήγαινε σε μια οθόνη με υποστήριξη skin από τη βιβλιοθήκη σκηνών</value>
   </data>
   <data name="origin" xml:space="preserve">
-    <value>Προέλευση</value>
+    <value>Αφετηρία</value>
   </data>
   <data name="reset_position" xml:space="preserve">
     <value>Επαναφορά θέσης</value>
@@ -100,13 +48,25 @@
   <data name="reset_scale" xml:space="preserve">
     <value>Επαναφορά κλίμακας</value>
   </data>
-  <data name="bring_to_front" xml:space="preserve">
-    <value>Μεταφορά μπροστά</value>
+  <data name="return_to_game" xml:space="preserve">
+    <value>Επιστροφή στο παιχνίδι</value>
+  </data>
+  <data name="revert_to_default_description" xml:space="preserve">
+    <value>Όλα τα στοιχεία διάταξης των επιπέδων στην τρέχουσα οθόνη θα επανέλθουν στις προεπιλογές</value>
+  </data>
+  <data name="scene_library" xml:space="preserve">
+    <value>Βιβλιοθήκη σκηνών</value>
   </data>
   <data name="send_to_back" xml:space="preserve">
-    <value>Αποστολή προς τα πίσω</value>
+    <value>Μεταφορά πίσω</value>
   </data>
-  <data name="current_working_layer" xml:space="preserve">
-    <value>Τρέχον στρώμα εργασίας</value>
+  <data name="settings" xml:space="preserve">
+    <value>Ρυθμίσεις ({0})</value>
+  </data>
+  <data name="skin_editor" xml:space="preserve">
+    <value>Επεξεργαστής skin</value>
+  </data>
+  <data name="song_select" xml:space="preserve">
+    <value>Επιλογή τραγουδιού</value>
   </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,85 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Beatmap redigeringsverktøy</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Editor.FinishEditingExternally	Fullfør redigering og importer endringer</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Bølgeformsopasitet</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Editor.AddBookmark	Legg til bokmerke</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Vis treffmarkører</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Editor.Autosave	Autolagring</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Beveg automatisk etter plassering av objekter</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Editor.BeatmapMountedExternally	Beatmapen er montert eksternt</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Timing
-</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Editor.BlankBeatmapCannotBeTested	Det er ingenting å spille ennå: legg til en tekstlinje før spillingen testes</value>
   </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Angi forhåndsvisningpunkt som nåværende tidspunkt</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>For redigering (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>For kompatibilitet (.osz)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Lag ny vanskelighetsgrad</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Editor.Bookmarks	Bokmerker</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
-    <value>Endre vanskelighetsgrad</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Slett vanskelighetsgrad</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>oppsett</value>
+    <value>Editor.ChangeDifficulty	Bytt vanskelighetsgrad</value>
   </data>
   <data name="compose_screen" xml:space="preserve">
-    <value>komponer</value>
+    <value>Editor.ComposeScreen	komponer</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>design</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Editor.CreateNewDifficulty	Opprett ny vanskelighetsgrad</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>timing</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Editor.DeleteDifficulty	Slett vanskelighetsgrad...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>bekreft</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Editor.EditExternally	Rediger eksternt...</value>
   </data>
-  <data name="playback_speed" xml:space="preserve">
-    <value>Avspillingshastighet</value>
+  <data name="export_failed" xml:space="preserve">
+    <value>Editor.ExportFailed	Eksport mislyktes!</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Test!</value>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Editor.ExportForEditing	For redigering (.typb)</value>
   </data>
-  <data name="timeline_waveform" xml:space="preserve">
-    <value>Bølgeform</value>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Editor.ExternalEditCleaningUp	Rydder opp...</value>
   </data>
-  <data name="timeline_ticks" xml:space="preserve">
-    <value>Ticks</value>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Editor.ExternalEditExporting	Eksporterer for redigering...</value>
   </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0}°</value>
-  </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (snapped)</value>
-  </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Begrens avstandssnap til nåværende tid</value>
-  </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Må være i redigeringsmodus for å håndtere redigeringslenker</value>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Editor.ExternalEditMountedExplanation	Alle endringer i den eksporterte mappen importeres til spillet, inkludert nye, endrede og slettede filer</value>
   </data>
   <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Feilet å lese redigeringslenken</value>
+    <value>Editor.FailedToParseEditorLink	Kunne ikke tolke editor-lenken</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Editor.ImportFailed	Import mislyktes!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Editor.MustBeInEditorToHandleLinks	Må være i editoren for å håndtere editor-lenker</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Editor.OpenFolder	Åpne mappe</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Editor.PlayFromStart	Spill fra låtens start</value>
+  </data>
+  <data name="playback_speed" xml:space="preserve">
+    <value>Editor.PlaybackSpeed	Avspillingshastighet</value>
+  </data>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Editor.RemoveClosestBookmark	Fjern nærmeste bokmerke</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Editor.ResetBookmarks	Tilbakestill bokmerker...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Editor.ResetPlaybackSpeed	Tilbakestill til 100 %</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>Editor.RotationSnapped	{0:0}° (festet)</value>
+  </data>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>Editor.RotationUnsnapped	{0:0}°</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Editor.RulesetNotSupportSaving	Lagring støttes ikke for dette regelsettet ennå, beklager!</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Editor.SeekBackwards	Søk bakover</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Editor.SeekForwards	Søk fremover</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Editor.SeekToEnd	Gå til siste objekt / låtslutt</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Editor.SeekToNextBookmark	Gå til neste bokmerke</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Editor.SeekToNextTimingPoint	Gå til neste timingpunkt</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Editor.SeekToPreviousBookmark	Gå til forrige bokmerke</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Editor.SeekToPreviousTimingPoint	Gå til forrige timingpunkt</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Editor.SeekToStart	Gå til første objekt / låtstart</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Editor.SelectTool	Velg</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Editor.SetPreviewPointToCurrent	Sett forhåndsvisningspunkt til gjeldende tid</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>Editor.SetupScreen	oppsett</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Editor.ShowStoryboard	Vis storyboard</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Editor.SubmitBeatmap	Send inn beatmap...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Editor.TestBeatmap	Test!</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Editor.Timeline	Tidslinje</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Editor.TimelineShowTimingChanges	Vis timingendringer</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>Editor.Timing	Timing</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>Editor.TimingScreen	timing</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionAutoBank	Sett tilleggslydbank til auto</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionDrumBank	Sett tilleggslydbank til trommer</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionNormalBank	Sett tilleggslydbank til normal</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionSoftBank	Sett tilleggslydbank til myk</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Editor.ToggleClapSound	Slå klappelyd av/på</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Editor.ToggleFinishSound	Slå avslutningslyd av/på</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Editor.ToggleNewCombo	Slå ny kombo av/på</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalAutoBank	Sett normal lydbank til auto</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalDrumBank	Sett normal lydbank til trommer</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalNormalBank	Sett normal lydbank til normal</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalSoftBank	Sett normal lydbank til myk</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Editor.TogglePause	Slå pause av/på</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Editor.ToggleWhistleSound	Slå plystrelyd av/på</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Editor.WaveformOpacity	Bølgeformens gjennomsiktighet</value>
   </data>
 </root>

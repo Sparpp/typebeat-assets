@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,82 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>értesítések</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Fiókmódosítás miatt kijelentkeztetés történt. Jelentkezz be újra</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>csak rád vár</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Egy műveletet megszakított egy megjelenő párbeszédpanel</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Futó feladatok</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Egy másik eszközről történt bejelentkezés miatt kijelentkeztetés történt ezen az eszközön</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Az online szolgáltatásokkal megszakadt a kapcsolat. A type!beat korlátozott funkcionalitással működik</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>A type!beat nem tud megfelelően hangot lejátszani.
+
+Próbálj meg másik, működő hangeszközt beállítani.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Az akkumulátor töltöttsége alacsony! Töltsd az eszközt, hogy ne szakadjon meg a játékmenet</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>Összes törlése</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Az akkumulátor töltöttségi szintje alacsony! Töltsd fel eszközöd, hogy elkerüld a játék közbeni megszakításokat.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Gyűjtemények importálása indul...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>A játék hangereje túl halk ahhoz, hogy bármit is hallj! Kattints ide a visszaállításhoz.</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>{0} gyűjtemény importálva</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>A jelenlegi ruleszet nem rendelkezik automatikus lejátszási móddal!</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>{0} / {1} gyűjtemény importálva</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! úgy tűnik, hogy nem tudja megfelelően lejátszani a hangot.\n\nKérjük, módosítsa az audioeszközt működő beállításra.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>A pontszámfedvény jelenleg le van tiltva. Ezt a {0} gomb megnyomásával válthatod.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>A(z) {0} URL nem támogatott vagy veszélyes protokollt használ, így nem lett megnyitva.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Egymást követő üzenetek naplózva lettek. Kattints, hogy megtekintsd a naplófájlokat.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Digitális rajztábla támogatás kikapcsolása e hiba miatt: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Digitális rajztábla figyelmezetetésbe ütközött, a rajztáblád lehet nem megfelelően fog működni. Kattints ide a támogatott rajztáblák teljes listájának megtekintéséhez.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Ez a link típus még nem támogatott!</value>
-  </data>
-  <data name="private_message_received" xml:space="preserve">
-    <value>Privát üzenetet kaptál "{0}" felhasználótól. Kattints az elolvasásához!</value>
-  </data>
-  <data name="your_name_was_mentioned" xml:space="preserve">
-    <value>A neved említve lett a csettben "{0}" által. Kattints, hogy megtudd miért!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} meghívott téged a "{1}" többjátékos meccsre! Kattints a csatlakozáshoz.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Nincs meg a beatmapod ehhez a visszajátszáshoz.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Letöltés: {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Hiányzó beatmap letöltése ehhez a visszajátszáshoz...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>A beatmap helyi változata ehhez a visszajátszáshoz más, mint elvárt. Lehet, hogy frissítened vagy újra le kell töltened.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Mostantól osu! {0} futtatod.
-Kattints, hogy lásd az újdonságokat!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Frissítés készen áll a telepítésre. Kattints az újraindításhoz!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Ez nem egy hivatalos kiadványa a játéknak. Pontszámok nem lesznek elküldve és egyéb online rendszerek nem biztos, hogy megfelelően működnek.</value>
+    <value>A visszajátszáshoz hiányzó beatmap letöltése...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
     <value>Frissítés letöltése...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>A type!beat futtatása {0} felhasználóként nem javítja a teljesítményt, megzavarhatja az integrációkat, és biztonsági kockázatot jelent. A játékot normál felhasználóként kell futtatni</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Tabletfigyelmeztetés történt, a tablet esetleg nem működik megfelelően. Kattints ide a támogatott tabletek listájához</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>A hibát automatikusan jelentettük a fejlesztőcsapatnak</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Exportálva: {0}! Kattints a megtekintéshez</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Exportálás: {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>A játék hangereje túl alacsony, semmi sem hallatszik! Kattints ide a visszaállításhoz</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>rád várunk</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>értesítések</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} meghívott a(z) "{1}" többjátékos meccsre! Kattints a csatlakozáshoz</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Naplók exportálva! Kattints a megtekintéshez</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Naplók exportálása...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>macOS-en, ha a type!beat nem az /Applications vagy a {0}/Applications mappában van, a frissítés problémákba ütközhet. A telepítést érdemes ezek egyikébe áthelyezni</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Említés</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} itt: {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>A visszajátszáshoz tartozó beatmap helyi példánya eltér a várttól. Lehet, hogy frissíteni vagy újra letölteni kell</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Nincs meg a visszajátszáshoz szükséges beatmap</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>A többjátékos szerver mindjárt visszajön...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>A többjátékos szerver újraindul: {0} múlva</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Az aktuális játékmódhoz nem érhető el autoplay mod!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Gyűjtemények beolvasása...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Futó feladatok</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>A pontszám-overlay jelenleg ki van kapcsolva. Ezt a(z) {0} megnyomásával lehet váltani</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Képernyőkép mentve! Kattints a megtekintéshez.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Túl gyorsan próbálsz képernyőképeket feltölteni!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>A képernyőkép feltöltése sikertelen</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Képernyőkép feltöltve! A link a vágólapra került</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>További üzenetek naplózva. Kattints a naplófájlok megtekintéséhez</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Tablettámogatás letiltva hiba miatt: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Ez a linktípus még nem támogatott!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>A(z) {0} URL nem támogatott vagy veszélyes protokollt használ, ezért nem nyílik meg</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>A type!beat újabb kiadása érhető el ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Kattints ide az új verzió letöltéséhez, amely a meglévő telepítés fölé telepíthető</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>A type!beat frissítéséhez fordulj a csomagkezelőhöz / szolgáltatóhoz!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>A frissítés telepítésre kész. Kattints az újraindításhoz!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Képernyőkép feltöltése...</value>
   </data>
 </root>

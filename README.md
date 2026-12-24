@@ -18,6 +18,8 @@ License 1.1).
 
 The shaders in `typebeat.Game.Resources/Shaders` were written for type!beat and are not osu!'s.
 
+The text in `typebeat.Game.Resources/Localisation` was written and translated for type!beat and is not osu!'s.
+
 The "osu!" and "ppy" branding is protected by trademark and is not covered by the licence.
 
 ## Building the package

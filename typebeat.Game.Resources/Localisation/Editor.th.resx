@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,87 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value> ตัวแก้ไขบีทแมพ</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>เสร็จสิ้นการแก้ไขและนำเข้าการเปลี่ยนแปลง</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>ความทึบของรูปคลื่น</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>เพิ่มบุ๊กมาร์ก</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>แสดงเครื่องหมายตี</value>
+  <data name="autosave" xml:space="preserve">
+    <value>บันทึกอัตโนมัติ</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>ค้นหาโดยอัตโนมัติหลังจากวางวัตถุ</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>บีตแมปถูกเมานต์จากภายนอก</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>เวลา</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>ยังไม่มีอะไรให้เล่น: เพิ่มบรรทัดเนื้อเพลงก่อนทดสอบการเล่น</value>
   </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>ตั้งจุดแสดงตัวอย่างเป็นเวลาปัจจุบัน</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>สำหรับการแก้ไข (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>สำหรับความเข้ากันได้ (.osz)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>สร้างระดับความยากใหม่</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>บุ๊กมาร์ก</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
     <value>เปลี่ยนระดับความยาก</value>
   </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>ลบระดับความยาก</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>ติดตั้ง</value>
-  </data>
   <data name="compose_screen" xml:space="preserve">
-    <value>เขียน</value>
+    <value>เรียบเรียง</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>ออกแบบ</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>สร้างระดับความยากใหม่</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>เวลา</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>ลบระดับความยาก...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>ตรวจสอบ</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>แก้ไขด้วยโปรแกรมภายนอก...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>ส่งออกไม่สำเร็จ!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>สำหรับแก้ไข (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>กำลังล้างข้อมูล...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>กำลังส่งออกเพื่อแก้ไข...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>การเปลี่ยนแปลงใดๆ ในโฟลเดอร์ที่ส่งออกจะถูกนำเข้าสู่เกม รวมถึงการเพิ่ม แก้ไข และลบไฟล์</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>แยกวิเคราะห์ลิงก์เครื่องมือแก้ไขไม่สำเร็จ</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>นำเข้าไม่สำเร็จ!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>ต้องอยู่ในโหมดแก้ไขจึงจะจัดการลิงก์เครื่องมือแก้ไขได้</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>เปิดโฟลเดอร์</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>เล่นจากจุดเริ่มต้นของเพลง</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
     <value>ความเร็วในการเล่น</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>ทดสอบ!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>รีเซ็ตเป็น 100%</value>
   </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0.0}°</value>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>รีเซ็ตบุ๊กมาร์ก...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>รีเซ็ตเป็น 100%</value>
   </data>
   <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0.0}° (สแนป)</value>
+    <value>{0:0}° (ปัดตามเส้นจังหวะ)</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>จำกัดระยะทางของตำแหน่ง snap เป็นเวลาปัจจุบัน</value>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>ต้องอยู่ในโหมดแก้ไขจึงจะจัดการลิงก์ของตัวแก้ไขได้</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>ข้ามไปข้างหน้า</value>
   </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>ไม่สามารถแยกแยะลิงก์ตัวแก้ไขได้</value>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>ไปที่วัตถุสุดท้าย / จุดสิ้นสุดของเพลง</value>
   </data>
-  <data name="timeline" xml:space="preserve">
+  <data name="seek_forwards" xml:space="preserve">
+    <value>ไปที่บุ๊กมาร์กถัดไป</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>ไปที่จุดจังหวะเวลาถัดไป</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>ไปที่บุ๊กมาร์กก่อนหน้า</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>ไปที่จุดจังหวะเวลาก่อนหน้า</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>ไปที่วัตถุแรก / จุดเริ่มต้นของเพลง</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>เลือก</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>ตั้งจุดตัวอย่างเป็นเวลาปัจจุบัน</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>ตั้งค่า</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>แสดงสตอรีบอร์ด</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>ส่งบีตแมป...</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>ทดสอบ!</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
     <value>ไทม์ไลน์</value>
   </data>
-  <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>แสดงการเปลี่ยนแปลงของจังหวะ</value>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>แสดงการเปลี่ยนจังหวะเวลา</value>
   </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>แสดงติ๊ก</value>
+  <data name="timeline" xml:space="preserve">
+    <value>จังหวะเวลา</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>จังหวะเวลา</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงเสริมเป็นอัตโนมัติ</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงเสริมเป็นกลอง</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงเสริมเป็นปกติ</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงเสริมเป็นนุ่ม</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>สลับเสียงปรบมือ</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>สลับเสียงจบ</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>สลับคอมโบใหม่</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงปกติเป็นอัตโนมัติ</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงปกติเป็นกลอง</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงปกติเป็นปกติ</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>ตั้งแบงก์เสียงปกติเป็นนุ่ม</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>สลับหยุดชั่วคราว</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>สลับเสียงผิวปาก</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>ความทึบของรูปคลื่น</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>บุ๊กมาร์กทั้งหมด</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>อุ๊ย แก้ไขต่อ</value>
   </data>
 </root>

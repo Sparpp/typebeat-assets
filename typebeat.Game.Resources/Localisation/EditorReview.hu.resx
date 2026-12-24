@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>A(z) {0} már frissül</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>A módosításaid a v{0} verzióból indultak</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>A módosításaid egy régebbi verzióból indultak</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>A módosításaid átalakítása sikertelen</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Helyi módosítások átalakítása ellenőrzési jelölésekké</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>A módosításaid a pálya egy régebbi verziójából indultak, ezért az átalakítás azt is megjelöli, amit a mapper azóta módosított, mintha vissza kellene vonni. Átalakítod mégis?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Ez a pályatípus nem alakítható át</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} módosítás már meg volt jelölve</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 módosítás már meg volt jelölve</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>elérted a jelölések maximumát, {0} módosítás kimaradt</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>elérted a jelölések maximumát, 1 módosítás kimaradt</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} jelölés jött létre a módosításaidból</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 jelölés jött létre a módosításaidból</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Helyi módosítások átalakítása...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Szakmai ellenőrzésem törlése</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Törlöd {0} szakmai ellenőrzését?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Törlöd a szakmai ellenőrzésedet?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Ez a nehézség már nem része a pályának</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Csak feltöltött nehézségek ellenőrizhetők</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Módosítások elvetése</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Felülírod a másolatodat a szerveren lévő pályával? A módosításaid elvesznek</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} jelölés el lett távolítva</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 jelölés el lett távolítva</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Korábbi verziók ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Pálya lekérése...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Pálya lekérése ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} jelölés</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 jelölés</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Jelölés frissítve</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Javítottnak jelölve</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Jelölés áthelyezve. Küldd be újra a szakmai ellenőrzést</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Jelölés újranyitva</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Jelölés visszavonva</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Nem javítandónak jelölve</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>A nem mentett módosításaid megmaradtak</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Nem mentett módosítások visszaállítva</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Nem mentett módosítások visszaállítva, de ez a nehézség azóta változott, ezért mentés előtt ellenőrizd őket</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Rejtett ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Elrejtés</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Szakmai ellenőrzések betöltése...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>A helyi pályád eltér a szerveren lévőtől</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>A pálya frissült az átalakítás közben, próbáld újra</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>A szakmai ellenőrzést az eredeti pályán kell elvégezni</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>A pályának újabb verziója lett feltöltve</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Ez a szakmai ellenőrzés vagy jelölés már nem létezik</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Még nincs szakmai ellenőrzés</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Ez a pálya jelenleg nem ellenőrizhető</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Az összes módosításod már meg van jelölve</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nincs mit átalakítani, a helyi pályád megegyezik a szerveren lévővel</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>A másolatod a pálya régebbi verziója</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>A másolatod már nem egyezik a szerveren lévő pályával</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>A saját pályádat nem ellenőrizheted</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (te)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>ellenőrzés</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>ellenőrzés folyamatban</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Szakmai ellenőrzés törölve</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>elérted a jelölések maximumát</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>A szakmai ellenőrzésed megtelt ({0} jelölés)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Szakmai ellenőrzés elrejtve</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Szakmai ellenőrzés elküldve</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Szakmai ellenőrzés megjelenítve</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Ez a nehézség nincs a szerveren</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>ellenőrzés folyamatban (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Ehhez a pályához nem érhetők el szakmai ellenőrzések</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Csak feltöltött pályák ellenőrizhetők</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Megválaszolt jelölések mutatása</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Jelentkezz be a pályák ellenőrzéséhez</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Jelentkezz be a szakmai ellenőrzések megtekintéséhez és írásához</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Szakmai ellenőrzés indítása</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>A szakmai ellenőrzések még töltődnek</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Ellenőrzés leállítása</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Beküldés</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Ez a verzió</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Próbáld újra</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Megjelenítés</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Ismeretlen játékos</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} el nem küldött jelölés</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 el nem küldött jelölés</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>A jelöléseid jelenleg nem küldhetők el</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>A frissítés felülírja a másolatodat, és elvesznek a nem mentett módosításaid itt: {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Másolatom frissítése</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>{0} frissítése</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Valami hiba történt. Próbáld újra egy pillanat múlva</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>A szakmai ellenőrzésed</value>
+  </data>
+</root>

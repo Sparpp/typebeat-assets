@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,40 +7,37 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="maintenance_section_header" xml:space="preserve">
-    <value>Vedligeholdelse</value>
+  <data name="all_beatmaps_up_to_date" xml:space="preserve">
+    <value>Alle beatmaps er opdaterede</value>
   </data>
-  <data name="select_directory" xml:space="preserve">
-    <value>Vælg en mappe</value>
+  <data name="all_offsets_reset" xml:space="preserve">
+    <value>Alle offsets er nulstillet!</value>
   </data>
-  <data name="migration_in_progress" xml:space="preserve">
-    <value>Migrering er i gang</value>
+  <data name="beatmap_update_check_unavailable" xml:space="preserve">
+    <value>Kunne ikke få forbindelse til serveren</value>
   </data>
-  <data name="migration_description" xml:space="preserve">
-    <value>Dette kan tage et par minutter afhængigt af hastigheden af din(e) disk(e).</value>
+  <data name="beatmaps_updated" xml:space="preserve">
+    <value>Opdaterede {0} af {1} beatmaps</value>
   </data>
-  <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>Undgå venligst at interagere med spillet!</value>
+  <data name="checking_beatmaps_for_updates" xml:space="preserve">
+    <value>Søger efter opdateringer ({0} af {1})</value>
   </data>
-  <data name="select_new_location" xml:space="preserve">
-    <value>Vær venlig at vælge en ny placering</value>
-  </data>
-  <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>Dette sted har allerede en version af osu! installeret. Brug disse data i stedet?</value>
+  <data name="delete_all_beatmap_videos" xml:space="preserve">
+    <value>Slet ALLE beatmap-videoer</value>
   </data>
   <data name="delete_all_beatmaps" xml:space="preserve">
     <value>Slet ALLE beatmaps</value>
   </data>
-  <data name="delete_all_beatmap_videos" xml:space="preserve">
-    <value>Slet ALLE beatmap videoer</value>
+  <data name="delete_all_collections" xml:space="preserve">
+    <value>Slet ALLE samlinger</value>
   </data>
-  <data name="reset_all_offsets" xml:space="preserve">
-    <value>Nulstil ALLE beatmap forskydninger</value>
+  <data name="delete_all_mod_presets" xml:space="preserve">
+    <value>Slet ALLE mod-presets</value>
   </data>
   <data name="delete_all_scores" xml:space="preserve">
     <value>Slet ALLE scores</value>
@@ -94,8 +45,47 @@
   <data name="delete_all_skins" xml:space="preserve">
     <value>Slet ALLE skins</value>
   </data>
-  <data name="delete_all_collections" xml:space="preserve">
-    <value>Slet ALLE samlinger</value>
+  <data name="deleted_all_collections" xml:space="preserve">
+    <value>Alle samlinger er slettet!</value>
+  </data>
+  <data name="deleted_all_mod_presets" xml:space="preserve">
+    <value>Alle mod-presets er slettet!</value>
+  </data>
+  <data name="locally_modified_beatmaps_skipped" xml:space="preserve">
+    <value>sprang {0} maps med lokale ændringer over</value>
+  </data>
+  <data name="maintenance_section_header" xml:space="preserve">
+    <value>Vedligeholdelse</value>
+  </data>
+  <data name="migration_description" xml:space="preserve">
+    <value>Det kan tage nogle minutter afhængigt af diskenes hastighed</value>
+  </data>
+  <data name="migration_in_progress" xml:space="preserve">
+    <value>Migrering i gang</value>
+  </data>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>Ingen samlinger at slette!</value>
+  </data>
+  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
+    <value>Ingen mod-presets at slette!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>Ingen mod-presets at gendanne!</value>
+  </data>
+  <data name="no_videos_found_to_delete" xml:space="preserve">
+    <value>Ingen videoer at slette!</value>
+  </data>
+  <data name="prohibited_interact_during_migration" xml:space="preserve">
+    <value>Undgå at bruge spillet!</value>
+  </data>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>Nulstil ALLE beatmap-offsets</value>
+  </data>
+  <data name="reset_all_settings" xml:space="preserve">
+    <value>Nulstil indstillinger til standard</value>
+  </data>
+  <data name="reset_all_settings_confirmation" xml:space="preserve">
+    <value>Nulstil alle indstillinger til standard?</value>
   </data>
   <data name="restore_all_hidden_difficulties" xml:space="preserve">
     <value>Gendan alle skjulte sværhedsgrader</value>
@@ -103,31 +93,25 @@
   <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
     <value>Gendan alle nyligt slettede beatmaps</value>
   </data>
-  <data name="delete_all_mod_presets" xml:space="preserve">
-    <value>Slet ALLE indstillinger for mod-forudindstillinger</value>
-  </data>
   <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>Gendan alle nyligt slettede mod-forudindstillinger</value>
-  </data>
-  <data name="deleted_all_collections" xml:space="preserve">
-    <value>Slet alle samlinger!</value>
-  </data>
-  <data name="no_collections_found_to_delete" xml:space="preserve">
-    <value>Ingen kollektioner fundet til sletningen!</value>
-  </data>
-  <data name="deleted_all_mod_presets" xml:space="preserve">
-    <value>Slettede alle modifikations-forudindstillinger!</value>
-  </data>
-  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
-    <value>Ingen modifikations-forudindstillinger fundet til sletning!</value>
+    <value>Gendan alle nyligt slettede mod-presets</value>
   </data>
   <data name="restored_all_deleted_mod_presets" xml:space="preserve">
-    <value>Genoprettede alle modifikations-forudindstillinger!</value>
+    <value>Alle slettede mod-presets er gendannet!</value>
   </data>
-  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
-    <value>Ingen modifikations-forudindstillinger fundet til gendannelse!</value>
+  <data name="select_directory" xml:space="preserve">
+    <value>Vælg mappe</value>
   </data>
-  <data name="stable_directory_select_header" xml:space="preserve">
-    <value>Vælg venligst installationsplaceringen for osu!stable</value>
+  <data name="select_new_location" xml:space="preserve">
+    <value>Vælg en ny placering</value>
+  </data>
+  <data name="target_directory_already_installed_osu" xml:space="preserve">
+    <value>Målmappen ser ud til allerede at have en type!beat-installation. Brug de data i stedet? type!beat genstarter</value>
+  </data>
+  <data name="update_all_beatmaps" xml:space="preserve">
+    <value>Opdatér alle beatmaps</value>
+  </data>
+  <data name="updating_beatmaps" xml:space="preserve">
+    <value>Opdaterer beatmaps ({0} af {1})</value>
   </data>
 </root>

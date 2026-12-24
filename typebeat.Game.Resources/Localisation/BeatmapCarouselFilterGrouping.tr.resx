@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.AndOverWpm (int wpm)	{0} WPM ve üzeri</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.BelowStars (int quantity) PLURAL	Yıldız altı: {0}</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.EnabledOnIntro	İntroda etkin</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.Favourites	Favoriler</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.LastMonth	Geçen ay</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Geçen hafta</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.MinutesOrLess (int quantity) PLURAL	Dakika veya daha az: {0}</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.MonthsAgo (int quantity) PLURAL	Ay önce: {0}</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Mapların</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Hiç</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Giriş ayarlanmamış</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.NoLanguageSet	Dil ayarlanmamış</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.NotInCollection	Koleksiyonda değil</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.NotOnIntro	İntroda değil</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>{0} BPM üzeri</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverMinutes (int quantity) PLURAL	Dakika üzeri: {0}</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverMonthsAgo (int quantity) PLURAL	Ay öncesinden eski: {0}</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverStars (int quantity) PLURAL	Yıldız üzeri: {0}</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0} ile {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.Stars (int quantity) PLURAL	Yıldız: {0}</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Bugün</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>{0} BPM altı</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>{0} WPM altı</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Oynanmamış</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Unranked</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Kaynaksız</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.Yesterday	Dün</value>
+  </data>
+</root>

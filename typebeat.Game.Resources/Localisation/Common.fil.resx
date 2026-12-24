@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,108 +7,147 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="back" xml:space="preserve">
-    <value>Balik</value>
-  </data>
-  <data name="next" xml:space="preserve">
-    <value>Sunod</value>
-  </data>
-  <data name="finish" xml:space="preserve">
-    <value>Natapos</value>
-  </data>
-  <data name="enabled" xml:space="preserve">
-    <value>Nakabukas</value>
-  </data>
-  <data name="disabled" xml:space="preserve">
-    <value>Nakapatay</value>
-  </data>
-  <data name="default" xml:space="preserve">
-    <value>Default</value>
-  </data>
-  <data name="export" xml:space="preserve">
-    <value>I-export</value>
-  </data>
-  <data name="width" xml:space="preserve">
-    <value>Lapad</value>
-  </data>
-  <data name="height" xml:space="preserve">
-    <value>Haba</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>Dina-download na...</value>
-  </data>
-  <data name="importing" xml:space="preserve">
-    <value>Ini-import na...</value>
-  </data>
-  <data name="deselect_all" xml:space="preserve">
-    <value>Alisin Lahat</value>
-  </data>
-  <data name="select_all" xml:space="preserve">
-    <value>Piliin Lahat</value>
+    <value>Bumalik</value>
   </data>
   <data name="beatmaps" xml:space="preserve">
-    <value>Mga Beatmap</value>
+    <value>Mga beatmap</value>
   </data>
-  <data name="scores" xml:space="preserve">
-    <value>Mga Iskor</value>
+  <data name="beatmaps_count" xml:space="preserve">
+    <value>{0} beatmap|{0} beatmap</value>
   </data>
-  <data name="skins" xml:space="preserve">
-    <value>Mga Skin</value>
+  <data name="caps_lock" xml:space="preserve">
+    <value>Caps Lock</value>
+  </data>
+  <data name="caps_lock_is_active" xml:space="preserve">
+    <value>Aktibo ang Caps Lock</value>
+  </data>
+  <data name="clone" xml:space="preserve">
+    <value>I-clone</value>
   </data>
   <data name="collections" xml:space="preserve">
-    <value>Mga Koleksyon</value>
-  </data>
-  <data name="mod_presets" xml:space="preserve">
-    <value>Mga preset ng mod</value>
-  </data>
-  <data name="name" xml:space="preserve">
-    <value>Pangalan</value>
-  </data>
-  <data name="description" xml:space="preserve">
-    <value>Deskripsyon</value>
-  </data>
-  <data name="menu_bar_file" xml:space="preserve">
-    <value>File</value>
-  </data>
-  <data name="menu_bar_edit" xml:space="preserve">
-    <value>I-edit</value>
-  </data>
-  <data name="menu_bar_view" xml:space="preserve">
-    <value>Tingnan</value>
-  </data>
-  <data name="undo" xml:space="preserve">
-    <value>Ibalik sa dati</value>
-  </data>
-  <data name="redo" xml:space="preserve">
-    <value>Ulitin</value>
-  </data>
-  <data name="cut" xml:space="preserve">
-    <value>Gupitin</value>
+    <value>Mga koleksyon</value>
   </data>
   <data name="copy" xml:space="preserve">
     <value>Kopyahin</value>
   </data>
-  <data name="paste" xml:space="preserve">
-    <value>I-paste</value>
+  <data name="copy_link" xml:space="preserve">
+    <value>Kopyahin ang link</value>
   </data>
-  <data name="clone" xml:space="preserve">
-    <value>Clone</value>
+  <data name="cut" xml:space="preserve">
+    <value>I-cut</value>
+  </data>
+  <data name="default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="delete_with_confrmation" xml:space="preserve">
+    <value>Burahin...</value>
+  </data>
+  <data name="description" xml:space="preserve">
+    <value>Paglalarawan</value>
+  </data>
+  <data name="deselect_all" xml:space="preserve">
+    <value>Alisin lahat ng pili</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>Mga detalye...</value>
+  </data>
+  <data name="disabled" xml:space="preserve">
+    <value>Naka-disable</value>
+  </data>
+  <data name="download" xml:space="preserve">
+    <value>I-download</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Dina-download...</value>
+  </data>
+  <data name="enabled" xml:space="preserve">
+    <value>Naka-enable</value>
   </data>
   <data name="exit" xml:space="preserve">
-    <value>Umalis</value>
+    <value>Lumabas</value>
   </data>
-  <data name="caps_lock_is_active" xml:space="preserve">
-    <value>Ang caps lock ay naka-active</value>
+  <data name="export" xml:space="preserve">
+    <value>I-export</value>
   </data>
-  <data name="revert_to_default" xml:space="preserve">
-    <value>Ibalik sa dati</value>
+  <data name="finish" xml:space="preserve">
+    <value>Tapusin</value>
   </data>
   <data name="general" xml:space="preserve">
     <value>Pangkalahatan</value>
+  </data>
+  <data name="go_to_beatmap" xml:space="preserve">
+    <value>Pumunta sa beatmap</value>
+  </data>
+  <data name="height" xml:space="preserve">
+    <value>Taas</value>
+  </data>
+  <data name="importing" xml:space="preserve">
+    <value>Ini-import...</value>
+  </data>
+  <data name="items_count" xml:space="preserve">
+    <value>{0} item|{0} item</value>
+  </data>
+  <data name="manage" xml:space="preserve">
+    <value>Pamahalaan...</value>
+  </data>
+  <data name="mapper" xml:space="preserve">
+    <value>Mapper</value>
+  </data>
+  <data name="menu_bar_edit" xml:space="preserve">
+    <value>I-edit</value>
+  </data>
+  <data name="menu_bar_file" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="menu_bar_view" xml:space="preserve">
+    <value>Tingnan</value>
+  </data>
+  <data name="mod_presets" xml:space="preserve">
+    <value>Mga mod preset</value>
+  </data>
+  <data name="name" xml:space="preserve">
+    <value>Pangalan</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>Susunod</value>
+  </data>
+  <data name="open_link" xml:space="preserve">
+    <value>Buksan</value>
+  </data>
+  <data name="paste" xml:space="preserve">
+    <value>I-paste</value>
+  </data>
+  <data name="redo" xml:space="preserve">
+    <value>I-redo</value>
+  </data>
+  <data name="rename" xml:space="preserve">
+    <value>Palitan ang pangalan</value>
+  </data>
+  <data name="revert_to_default" xml:space="preserve">
+    <value>Ibalik sa default</value>
+  </data>
+  <data name="scores" xml:space="preserve">
+    <value>Mga iskor</value>
+  </data>
+  <data name="select_all" xml:space="preserve">
+    <value>Piliin lahat</value>
+  </data>
+  <data name="skins" xml:space="preserve">
+    <value>Mga skin</value>
+  </data>
+  <data name="undo" xml:space="preserve">
+    <value>I-undo</value>
+  </data>
+  <data name="view_in_browser" xml:space="preserve">
+    <value>Tingnan sa browser</value>
+  </data>
+  <data name="width" xml:space="preserve">
+    <value>Lapad</value>
   </data>
 </root>

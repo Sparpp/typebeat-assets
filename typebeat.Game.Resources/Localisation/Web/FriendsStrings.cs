@@ -1,6 +1,3 @@
-﻿// Copyright (c) ppy Pty Ltd <contact@ppy.sh>. Licensed under the MIT Licence.
-// See the LICENCE file in the repository root for full licence text.
-
 using osu.Framework.Localisation;
 
 namespace typebeat.Game.Resources.Localisation.Web
@@ -10,34 +7,24 @@ namespace typebeat.Game.Resources.Localisation.Web
         private const string prefix = @"typebeat.Game.Resources.Localisation.Web.Friends";
 
         /// <summary>
-        /// "You have been blocked by this user."
+        /// "Add friend"
         /// </summary>
-        public static LocalisableString Blocked => new TranslatableString(getKey(@"blocked"), @"You have been blocked by this user.");
+        public static LocalisableString ButtonsAdd => new TranslatableString(getKey(@"buttons_add"), @"Add friend");
 
         /// <summary>
-        /// "friends"
+        /// "You can't add yourself"
         /// </summary>
-        public static LocalisableString TitleCompact => new TranslatableString(getKey(@"title_compact"), @"friends");
+        public static LocalisableString ButtonsDisabled => new TranslatableString(getKey(@"buttons_disabled"), @"You can't add yourself");
 
         /// <summary>
-        /// "Friend limit reached"
+        /// "Remove friend"
         /// </summary>
-        public static LocalisableString TooMany => new TranslatableString(getKey(@"too_many"), @"Friend limit reached");
+        public static LocalisableString ButtonsRemove => new TranslatableString(getKey(@"buttons_remove"), @"Remove friend");
 
         /// <summary>
-        /// "add friend"
+        /// "Friends"
         /// </summary>
-        public static LocalisableString ButtonsAdd => new TranslatableString(getKey(@"buttons.add"), @"add friend");
-
-        /// <summary>
-        /// "followers"
-        /// </summary>
-        public static LocalisableString ButtonsDisabled => new TranslatableString(getKey(@"buttons.disabled"), @"followers");
-
-        /// <summary>
-        /// "remove friend"
-        /// </summary>
-        public static LocalisableString ButtonsRemove => new TranslatableString(getKey(@"buttons.remove"), @"remove friend");
+        public static LocalisableString TitleCompact => new TranslatableString(getKey(@"title_compact"), @"Friends");
 
         private static string getKey(string key) => $@"{prefix}:{key}";
     }

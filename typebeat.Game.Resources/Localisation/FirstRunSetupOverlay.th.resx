@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>มาเริ่มกันเลย</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>คลิกเพื่อกลับไปยังหน้าการตั้งค่าครั้งแรกได้ทุกเมื่อ</value>
+    <value>ตั้งค่า type!beat ให้เหมาะกับคุณ</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
+  <data name="demucs_description" xml:space="preserve">
     <value>การตั้งค่าครั้งแรก</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>ตั้งค่า osu! ให้เหมาะสำหรับคุณ</value>
+    <value>ตั้งค่า type!beat ให้เหมาะกับคุณ</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>ยินดีต้อนรับ</value>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>ตั้งค่าครั้งแรก</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>ยินดีต้อนรับสู่ตัวช่วยการตั้งค่าครั้งแรก
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>เริ่มต้นใช้งาน</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>ติดตั้ง Demucs</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>ติดตั้งตัวจัดแนวอัตโนมัติในเครื่อง</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>ตัวจัดแนวอัตโนมัติ</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>ติดตั้งตัวจัดจังหวะในเครื่อง</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>แมปแนะนำ</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>เมื่อสร้างแมป type!beat สามารถใช้ตัวจัดแนว ML เพื่อจับจังหวะเวลาของเนื้อเพลงให้ตรงกับเสียงได้
 
-osu! เป็นเกมที่สามารถปรับแต่งได้อย่างหลากหลาย และการเข้าไปที่หน้าการตั้งค่าทันทีตั้งแต่เปิดเกมอาจทำให้คุณท้อได้ เราจะช่วยให้คุณจัดการตัวเลือกที่สำคัญ ๆ ก่อน เพื่อให้มั่นใจได้ว่าประสบการณ์ครั้งแรกของคุณนั้นเป็นไปอย่างราบลื่น</value>
+ตัวจัดแนวทำงานบนเครื่องของคุณเอง ต้องดาวน์โหลดประมาณ 4-5 GB และคุ้มค่าที่จะติดตั้งหากมีการ์ดจอดีหรือ CPU เร็ว
+
+ติดตั้งตัวจัดแนวภายหลังได้ทุกเมื่อจากการตั้งค่า</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>แมปแนะนำ</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>ขนาดของเมนูสามารถปรับได้ตามที่คุณต้องการ</value>
+    <value>ปรับขนาดอินเทอร์เฟซของ type!beat ได้ตามต้องการ</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>พฤติกรรม</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>ค่าเริ่มต้นแบบใหม่ได้ถูกเพิ่มเข้าใน osu! เพื่อพัฒนาประสบการณ์ของผู้เล่นและทำให้ osu! เข้าถึงง่ายสำหรับทุกคน
+  <data name="welcome_description" xml:space="preserve">
+    <value>ยินดีต้อนรับสู่ตัวช่วยตั้งค่าครั้งแรก!
 
-พวกเราขอแนะนำให้ลองค่าเริ่มต้นแบบใหม่นี้ แต่ถ้าคุณถนัดกับเวอร์ชั่นดั้งเดิมของ osu! ล่ะก็ คุณก็สามารถเปลี่ยนไปใช้แบบเดิมได้ทุกเมื่อ</value>
+type!beat ปรับแต่งได้มาก และการเข้าไปที่การตั้งค่าเลยอาจทำให้ท่วมท้นได้บางครั้ง ตัวช่วยนี้จะช่วยเลือกสิ่งสำคัญให้เสร็จก่อน เพื่อให้เริ่มต้นได้อย่างราบรื่น!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>ค่าเริ่มต้นแบบใหม่</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>ค่าเริ่มต้นแบบดั้งเดิม</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>ล้มเหลว</value>
   </data>
 </root>

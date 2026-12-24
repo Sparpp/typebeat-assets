@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,21 +7,74 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_text" xml:space="preserve">
-    <value>Varning</value>
-  </data>
-  <data name="deletion_header_text" xml:space="preserve">
-    <value>Är du säker att du vill ta bort följande:</value>
-  </data>
-  <data name="confirm" xml:space="preserve">
-    <value>Ja. kör på.</value>
+  <data name="beatmap_clear_scores_body_text" xml:space="preserve">
+    <value>Alla lokala poäng på {0}</value>
   </data>
   <data name="cancel" xml:space="preserve">
     <value>Nej! Avbryt uppdraget</value>
+  </data>
+  <data name="confirm" xml:space="preserve">
+    <value>Ja. Kör</value>
+  </data>
+  <data name="confirm_abort_match_header_text" xml:space="preserve">
+    <value>Ska matchen verkligen avbrytas?</value>
+  </data>
+  <data name="confirm_discard_changes_body_text" xml:space="preserve">
+    <value>Alla osparade ändringar förkastas</value>
+  </data>
+  <data name="confirm_discard_changes_cancel_button" xml:space="preserve">
+    <value>Nej, det var ett misstag</value>
+  </data>
+  <data name="confirm_discard_changes_header_text" xml:space="preserve">
+    <value>Ska det verkligen gå tillbaka?</value>
+  </data>
+  <data name="confirm_exit_body_text" xml:space="preserve">
+    <value>Sista chansen att vända</value>
+  </data>
+  <data name="confirm_exit_body_text_ongoing_operations" xml:space="preserve">
+    <value>Några bakgrundsåtgärder pågår och avbryts om det fortsätter:
+
+{0}</value>
+  </data>
+  <data name="confirm_exit_body_text_other_ongoing_operations" xml:space="preserve">
+    <value>Några bakgrundsåtgärder pågår och avbryts om det fortsätter:
+
+{0}
+
+och {1} andra åtgärder.</value>
+  </data>
+  <data name="confirm_exit_cancel_button" xml:space="preserve">
+    <value>Bara lite till...</value>
+  </data>
+  <data name="confirm_exit_header_text" xml:space="preserve">
+    <value>Ska type!beat verkligen avslutas?</value>
+  </data>
+  <data name="confirm_exit_multiplayer_match_body_text" xml:space="preserve">
+    <value>Ska denna multiplayer-match verkligen lämnas?</value>
+  </data>
+  <data name="confirm_exit_ok_button" xml:space="preserve">
+    <value>Släpp ut mig!</value>
+  </data>
+  <data name="delete_comment_body_text" xml:space="preserve">
+    <value>Ska kommentaren verkligen tas bort?</value>
+  </data>
+  <data name="deletion_header_text" xml:space="preserve">
+    <value>Ska följande verkligen tas bort:</value>
+  </data>
+  <data name="external_link_body_text" xml:space="preserve">
+    <value>Ska följande länk verkligen öppnas i en webbläsare?
+
+{0}</value>
+  </data>
+  <data name="external_link_ok_button" xml:space="preserve">
+    <value>Öppna i webbläsare</value>
+  </data>
+  <data name="header_text" xml:space="preserve">
+    <value>Varning</value>
   </data>
 </root>

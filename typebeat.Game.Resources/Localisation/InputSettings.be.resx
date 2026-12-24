@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,57 +7,75 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="input_section_header" xml:space="preserve">
-    <value>Увод</value>
+  <data name="action_has_no_key_binding" xml:space="preserve">
+    <value>(няма)</value>
   </data>
-  <data name="global_key_binding_header" xml:space="preserve">
-    <value>Глабальныя</value>
-  </data>
-  <data name="overlays_section" xml:space="preserve">
-    <value>Накладкі</value>
-  </data>
-  <data name="song_select_section" xml:space="preserve">
-    <value>Выбар песні</value>
-  </data>
-  <data name="in_game_section" xml:space="preserve">
-    <value>У гульні</value>
-  </data>
-  <data name="replay_section" xml:space="preserve">
-    <value>Паўтор</value>
+  <data name="apply_new_binding" xml:space="preserve">
+    <value>Прымяніць новае</value>
   </data>
   <data name="audio_section" xml:space="preserve">
-    <value>Аўдыа</value>
+    <value>Аўдыё</value>
+  </data>
+  <data name="clear_binding_button" xml:space="preserve">
+    <value>Ачысціць прывязку</value>
+  </data>
+  <data name="device" xml:space="preserve">
+    <value>Прылада: {0}</value>
+  </data>
+  <data name="disable_raw_keyboard" xml:space="preserve">
+    <value>Адключыць неапрацаваны ўвод з клавіятуры</value>
+  </data>
+  <data name="disable_raw_keyboard_tooltip" xml:space="preserve">
+    <value>паспрабуй, калі клавішы прапускаюцца або двоцца (патрэбны перазапуск)</value>
   </data>
   <data name="editor_section" xml:space="preserve">
     <value>Рэдактар</value>
   </data>
   <data name="editor_test_play_section" xml:space="preserve">
-    <value>Рэдактар: Тэст карты</value>
+    <value>Тэставая гульня</value>
   </data>
-  <data name="reset_section_button" xml:space="preserve">
-    <value>Скінуць усё у гэтай секцыі</value>
+  <data name="global_key_binding_header" xml:space="preserve">
+    <value>Агульныя</value>
   </data>
-  <data name="key_binding_panel_header" xml:space="preserve">
-    <value>канфігурацыя клавіш</value>
-  </data>
-  <data name="key_binding_panel_description" xml:space="preserve">
-    <value>Наладзьце свае клавішы!</value>
-  </data>
-  <data name="key_binding_conflict_detected" xml:space="preserve">
-    <value>Прывязка, якую вы абралі, канфліктуе з іншай існуючай прывязкай.</value>
+  <data name="input_section_header" xml:space="preserve">
+    <value>Увод</value>
   </data>
   <data name="keep_existing_binding" xml:space="preserve">
-    <value>Захаваць існуючую</value>
+    <value>Пакінуць існуючую</value>
   </data>
-  <data name="apply_new_binding" xml:space="preserve">
-    <value>Ужываць новую</value>
+  <data name="key_binding_conflict_detected" xml:space="preserve">
+    <value>Абраная прывязка канфліктуе з іншай існуючай</value>
   </data>
-  <data name="action_has_no_key_binding" xml:space="preserve">
-    <value>(няма)</value>
+  <data name="key_binding_panel_description" xml:space="preserve">
+    <value>Наладзь свае клавішы!</value>
+  </data>
+  <data name="key_binding_panel_header" xml:space="preserve">
+    <value>налада клавіш</value>
+  </data>
+  <data name="keyboard" xml:space="preserve">
+    <value>Клавіятура</value>
+  </data>
+  <data name="overlays_section" xml:space="preserve">
+    <value>Накладанні</value>
+  </data>
+  <data name="press_akey_combination_to" xml:space="preserve">
+    <value>Націсні спалучэнне клавіш для новай прывязкі...</value>
+  </data>
+  <data name="replay_section" xml:space="preserve">
+    <value>Паўтор</value>
+  </data>
+  <data name="reset_section_button" xml:space="preserve">
+    <value>Скінуць усе прывязкі ў раздзеле</value>
+  </data>
+  <data name="restart_to_apply" xml:space="preserve">
+    <value>Каб змены ўступілі ў сілу, перазапусці гульню</value>
+  </data>
+  <data name="song_select_section" xml:space="preserve">
+    <value>Выбар песні</value>
   </data>
 </root>

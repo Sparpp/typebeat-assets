@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM sau mai mult</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Sub {0} stea|Sub {0} stele|Sub {0} de stele</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Activat la intro</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Favorite</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Luna trecută</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Săptămâna trecută</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} minut sau mai puțin|{0} minute sau mai puțin|{0} de minute sau mai puțin</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>Acum {0} lună|Acum {0} luni|Acum {0} de luni</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Hărțile mele</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Fără intro setat</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Fără limbă setată</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Nu e în colecție</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Nu e la intro</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Altele</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Peste {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Peste {0} minut|Peste {0} minute|Peste {0} de minute</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Acum peste {0} lună|Acum peste {0} luni|Acum peste {0} de luni</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Peste {0} stea|Peste {0} stele|Peste {0} de stele</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0} până la {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} stea|{0} stele|{0} de stele</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Azi</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Sub {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>Sub {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Necunoscut</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Nejucate</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Unranked</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Fără sursă</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Ieri</value>
+  </data>
+</root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,9 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Dokončiť úpravy a importovať zmeny</value>
+  </data>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Pridať záložku</value>
+  </data>
+  <data name="autosave" xml:space="preserve">
+    <value>Automatické ukladanie</value>
+  </data>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmapa je pripojená externe</value>
+  </data>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Zatiaľ nie je čo hrať: pred testovaním hry je potrebné pridať riadok textu piesne</value>
+  </data>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Záložky</value>
+  </data>
+  <data name="change_difficulty" xml:space="preserve">
+    <value>Zmeniť obtiažnosť</value>
+  </data>
+  <data name="compose_screen" xml:space="preserve">
+    <value>tvorba</value>
+  </data>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Vytvoriť novú obtiažnosť</value>
+  </data>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Odstrániť obtiažnosť...</value>
+  </data>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Upraviť externe...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Export zlyhal!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Na úpravy (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Upratuje sa...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Exportuje sa na úpravy...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Všetky zmeny v exportovanom priečinku sa importujú do hry, vrátane pridaných, upravených a odstránených súborov</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Nepodarilo sa spracovať odkaz editora</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Import zlyhal!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Na spracovanie odkazov editora je potrebné byť v editore</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Otvoriť priečinok</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Prehrať od začiatku skladby</value>
+  </data>
+  <data name="playback_speed" xml:space="preserve">
+    <value>Rýchlosť prehrávania</value>
+  </data>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Odstrániť najbližšiu záložku</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Resetovať záložky...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Obnoviť na 100 %</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (prichytené)</value>
+  </data>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Ukladanie zatiaľ nie je pre tento herný režim podporované, prepáč!</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Posunúť dozadu</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Posunúť dopredu</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Posunúť na posledný objekt / koniec skladby</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Posunúť na ďalšiu záložku</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Posunúť na ďalší bod časovania</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Posunúť na predchádzajúcu záložku</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Posunúť na predchádzajúci bod časovania</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Posunúť na prvý objekt / začiatok skladby</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Výber</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Nastaviť bod ukážky na aktuálny čas</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>nastavenie</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Zobraziť storyboard</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Odoslať beatmapu...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Test!</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Časová os</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Zobraziť zmeny časovania</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>Časovanie</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>časovanie</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Nastaviť banku vzoriek prídavku na auto</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Nastaviť banku vzoriek prídavku na drum</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Nastaviť banku vzoriek prídavku na normal</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Nastaviť banku vzoriek prídavku na soft</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Prepnúť zvuk clap</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Prepnúť zvuk finish</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Prepnúť nové kombo</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Nastaviť normálnu banku vzoriek na auto</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Nastaviť normálnu banku vzoriek na drum</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Nastaviť normálnu banku vzoriek na normal</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Nastaviť normálnu banku vzoriek na soft</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Prepnúť pauzu</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Prepnúť zvuk whistle</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Nepriehľadnosť vlnovej formy</value>
+  </data>
 </root>

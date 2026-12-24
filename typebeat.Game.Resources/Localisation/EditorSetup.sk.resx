@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,9 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>Akcentové farby z pozadia beatmapy:</value>
+  </data>
+  <data name="application_scope_selection_title" xml:space="preserve">
+    <value>Použiť túto zmenu na všetky obtiažnosti?</value>
+  </data>
+  <data name="apply_to_all_difficulties" xml:space="preserve">
+    <value>Použiť na všetky obtiažnosti</value>
+  </data>
+  <data name="apply_to_this_difficulty" xml:space="preserve">
+    <value>Použiť len na túto obtiažnosť</value>
+  </data>
+  <data name="approach_rate_description" xml:space="preserve">
+    <value>Rýchlosť, ktorou sa objekty zobrazujú hráčovi</value>
+  </data>
+  <data name="artist" xml:space="preserve">
+    <value>Interpret</value>
+  </data>
+  <data name="audio_track" xml:space="preserve">
+    <value>Zvuková skladba</value>
+  </data>
+  <data name="base_velocity" xml:space="preserve">
+    <value>Základná rýchlosť</value>
+  </data>
+  <data name="base_velocity_description" xml:space="preserve">
+    <value>Základná rýchlosť beatmapy, ovplyvňuje napríklad rýchlosť sliderov a rýchlosť posúvania v niektorých herných režimoch</value>
+  </data>
+  <data name="beatmap_setup" xml:space="preserve">
+    <value>Nastavenie beatmapy</value>
+  </data>
+  <data name="beatmap_setup_description" xml:space="preserve">
+    <value>zmeniť všeobecné nastavenia beatmapy</value>
+  </data>
+  <data name="circle_size_description" xml:space="preserve">
+    <value>Veľkosť všetkých objektov</value>
+  </data>
+  <data name="click_to_select_background" xml:space="preserve">
+    <value>Kliknutím vyber obrázok pozadia</value>
+  </data>
+  <data name="click_to_select_track" xml:space="preserve">
+    <value>Kliknutím vyber skladbu</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>Kliknutím vyber video</value>
+  </data>
+  <data name="colours_header" xml:space="preserve">
+    <value>Farby</value>
+  </data>
+  <data name="countdown_description" xml:space="preserve">
+    <value>Ak je zapnuté, na začiatok beatmapy sa vloží odpočítavanie „Pripravený? 3, 2, 1, ŠTART!“, ak je na to dosť času</value>
+  </data>
+  <data name="countdown_offset" xml:space="preserve">
+    <value>Posun odpočítavania</value>
+  </data>
+  <data name="countdown_offset_description" xml:space="preserve">
+    <value>Ak odpočítavanie znie mimo rytmu, týmto ho môžeš zobraziť o jeden alebo viac úderov skôr</value>
+  </data>
+  <data name="countdown_speed" xml:space="preserve">
+    <value>Rýchlosť odpočítavania</value>
+  </data>
+  <data name="creator" xml:space="preserve">
+    <value>Tvorca</value>
+  </data>
+  <data name="design_header" xml:space="preserve">
+    <value>Dizajn</value>
+  </data>
+  <data name="difficulty_header" xml:space="preserve">
+    <value>Obtiažnosť</value>
+  </data>
+  <data name="difficulty_name" xml:space="preserve">
+    <value>Názov obtiažnosti</value>
+  </data>
+  <data name="drag_to_set_background" xml:space="preserve">
+    <value>Pretiahnutím obrázka sem nastavíš pozadie beatmapy!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>Pretiahnutím videa sem nastavíš video beatmapy!</value>
+  </data>
+  <data name="drain_rate_description" xml:space="preserve">
+    <value>Rýchlosť pasívneho úbytku zdravia počas hrateľného času</value>
+  </data>
+  <data name="enable_countdown" xml:space="preserve">
+    <value>Zapnúť odpočítavanie</value>
+  </data>
+  <data name="epilepsy_warning" xml:space="preserve">
+    <value>Upozornenie na epilepsiu</value>
+  </data>
+  <data name="epilepsy_warning_description" xml:space="preserve">
+    <value>Odporúča sa, ak storyboard alebo video obsahujú scény s rýchlo blikajúcimi farbami</value>
+  </data>
+  <data name="hit_circle_slider_combos" xml:space="preserve">
+    <value>Kombá hit circle / slider</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="letterbox_during_breaks" xml:space="preserve">
+    <value>Letterbox počas prestávok</value>
+  </data>
+  <data name="letterbox_during_breaks_description" xml:space="preserve">
+    <value>Pridáva vodorovné čierne pásy pre filmový vzhľad počas prestávok</value>
+  </data>
+  <data name="metadata_header" xml:space="preserve">
+    <value>Metadáta</value>
+  </data>
+  <data name="overall_difficulty_description" xml:space="preserve">
+    <value>Prísnosť okien zásahu a obtiažnosť špeciálnych objektov (napr. spinnerov)</value>
+  </data>
+  <data name="resources_header" xml:space="preserve">
+    <value>Súbory</value>
+  </data>
+  <data name="romanised_artist" xml:space="preserve">
+    <value>Romanizovaný interpret</value>
+  </data>
+  <data name="romanised_title" xml:space="preserve">
+    <value>Romanizovaný názov</value>
+  </data>
+  <data name="ruleset" xml:space="preserve">
+    <value>Herný režim ({0})</value>
+  </data>
+  <data name="samples_match_playback_rate" xml:space="preserve">
+    <value>Vzorky zodpovedajú rýchlosti prehrávania</value>
+  </data>
+  <data name="samples_match_playback_rate_description" xml:space="preserve">
+    <value>Ak je zapnuté, všetky vzorky sa zrýchlia alebo spomalia pri zapnutých modifikátoroch meniacich rýchlosť</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>Synchronizovať metadáta so všetkými obtiažnosťami</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>Skopíruje interpreta, názov, zdroj a značky do všetkých obtiažností</value>
+  </data>
+  <data name="tick_rate" xml:space="preserve">
+    <value>Frekvencia tikov</value>
+  </data>
+  <data name="tick_rate_description" xml:space="preserve">
+    <value>Určuje, koľko „tikov“ sa vygeneruje v dlhých objektoch zásahu. Frekvencia 1 vygeneruje tik na každý úder, 2 dvakrát na úder atď.</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Názov</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="widescreen_support" xml:space="preserve">
+    <value>Podpora širokouhlého formátu</value>
+  </data>
+  <data name="widescreen_support_description" xml:space="preserve">
+    <value>Umožňuje storyboardom využiť celú plochu obrazovky namiesto oblasti 4:3</value>
+  </data>
 </root>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} adicionada</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>O mapa já é igual ao da v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>áudio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>O áudio da v{0} não é o que este mapa tem agora, por isso a sincronização pode não ficar certa</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>imagem de fundo</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} alterações</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 alteração</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Comparar</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>adicionada</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>A v{0} não tem esta dificuldade</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>removida</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>As tuas alterações foram aplicadas, mas não foi possível manter os IDs online do mapa. Antes de submeteres, volta a essa versão e refaz as alterações.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>primeiro envio</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>tipo de letra</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Esta dificuldade: coloca o mapa da v{0} no editor, como uma alteração que podes anular. Os detalhes da música e os ficheiros mantêm-se.
+Conjunto completo: substitui a tua cópia local pela v{0}.
+Nada muda online até submeteres.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Não foi possível carregar a v{0}, por isso nada foi alterado</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Este mapa não pode voltar atrás neste momento, por isso nada foi alterado</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Voltar à v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Não foi possível carregar o histórico de versões</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>A procurar esta dificuldade na v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Histórico de versões...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Sem alterações no mapa</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Não existe uma versão anterior para comparar</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Voltaste à v{0}, mas não foi possível manter os respetivos IDs online. Volta a ela antes de submeteres.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>outro</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} removida</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Isto substitui a tua cópia local pela v{0}. As alterações que nunca submeteste perdem-se. Nada muda online até submeteres.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Esta dificuldade</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Esta dificuldade mesmo assim</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Histórico de versões</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Não há histórico de versões disponível para este mapa</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>vídeo</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>voz</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Conjunto completo</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+</root>

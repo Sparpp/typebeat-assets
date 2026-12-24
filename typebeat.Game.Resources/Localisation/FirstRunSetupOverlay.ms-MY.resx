@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Mula</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Tekan untuk menyambung semula persediaan jalanan pertama pada bila-bila masa</value>
+    <value>Klik untuk menyambung semula persediaan kali pertama pada bila-bila masa</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Persediaan jalanan pertama</value>
+  <data name="demucs_description" xml:space="preserve">
+    <value>Dalam editor, anda boleh pergi ke Lihat -&gt; Bentuk gelombang vokal untuk menogol paparan bentuk gelombang antara audio penuh dengan audio nyanyian sahaja. Untuk mengekstrak runut, model Demucs perlu dipasang secara tempatan</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>Sediakan osu! sesuai dengan anda</value>
+    <value>Sediakan type!beat mengikut citarasa anda</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Selamat Datang</value>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Persediaan kali pertama</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Selamat datang ke panduan persediaan jalanan pertama!
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Pratetap permainan</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Pilih rupa permainan anda. Semuanya boleh diubah kemudian dalam Tetapan &gt; Permainan.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Mulakan</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Pasang Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Pasang penjajar automatik tempatan</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Penjajar automatik</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Apabila anda mencipta map, type!beat boleh menggunakan penjajar ML untuk menyelaraskan masa lirik lagu dengan audio.
 
-osu! ialah mainan yang amat mudah ditatarajah. Anda mungkin anda keliru jika terus ke tetapan. Panduan ini akan membantu anda mengurus pilihan penting dahulu untuk memastikan pengalaman pertama yang disukai!</value>
+Penjajar berjalan pada mesin anda sendiri, muat turunnya sekitar 4-5 GB, dan berbaloi dipasang jika anda mempunyai kad grafik yang baik atau CPU yang pantas.
+
+Anda sentiasa boleh memasang penjajar kemudian daripada Tetapan.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Map yang disyorkan</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>Ukuran antara muka pengguna osu! boleh dilaraskan sesuka anda.</value>
+    <value>Saiz antara muka pengguna type!beat boleh dilaraskan mengikut kesukaan anda</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Perilaku</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Beberapa asal baharu untuk perilaku mainan telah dilaksanakan dengan tujuan memperbaik pengalaman mainan dan ketercapaian untuk semua.
+  <data name="welcome_description" xml:space="preserve">
+    <value>Selamat datang ke panduan persediaan kali pertama!
 
-Kami sarankan anda mencuba asal-asal baharu ini tetapi sekiranya anda lebih suka rasa klasik osu!, anda boleh terapkan asal-asal munasabah di bawah.</value>
+type!beat ialah permainan yang sangat boleh dikonfigurasi, dan terus menyelami tetapan kadang-kadang boleh membingungkan. Panduan ini akan membantu anda menyelesaikan pilihan penting supaya pengalaman pertama anda hebat!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Asal baharu</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Asal klasik</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Selamat datang</value>
   </data>
 </root>

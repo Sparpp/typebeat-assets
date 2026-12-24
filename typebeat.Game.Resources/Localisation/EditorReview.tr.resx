@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>EditorReview.AlreadyUpdatingMap (string title)	{0} zaten güncelleniyor</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>EditorReview.CancelFetch	İptal</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>EditorReview.ChangesFromOlderVersion (int version)	Değişikliklerin v{0} sürümünden başladı</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>EditorReview.ChangesFromOlderVersionUnnumbered	Değişikliklerin eski bir sürümden başladı</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>EditorReview.ContinueReview	Devam</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>EditorReview.ConvertFailed	Değişikliklerin dönüştürülemedi</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>EditorReview.ConvertLocalChanges	Yerel değişiklikleri inceleme işaretlerine dönüştür</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>EditorReview.ConvertOlderChangesConfirm	Değişikliklerin bu mapin eski bir sürümünden başladı, bu yüzden dönüştürmek mapper'ın o zamandan beri yaptığı değişiklikleri de geri alınmalıymış gibi işaretler. Yine de dönüştürülsün mü?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>EditorReview.ConvertUnavailable	Bu tür map dönüştürülemez</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>EditorReview.ConvertedAlreadySaid (int count)	Zaten işaretlenmiş değişiklik: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>EditorReview.ConvertedAlreadySaid (int count)	Zaten işaretlenmiş değişiklik: 1</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>EditorReview.ConvertedDropped (int count)	maks. işaret sınırına ulaşıldı, dışarıda kalan değişiklik: {0}</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>EditorReview.ConvertedDropped (int count)	maks. işaret sınırına ulaşıldı, dışarıda kalan değişiklik: 1</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>EditorReview.ConvertedFlags (int count)	Değişikliklerinden oluşturulan işaret: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>EditorReview.ConvertedFlags (int count)	Değişikliklerinden oluşturulan işaret: 1</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>EditorReview.ConvertingLocalChanges	Yerel değişikliklerin dönüştürülüyor...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>EditorReview.DeleteMyReview	İncelememi sil</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>{0} kişisinin incelemesi silinsin mi?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>EditorReview.DeleteOwnReviewConfirm	İncelemen silinsin mi?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>EditorReview.DeleteReview	Sil</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>EditorReview.DifficultyNotLive	Bu zorluk artık mapin parçası değil</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>EditorReview.DifficultyNotUploaded	Yalnızca yüklenmiş zorluklar incelenebilir</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>EditorReview.DiscardChanges	Değişiklikleri at</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>EditorReview.DiscardSavedChangesConfirm	Kopyanın üzerine sunucudaki map yazılsın mı? Değişikliklerin kaybolur</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>EditorReview.DiscardedDrafts (int count)	Kaldırılan işaret: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>EditorReview.DiscardedDrafts (int count)	Kaldırılan işaret: 1</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>EditorReview.EarlierVersions (int count)	Önceki sürümler ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>EditorReview.FetchingUploadedMap	Map alınıyor...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>EditorReview.FetchingUploadedMapProgress (int percent)	Map alınıyor (%{0})...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>EditorReview.FlagCount (int count)	İşaret: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>İşaret: 1</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>EditorReview.FlagEdited	İşaret güncellendi</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>EditorReview.FlagFixed	Düzeltildi olarak işaretlendi</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>EditorReview.FlagMoved	İşaret taşındı. Tekrar göndermek için incelemeni gönder</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>EditorReview.FlagReopened	İşaret yeniden açıldı</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>EditorReview.FlagWithdrawn	İşaret geri çekildi</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>EditorReview.FlagWontFix	Düzeltilmeyecek olarak işaretlendi</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>EditorReview.HeldEditsKept	Kaydedilmemiş değişikliklerin korundu</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>EditorReview.HeldEditsRestored	Kaydedilmemiş değişiklikler geri yüklendi</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>EditorReview.HeldEditsRestoredChanged	Kaydedilmemiş değişiklikler geri yüklendi, ancak bu zorluk o zamandan beri değişti, kaydetmeden önce kontrol et</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>EditorReview.HiddenReviews (int count)	Gizli ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>EditorReview.HideReview	Gizle</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>EditorReview.LoadingReviews	İncelemeler yükleniyor...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>EditorReview.LocalCopyDiffers	Yerel mapin sunucudaki mapten farklı</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>EditorReview.MapChangedWhileConverting	Map dönüştürülürken güncellendi, tekrar dene</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>EditorReview.NeedsMapAsUploaded	İnceleme orijinal map üzerinde yapılmalı</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>EditorReview.NewerUploadWhileReviewing	Bu mapin daha yeni bir sürümü yüklendi</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>EditorReview.NoLongerExists	Bu inceleme veya işaret artık yok</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>EditorReview.NoReviewsYet	Henüz inceleme yok</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>EditorReview.NotReviewable	Bu map şu anda incelenemiyor</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>EditorReview.NothingNewToConvert	Tüm değişikliklerin zaten işaretlenmiş</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>EditorReview.NothingToConvert	Dönüştürülecek bir şey yok, yerel mapin sunucudaki maple aynı</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>EditorReview.OlderVersion	Kopyan mapin eski bir sürümü</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>EditorReview.OutOfDate	Kopyan artık sunucudaki mapla uyuşmuyor</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>EditorReview.OwnMap	Kendi mapini inceleyemezsin</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (sen)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>EditorReview.ReviewButton	incele</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>EditorReview.ReviewButtonPlacing	inceleniyor</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>EditorReview.ReviewDeleted	İnceleme silindi</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>EditorReview.ReviewFull	maks. işaret sınırına ulaşıldı</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>EditorReview.ReviewFullSent (int limit)	İncelemen dolu ({0} işaret)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>EditorReview.ReviewHidden	İnceleme gizlendi</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>EditorReview.ReviewSent	İnceleme gönderildi</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>EditorReview.ReviewShown	İnceleme gösterildi</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>EditorReview.ReviewingOtherDifficulty	Bu zorluk sunucuda yok</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>EditorReview.ReviewingUploadedMap (int version)	şu an inceleniyor (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>EditorReview.ReviewsUnavailable	Bu map için incelemeler kullanılamıyor</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>EditorReview.SetNotUploaded	Yalnızca yüklenmiş mapler incelenebilir</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>EditorReview.ShowAnsweredFlags	Yanıtlanan işaretleri göster</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>EditorReview.SignInToReview	Map incelemek için giriş yap</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>EditorReview.SignInToSeeReviews	İncelemeleri görmek ve yazmak için giriş yap</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>EditorReview.StartReview	İnceleme başlat</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>EditorReview.StillLoading	İncelemeler hâlâ yükleniyor</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>EditorReview.StopReviewing	İncelemeyi bırak</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>EditorReview.SubmitReview	Gönder</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>EditorReview.ThisVersion	Bu sürüm</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>EditorReview.TryAgain	Tekrar dene</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>EditorReview.UnhideReview	Göster</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>EditorReview.UnknownPlayer	Bilinmeyen oyuncu</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>EditorReview.UnsentCount (int count)	Gönderilmemiş işaret: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>Gönderilmemiş işaret: 1</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>EditorReview.UnsentKept	İşaretlerin şu anda gönderilemiyor</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>EditorReview.UpdateLosesHeldEdits (string difficulties)	Güncelleme kopyanın üzerine yazar ve {0} üzerindeki kaydedilmemiş değişikliklerini kaybedersin</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>EditorReview.UpdateMyCopy	Kopyamı güncelle</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>{0} güncelleniyor</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>s{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>EditorReview.WriteFailed	Bir şeyler ters gitti. Birazdan tekrar dene</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>EditorReview.YourReview	İncelemen</value>
+  </data>
+</root>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM и повече</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Под {0} звезда|Под {0} звезди</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Включено в интрото</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Любими</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Последния месец</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Последната седмица</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} минута или по-малко|{0} минути или по-малко</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>Преди {0} месец|Преди {0} месеца</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Моите карти</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Никога</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Без зададено интро</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Без зададен език</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Не е в колекция</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Не е в интрото</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Други</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Над {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Над {0} минута|Над {0} минути</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Преди над {0} месец|Преди над {0} месеца</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Над {0} звезда|Над {0} звезди</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>от {0} до {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} звезда|{0} звезди</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Днес</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Под {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>Под {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Неизиграни</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Некласирани</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Без източник</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Вчера</value>
+  </data>
+</root>

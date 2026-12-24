@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>EditorReview.AlreadyUpdatingMap	{0} oppdateres allerede</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>EditorReview.CancelFetch	Avbryt</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>EditorReview.ChangesFromOlderVersion	Endringene startet fra v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>EditorReview.ChangesFromOlderVersionUnnumbered	Endringene startet fra en eldre versjon</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>EditorReview.ContinueReview	Fortsett</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>EditorReview.ConvertFailed	Kunne ikke konvertere endringene</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>EditorReview.ConvertLocalChanges	Konverter lokale endringer til merknader</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>EditorReview.ConvertOlderChangesConfirm	Endringene startet fra en eldre versjon av denne mapen, så konverteringen merker også det mapperen har endret siden, som om det skulle angres. Konvertere likevel?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>EditorReview.ConvertUnavailable	Denne typen map kan ikke konverteres</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>EditorReview.ConvertedAlreadySaid	{0} endringer var allerede merket</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>EditorReview.ConvertedAlreadySaid	1 endring var allerede merket</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>EditorReview.ConvertedDropped	maks antall merknader nådd, {0} endringer utelatt</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>EditorReview.ConvertedDropped	maks antall merknader nådd, 1 endring utelatt</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>EditorReview.ConvertedFlags	{0} merknader opprettet fra endringene</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>EditorReview.ConvertedFlags	1 merknad opprettet fra endringene</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>EditorReview.ConvertingLocalChanges	Konverterer lokale endringer...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>EditorReview.DeleteMyReview	Slett min gjennomgang</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>EditorReview.DeleteOthersReviewConfirm	Slette gjennomgangen til {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>EditorReview.DeleteOwnReviewConfirm	Slette gjennomgangen?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>EditorReview.DeleteReview	Slett</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>EditorReview.DifficultyNotLive	Denne vanskelighetsgraden er ikke lenger en del av mapen</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>EditorReview.DifficultyNotUploaded	Bare opplastede vanskelighetsgrader kan gjennomgås</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>EditorReview.DiscardChanges	Forkast endringer</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>EditorReview.DiscardSavedChangesConfirm	Overskrive kopien med serverens map? Endringene går tapt</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>EditorReview.DiscardedDrafts	{0} merknader ble fjernet</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>EditorReview.DiscardedDrafts	1 merknad ble fjernet</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>EditorReview.EarlierVersions	Eldre versjoner ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>EditorReview.FetchingUploadedMap	Henter mapen...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>EditorReview.FetchingUploadedMapProgress	Henter mapen ({0} %)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>EditorReview.FlagCount	{0} merknader</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>EditorReview.FlagCount	1 merknad</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>EditorReview.FlagEdited	Merknad oppdatert</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>EditorReview.FlagFixed	Merket som rettet</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>EditorReview.FlagMoved	Merknad flyttet. Send inn gjennomgangen for å sende den på nytt</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>EditorReview.FlagReopened	Merknad gjenåpnet</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>EditorReview.FlagWithdrawn	Merknad trukket tilbake</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>EditorReview.FlagWontFix	Merket som «rettes ikke»</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>EditorReview.HeldEditsKept	Ulagrede endringer beholdes</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>EditorReview.HeldEditsRestored	Ulagrede endringer gjenopprettet</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>EditorReview.HeldEditsRestoredChanged	Ulagrede endringer gjenopprettet, men denne vanskelighetsgraden er endret siden, så kontroller dem før lagring</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>EditorReview.HiddenReviews	Skjult ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>EditorReview.HideReview	Skjul</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>EditorReview.LoadingReviews	Laster gjennomganger...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>EditorReview.LocalCopyDiffers	Den lokale mapen er forskjellig fra serverens map</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>EditorReview.MapChangedWhileConverting	Mapen ble oppdatert under konverteringen, prøv igjen</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>EditorReview.NeedsMapAsUploaded	Gjennomgang må gjøres på den opprinnelige mapen</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>EditorReview.NewerUploadWhileReviewing	En nyere versjon av denne mapen ble lastet opp</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>EditorReview.NoLongerExists	Den gjennomgangen eller merknaden finnes ikke lenger</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>EditorReview.NoReviewsYet	Ingen gjennomganger ennå</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>EditorReview.NotReviewable	Denne mapen kan ikke gjennomgås akkurat nå</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>EditorReview.NothingNewToConvert	Alle endringer er allerede merket</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>EditorReview.NothingToConvert	Ingenting å konvertere, den lokale mapen samsvarer med serverens map</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>EditorReview.OlderVersion	Kopien er en eldre versjon av mapen</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>EditorReview.OutOfDate	Kopien samsvarer ikke lenger med serverens map</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>EditorReview.OwnMap	Egne maps kan ikke gjennomgås</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>EditorReview.OwnReviewAuthor	{0} (deg)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>EditorReview.ReviewButton	gjennomgang</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>EditorReview.ReviewButtonPlacing	gjennomgår</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>EditorReview.ReviewDeleted	Gjennomgang slettet</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>EditorReview.ReviewFull	maks antall merknader nådd</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>EditorReview.ReviewFullSent	Gjennomgangen er full ({0} merknader)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>EditorReview.ReviewHidden	Gjennomgang skjult</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>EditorReview.ReviewSent	Gjennomgang sendt</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>EditorReview.ReviewShown	Gjennomgang vist</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>EditorReview.ReviewingOtherDifficulty	Denne vanskelighetsgraden finnes ikke på serveren</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>EditorReview.ReviewingUploadedMap	gjennomgår nå (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>EditorReview.ReviewsUnavailable	Gjennomganger er ikke tilgjengelige for denne mapen</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>EditorReview.SetNotUploaded	Bare opplastede maps kan gjennomgås</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>EditorReview.ShowAnsweredFlags	Vis besvarte merknader</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>EditorReview.SignInToReview	Logg inn for å gjennomgå maps</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>EditorReview.SignInToSeeReviews	Logg inn for å se og skrive gjennomganger</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>EditorReview.StartReview	Start en gjennomgang</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>EditorReview.StillLoading	Gjennomganger lastes fortsatt</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>EditorReview.StopReviewing	Avslutt gjennomgang</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>EditorReview.SubmitReview	Send inn</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>EditorReview.ThisVersion	Denne versjonen</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>EditorReview.TryAgain	Prøv igjen</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>EditorReview.UnhideReview	Vis</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>EditorReview.UnknownPlayer	Ukjent spiller</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>EditorReview.UnsentCount	{0} usendte merknader</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>EditorReview.UnsentCount	1 usendt merknad</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>EditorReview.UnsentKept	Merknadene kan ikke sendes akkurat nå</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>EditorReview.UpdateLosesHeldEdits	Oppdatering overskriver kopien og taper ulagrede endringer på {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>EditorReview.UpdateMyCopy	Oppdater kopien</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>EditorReview.UpdatingMap	Oppdaterer {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>EditorReview.VersionNumber	v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>EditorReview.WriteFailed	Noe gikk galt. Prøv igjen om et øyeblikk</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>EditorReview.YourReview	Din gjennomgang</value>
+  </data>
+</root>

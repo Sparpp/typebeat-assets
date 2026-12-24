@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,43 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="audio_section_header" xml:space="preserve">
-    <value>Audio</value>
+  <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
+    <value>Automaticky upraviť posun beatmapy</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
+    <value>Ak je zapnuté, posun navrhnutý z poslednej hry na beatmape sa použije automaticky</value>
+  </data>
+  <data name="apply_suggested_offset" xml:space="preserve">
+    <value>Použiť navrhovaný posun</value>
   </data>
   <data name="audio_devices_header" xml:space="preserve">
     <value>Zariadenia</value>
   </data>
-  <data name="volume_header" xml:space="preserve">
-    <value>Hlasitosť</value>
+  <data name="audio_offset" xml:space="preserve">
+    <value>Posun zvuku</value>
   </data>
-  <data name="output_device" xml:space="preserve">
-    <value>Výstupné zariadenie</value>
-  </data>
-  
-  <data name="master_volume" xml:space="preserve">
-    <value>Hlavný</value>
-  </data>
-  <data name="master_volume_inactive" xml:space="preserve">
-    <value>Hlavný (neaktívne okno)</value>
+  <data name="audio_section_header" xml:space="preserve">
+    <value>Zvuk</value>
   </data>
   <data name="effect_volume" xml:space="preserve">
-    <value>Efekt</value>
+    <value>Efekty</value>
+  </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>Zvuk zásahu</value>
+  </data>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>Použiť starší režim zvuku</value>
+  </data>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>Hodí sa, ak máš problémy so zvukom. Pri zapnutí bude latencia zvuku vyššia</value>
+  </data>
+  <data name="master_volume" xml:space="preserve">
+    <value>Hlavná</value>
+  </data>
+  <data name="master_volume_inactive" xml:space="preserve">
+    <value>Hlavná (okno neaktívne)</value>
   </data>
   <data name="music_volume" xml:space="preserve">
     <value>Hudba</value>
   </data>
   <data name="offset_header" xml:space="preserve">
-    <value>Úprava odchýlky</value>
+    <value>Úprava posunu</value>
   </data>
-  <data name="audio_offset" xml:space="preserve">
-    <value>Zvuková odchýlka</value>
+  <data name="output_device" xml:space="preserve">
+    <value>Výstupné zariadenie</value>
   </data>
-  <data name="offset_wizard" xml:space="preserve">
-    <value>Nastavenie odchýlky</value>
+  <data name="suggested_offset_correct" xml:space="preserve">
+    <value>Podľa {0} poslednej hry máš posun nastavený správne!|Podľa {0} posledných hier máš posun nastavený správne!|Podľa {0} posledných hier máš posun nastavený správne!</value>
+  </data>
+  <data name="suggested_offset_note" xml:space="preserve">
+    <value>Zahraj si pár beatmáp a získaš navrhovaný posun!</value>
+  </data>
+  <data name="suggested_offset_value_received" xml:space="preserve">
+    <value>Podľa {0} poslednej hry je navrhovaný posun {1} ms.|Podľa {0} posledných hier je navrhovaný posun {1} ms.|Podľa {0} posledných hier je navrhovaný posun {1} ms.</value>
+  </data>
+  <data name="volume_header" xml:space="preserve">
+    <value>Hlasitosť</value>
   </data>
 </root>

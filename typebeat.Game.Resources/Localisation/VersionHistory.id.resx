@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} ditambahkan</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>VersionHistory.AlreadyTheSame (int version)	Chart sudah sama seperti di v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>VersionHistory.Audio	audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>VersionHistory.AudioChanged (int version)	Audio v{0} bukan audio map ini sekarang, jadi timing mungkin tidak cocok</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>VersionHistory.Background	latar</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>VersionHistory.ChangeCount (int count)	{0} perubahan</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 perubahan</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>VersionHistory.Compare	Bandingkan</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>ditambahkan</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>VersionHistory.DifficultyMissing (int version)	v{0} tidak punya tingkat kesulitan ini</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>VersionHistory.DifficultyRemoved	dihapus</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>VersionHistory.ExternalEditLostOnlineIds	Perubahanmu sudah masuk, tetapi ID online map tidak dapat dipertahankan. Sebelum mengirim, kembali ke versi itu lagi dan ulangi perubahanmu.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>VersionHistory.FirstUpload	unggahan pertama</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>VersionHistory.Font	font</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>VersionHistory.GoBackDescription (int version)	Tingkat kesulitan ini: memasukkan chart v{0} ke editor, sebagai satu perubahan yang bisa di-undo. Detail lagu dan file tetap seperti semula.
+Seluruh set: mengganti salinan lokalmu dengan v{0}.
+Tidak ada yang berubah di online sampai kamu mengirim.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>VersionHistory.GoBackFailed (int version)	Gagal memuat v{0}, jadi tidak ada yang diubah</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>VersionHistory.GoBackRefused	Map ini tidak bisa dikembalikan sekarang, jadi tidak ada yang diubah</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>VersionHistory.GoBackTo (int version)	Kembali ke v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>VersionHistory.LoadFailed	Gagal memuat riwayat versi</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>VersionHistory.LookingForDifficulty (int version)	Mencari tingkat kesulitan ini di v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>VersionHistory.MenuItem	Riwayat versi...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>VersionHistory.NoChanges	Tidak ada perubahan pada map</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>VersionHistory.NoUploader	type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>VersionHistory.NothingEarlier	Tidak ada versi sebelumnya untuk dibandingkan</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>VersionHistory.OnlineIdsNotKept (int version)	Sudah kembali ke v{0}, tetapi ID online-nya tidak dapat dipertahankan. Kembali ke versi itu lagi sebelum mengirim.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>VersionHistory.Other	lainnya</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} dihapus</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>VersionHistory.ReplacesLocalCopy (int version)	Ini mengganti salinan lokalmu dengan v{0}. Perubahan yang belum pernah dikirim akan hilang. Tidak ada yang berubah di online sampai kamu mengirim.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>VersionHistory.ThisDifficulty	Tingkat kesulitan ini</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>VersionHistory.ThisDifficultyAnyway	Tetap tingkat kesulitan ini</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>VersionHistory.Title	Riwayat versi</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>VersionHistory.Unavailable	Riwayat versi tidak tersedia untuk map ini</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>VersionHistory.Video	video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>VersionHistory.Vocals	vokal</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>VersionHistory.WholeSet	Seluruh set</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>VersionHistory.You	Kamu</value>
+  </data>
+</root>

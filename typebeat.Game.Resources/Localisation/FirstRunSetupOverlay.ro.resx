@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Să începem</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Faceți clic pentru a relua configurarea inițială oricând</value>
+    <value>Clic pentru a relua configurarea inițială oricând</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Configurare de început</value>
+  <data name="demucs_description" xml:space="preserve">
+    <value>În editor, poți merge la Vizualizare -&gt; Forma de undă a vocii ca să comuți forma de undă între audio complet și audio doar cu voce. Pentru extragerea piesei, modelul Demucs trebuie instalat local</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>Configurează osu! după preferințele tale</value>
+    <value>Configurează type!beat după gustul tău</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Bine ai venit</value>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Configurare inițială</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Bine ai venit la ghidul de configurare de început!
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Presetare gameplay</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Alege cum arată gameplay-ul. Totul poate fi schimbat mai târziu din Setări &gt; Gameplay.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Începe</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Instalează Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Instalează auto-alinierea locală</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Auto-aliniere</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Când creezi o hartă, type!beat poate folosi un aliniator ML ca să sincronizeze versurile melodiei cu audio.
 
-osu! este un joc foarte configurabil, iar descoperirea setărilor poate fi uneori copleșitoare. Acest ghid te va ajuta să faci alegerile corecte pentru a asigura o experiență grozavă de început!</value>
+Aliniatorul rulează pe calculatorul tău, are o descărcare de circa 4-5 GB și merită instalat dacă ai o placă video bună sau un procesor rapid.
+
+Îl poți instala oricând mai târziu din Setări.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Hărți recomandate</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>Dimensiunea interfeței de utilizator osu! poate fi ajustată după preferințele tale.</value>
+    <value>Dimensiunea interfeței type!beat poate fi ajustată după preferințe</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Comportament</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Au fost puse în aplicare unele noi valori implicite pentru comportamentul jocurilor, cu scopul de a îmbunătăți experiența jocului și de a o face mai accesibilă tuturor.
+  <data name="welcome_description" xml:space="preserve">
+    <value>Bun venit în ghidul de configurare inițială!
 
-Vă recomandăm să încercați noile valori implicite, dar dacă doriți ca lucrurile să se simtă mai degrabă ca versiunile clasice de osu! poți aplica cu ușurință niște valori implicite normale mai jos.</value>
+type!beat este un joc foarte configurabil, iar setările pot copleși uneori. Acest ghid te ajută să faci alegerile importante dintr-o dată, pentru o primă experiență excelentă!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Valori implicite noi</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Valori implicite clasice</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Bun venit</value>
   </data>
 </root>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="beatmap_clear_scores_body_text" xml:space="preserve">
+    <value>Vsi lokalni rezultati na {0}</value>
+  </data>
+  <data name="cancel" xml:space="preserve">
+    <value>Ne! Prekini misijo</value>
+  </data>
+  <data name="confirm" xml:space="preserve">
+    <value>Da, naprej</value>
+  </data>
+  <data name="confirm_abort_match_header_text" xml:space="preserve">
+    <value>Ali res želiš prekiniti tekmo?</value>
+  </data>
+  <data name="confirm_discard_changes_body_text" xml:space="preserve">
+    <value>Vse neshranjene spremembe bodo zavržene</value>
+  </data>
+  <data name="confirm_discard_changes_cancel_button" xml:space="preserve">
+    <value>Ne, pomota</value>
+  </data>
+  <data name="confirm_discard_changes_header_text" xml:space="preserve">
+    <value>Ali res želiš iti nazaj?</value>
+  </data>
+  <data name="confirm_exit_body_text" xml:space="preserve">
+    <value>Zadnja priložnost za umik</value>
+  </data>
+  <data name="confirm_exit_body_text_ongoing_operations" xml:space="preserve">
+    <value>Trenutno potekajo opravila v ozadju, ki bodo prekinjena, če nadaljuješ:
+
+{0}</value>
+  </data>
+  <data name="confirm_exit_body_text_other_ongoing_operations" xml:space="preserve">
+    <value>Trenutno potekajo opravila v ozadju, ki bodo prekinjena, če nadaljuješ:
+
+{0}
+
+in še {1} drugih opravil.</value>
+  </data>
+  <data name="confirm_exit_cancel_button" xml:space="preserve">
+    <value>Še malo...</value>
+  </data>
+  <data name="confirm_exit_header_text" xml:space="preserve">
+    <value>Ali res želiš zapustiti type!beat?</value>
+  </data>
+  <data name="confirm_exit_multiplayer_match_body_text" xml:space="preserve">
+    <value>Ali res želiš zapustiti to večigralsko tekmo?</value>
+  </data>
+  <data name="confirm_exit_ok_button" xml:space="preserve">
+    <value>Spusti me ven!</value>
+  </data>
+  <data name="delete_comment_body_text" xml:space="preserve">
+    <value>Ali res želiš izbrisati svoj komentar?</value>
+  </data>
+  <data name="deletion_header_text" xml:space="preserve">
+    <value>Ali res želiš izbrisati naslednje:</value>
+  </data>
+  <data name="external_link_body_text" xml:space="preserve">
+    <value>Ali res želiš odpreti to povezavo v brskalniku?
+
+{0}</value>
+  </data>
+  <data name="external_link_ok_button" xml:space="preserve">
+    <value>Odpri v brskalniku</value>
+  </data>
+  <data name="header_text" xml:space="preserve">
+    <value>Pozor</value>
+  </data>
+</root>

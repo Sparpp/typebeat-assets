@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>EditorReview.AlreadyUpdatingMap (string title)	{0} ya se está actualizando</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>EditorReview.CancelFetch	Cancelar</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>EditorReview.ChangesFromOlderVersion (int version)	Tus cambios parten de la v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>EditorReview.ChangesFromOlderVersionUnnumbered	Tus cambios parten de una versión anterior</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>EditorReview.ContinueReview	Continuar</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>EditorReview.ConvertFailed	No se pudieron convertir tus cambios</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>EditorReview.ConvertLocalChanges	Convertir cambios locales en avisos de revisión</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>EditorReview.ConvertOlderChangesConfirm	Tus cambios parten de una versión anterior de este mapa, así que al convertirlos también se marca lo que el mapper ha cambiado desde entonces, como si hubiera que deshacerlo. ¿Convertir de todos modos?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>EditorReview.ConvertUnavailable	Este tipo de mapa no se puede convertir</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>EditorReview.ConvertedAlreadySaid (int count)	{0} cambios ya estaban marcados</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>EditorReview.ConvertedAlreadySaid (int count)	1 cambio ya estaba marcado</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>EditorReview.ConvertedDropped (int count)	límite máximo de avisos alcanzado, {0} cambios omitidos</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>EditorReview.ConvertedDropped (int count)	límite máximo de avisos alcanzado, 1 cambio omitido</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>EditorReview.ConvertedFlags (int count)	{0} avisos creados a partir de tus cambios</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>EditorReview.ConvertedFlags (int count)	1 aviso creado a partir de tus cambios</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>EditorReview.ConvertingLocalChanges	Convirtiendo tus cambios locales...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>EditorReview.DeleteMyReview	Eliminar mi revisión</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>¿Eliminar la revisión de {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>EditorReview.DeleteOwnReviewConfirm	¿Eliminar tu revisión?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>EditorReview.DeleteReview	Eliminar</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>EditorReview.DifficultyNotLive	Esta dificultad ya no forma parte del mapa</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>EditorReview.DifficultyNotUploaded	Solo se pueden revisar las dificultades subidas</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>EditorReview.DiscardChanges	Descartar cambios</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>EditorReview.DiscardSavedChangesConfirm	¿Sobrescribir tu copia con el mapa del servidor? Perderás tus cambios</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>EditorReview.DiscardedDrafts (int count)	Se han quitado {0} avisos</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>EditorReview.DiscardedDrafts (int count)	Se ha quitado 1 aviso</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>EditorReview.EarlierVersions (int count)	Versiones anteriores ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>EditorReview.FetchingUploadedMap	Obteniendo el mapa...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>EditorReview.FetchingUploadedMapProgress (int percent)	Obteniendo el mapa ({0} %)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>EditorReview.FlagCount (int count)	{0} avisos</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 aviso</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>EditorReview.FlagEdited	Aviso actualizado</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>EditorReview.FlagFixed	Marcado como corregido</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>EditorReview.FlagMoved	Aviso movido. Envía tu revisión para enviarlo de nuevo</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>EditorReview.FlagReopened	Aviso reabierto</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>EditorReview.FlagWithdrawn	Aviso retirado</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>EditorReview.FlagWontFix	Marcado como no se corregirá</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>EditorReview.HeldEditsKept	Se conservan tus cambios sin guardar</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>EditorReview.HeldEditsRestored	Cambios sin guardar restaurados</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>EditorReview.HeldEditsRestoredChanged	Cambios sin guardar restaurados, pero esta dificultad ha cambiado desde entonces, así que revísalos antes de guardar</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>EditorReview.HiddenReviews (int count)	Ocultas ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>EditorReview.HideReview	Ocultar</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>EditorReview.LoadingReviews	Cargando revisiones...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>EditorReview.LocalCopyDiffers	Tu mapa local es distinto del mapa del servidor</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>EditorReview.MapChangedWhileConverting	El mapa se actualizó durante la conversión, inténtalo de nuevo</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>EditorReview.NeedsMapAsUploaded	La revisión debe hacerse sobre el mapa original</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>EditorReview.NewerUploadWhileReviewing	Se ha subido una versión más reciente de este mapa</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>EditorReview.NoLongerExists	Esa revisión o aviso ya no existe</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>EditorReview.NoReviewsYet	Aún no hay revisiones</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>EditorReview.NotReviewable	Este mapa no se puede revisar ahora mismo</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>EditorReview.NothingNewToConvert	Todos tus cambios ya están marcados</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>EditorReview.NothingToConvert	Nada que convertir, tu mapa local coincide con el del servidor</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>EditorReview.OlderVersion	Tu copia es una versión anterior del mapa</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>EditorReview.OutOfDate	Tu copia ya no coincide con el mapa del servidor</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>EditorReview.OwnMap	No puedes revisar tu propio mapa</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (tú)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>EditorReview.ReviewButton	revisar</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>EditorReview.ReviewButtonPlacing	revisando</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>EditorReview.ReviewDeleted	Revisión eliminada</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>EditorReview.ReviewFull	límite máximo de avisos alcanzado</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>EditorReview.ReviewFullSent (int limit)	Tu revisión está completa ({0} avisos)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>EditorReview.ReviewHidden	Revisión oculta</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>EditorReview.ReviewSent	Revisión enviada</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>EditorReview.ReviewShown	Revisión visible</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>EditorReview.ReviewingOtherDifficulty	Esta dificultad no está en el servidor</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>EditorReview.ReviewingUploadedMap (int version)	revisando (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>EditorReview.ReviewsUnavailable	Las revisiones no están disponibles para este mapa</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>EditorReview.SetNotUploaded	Solo se pueden revisar los mapas subidos</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>EditorReview.ShowAnsweredFlags	Mostrar avisos respondidos</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>EditorReview.SignInToReview	Inicia sesión para revisar mapas</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>EditorReview.SignInToSeeReviews	Inicia sesión para ver y escribir revisiones</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>EditorReview.StartReview	Empezar una revisión</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>EditorReview.StillLoading	Las revisiones aún se están cargando</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>EditorReview.StopReviewing	Dejar de revisar</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>EditorReview.SubmitReview	Enviar</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>EditorReview.ThisVersion	Esta versión</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>EditorReview.TryAgain	Reintentar</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>EditorReview.UnhideReview	Mostrar</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>EditorReview.UnknownPlayer	Jugador desconocido</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>EditorReview.UnsentCount (int count)	{0} avisos sin enviar</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>EditorReview.UnsentCount (int count)	1 aviso sin enviar</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>EditorReview.UnsentKept	Tus avisos no se pueden enviar ahora mismo</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>EditorReview.UpdateLosesHeldEdits (string difficulties)	Al actualizar se sobrescribe tu copia y se pierden tus cambios sin guardar en {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>EditorReview.UpdateMyCopy	Actualizar mi copia</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>EditorReview.UpdatingMap (string title)	Actualizando {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>EditorReview.WriteFailed	Algo ha salido mal. Inténtalo de nuevo en un momento</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>EditorReview.YourReview	Tu revisión</value>
+  </data>
+</root>

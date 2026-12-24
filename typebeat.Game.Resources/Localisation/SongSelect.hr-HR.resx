@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,36 +7,177 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="locally_modified" xml:space="preserve">
-    <value>Lokalno</value>
+  <data name="accuracy" xml:space="preserve">
+    <value>Preciznost</value>
   </data>
-  <data name="locally_modified_tooltip" xml:space="preserve">
-    <value>Je bila lokalno modificirana</value>
+  <data name="approach_rate" xml:space="preserve">
+    <value>Brzina približavanja</value>
   </data>
-  <data name="manage_collections" xml:space="preserve">
-    <value>Upravljaj zbirkama</value>
+  <data name="artist" xml:space="preserve">
+    <value>Izvođač</value>
+  </data>
+  <data name="author" xml:space="preserve">
+    <value>Autor</value>
+  </data>
+  <data name="blank_beatmap_cannot_be_played" xml:space="preserve">
+    <value>Ova mapa nema tekst pjesme</value>
+  </data>
+  <data name="bpm" xml:space="preserve">
+    <value>BPM</value>
+  </data>
+  <data name="circle_size" xml:space="preserve">
+    <value>Veličina kruga</value>
+  </data>
+  <data name="clear_all_local_scores" xml:space="preserve">
+    <value>Izbriši sve lokalne rezultate...</value>
+  </data>
+  <data name="collections" xml:space="preserve">
+    <value>Kolekcije</value>
+  </data>
+  <data name="date_added" xml:space="preserve">
+    <value>Datum dodavanja</value>
+  </data>
+  <data name="date_ranked" xml:space="preserve">
+    <value>Datum rangiranja</value>
+  </data>
+  <data name="date_submitted" xml:space="preserve">
+    <value>Datum slanja</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>Detalji</value>
+  </data>
+  <data name="difficulty" xml:space="preserve">
+    <value>Težina</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Uključeno na uvodu</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Favoriti</value>
   </data>
   <data name="for_all_difficulties" xml:space="preserve">
     <value>Za sve težine</value>
   </data>
-  <data name="delete_beatmap" xml:space="preserve">
-    <value>Obriši beatmapu</value>
-  </data>
   <data name="for_selected_difficulty" xml:space="preserve">
     <value>Za odabranu težinu</value>
+  </data>
+  <data name="group" xml:space="preserve">
+    <value>Grupiraj</value>
+  </data>
+  <data name="hp_drain" xml:space="preserve">
+    <value>Pad zdravlja</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="last_played" xml:space="preserve">
+    <value>Zadnje igrano</value>
+  </data>
+  <data name="leaderboard" xml:space="preserve">
+    <value>Ljestvica</value>
+  </data>
+  <data name="length" xml:space="preserve">
+    <value>Trajanje</value>
+  </data>
+  <data name="locally_modified" xml:space="preserve">
+    <value>Lokalno</value>
+  </data>
+  <data name="locally_modified_tooltip" xml:space="preserve">
+    <value>Lokalno je izmijenjeno</value>
   </data>
   <data name="mark_as_played" xml:space="preserve">
     <value>Označi kao odigrano</value>
   </data>
-  <data name="clear_all_local_scores" xml:space="preserve">
-    <value>Obriši sve lokalne rezultate</value>
+  <data name="matches_count" xml:space="preserve">
+    <value>{0:#,0} podudaranja</value>
   </data>
-  <data name="edit_beatmap" xml:space="preserve">
-    <value>Uredi beatmapu</value>
+  <data name="mods" xml:space="preserve">
+    <value>Modovi</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Moje mape</value>
+  </data>
+  <data name="no_matching_beatmaps" xml:space="preserve">
+    <value>Nema odgovarajućih beatmapa</value>
+  </data>
+  <data name="no_matching_beatmaps_description" xml:space="preserve">
+    <value>Nijedna beatmapa ne odgovara tvojim filtrima!</value>
+  </data>
+  <data name="none" xml:space="preserve">
+    <value>Ništa</value>
+  </data>
+  <data name="options" xml:space="preserve">
+    <value>Opcije</value>
+  </data>
+  <data name="personal_plays" xml:space="preserve">
+    <value>Osobne igre</value>
+  </data>
+  <data name="random" xml:space="preserve">
+    <value>Nasumično</value>
+  </data>
+  <data name="rank_achieved" xml:space="preserve">
+    <value>Postignuti razred</value>
+  </data>
+  <data name="ranked" xml:space="preserve">
+    <value>Rangirana</value>
+  </data>
+  <data name="ranked_status" xml:space="preserve">
+    <value>Status rangiranja</value>
+  </data>
+  <data name="ranking" xml:space="preserve">
+    <value>Poredak</value>
+  </data>
+  <data name="remove_from_played" xml:space="preserve">
+    <value>Ukloni iz odigranih</value>
+  </data>
+  <data name="restore_all_hidden" xml:space="preserve">
+    <value>Vrati sve skriveno</value>
+  </data>
+  <data name="rewind" xml:space="preserve">
+    <value>Premotaj</value>
+  </data>
+  <data name="sort" xml:space="preserve">
+    <value>Poredaj</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>Izvor</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>Zvjezdice: {0}</value>
+  </data>
+  <data name="status_unknown" xml:space="preserve">
+    <value>Nepoznato</value>
+  </data>
+  <data name="submitted" xml:space="preserve">
+    <value>Poslano</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Naslov</value>
+  </data>
+  <data name="total_plays" xml:space="preserve">
+    <value>Ukupno igranja</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Nerangirana</value>
+  </data>
+  <data name="update_beatmap_tooltip" xml:space="preserve">
+    <value>Ažuriraj beatmapu s mrežnim promjenama</value>
+  </data>
+  <data name="use_on_game_intro" xml:space="preserve">
+    <value>Koristi na uvodu igre</value>
+  </data>
+  <data name="use_these_mods" xml:space="preserve">
+    <value>Koristi ove modove</value>
+  </data>
+  <data name="watch_replay" xml:space="preserve">
+    <value>Gledaj replay</value>
+  </data>
+  <data name="wpm" xml:space="preserve">
+    <value>WPM</value>
   </data>
 </root>

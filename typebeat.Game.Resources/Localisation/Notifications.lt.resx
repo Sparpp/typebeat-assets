@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,83 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>pranešimai</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Buvai atjungtas dėl paskyros pakeitimo. Prisijunk iš naujo</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>laukia tavęs</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Veiksmas buvo nutrauktas, nes buvo parodytas dialogas</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Veikiančios užduotys</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Buvai atjungtas šiame įrenginyje, nes prisijungta prie tavo paskyros kitame įrenginyje</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Ryšys su internetinėmis paslaugomis nutrūko. type!beat veiks ribotai</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat, atrodo, negali tinkamai groti garso.
+
+Pabandyk pakeisti garso įrenginį į veikiantį.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Baterija senka! Įkrauk įrenginį, kad žaidimas nebūtų pertrauktas</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>Išvalyti viską</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Jūsų akumoliatoriaus lygis yra žemas! Įkraukite savo įrenginį, kad išvengtumėte sutrikdymų žaidžiant.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Pradedamas kolekcijų importas...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Jūsų žaidimo garsumas yra peržemas, kad kažką girdėtumėte! Paspauskite čia, kad atstatytumėte tai.</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Importuota kolekcijų: {0}</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Šis rėžimas neturi auto žaidimo modo!</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Importuota kolekcijų: {0} iš {1}</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! negali tinkamai paleisti garso.
-Pabadykite pakeisti garso įrenginio nustatymus.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Rezultatų perdanga yra išjungta. Gali ją Įjungti / Išjungti spausdamas {0}.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL {0} naudoja nepalaikoma arba pavojinga protokolą ir nebus atidarytas.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Sekančios žinutės buvo dokumentuotos. Paspausk, kad peržiūrėti failus.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Išjugiamas planšetės palaikymas dėl klaidos:  "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Grafinės planšetės perspėjimas, jūsų planšetė gali veikti netinkamai. Spauskite čia, kad peržiūrėti palaikomų planšečių sąrašą.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Šio tipo nuoroda dar nepalaikoma!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} pakvietė jūs į kelių žaidėjų rungtynes "{1}"! Spustelėkite, kad prisijungtumėte.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Neturite beatmap'o šiam įrašui.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Atsisiunčiama {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Atsiunčiamas trūkstamas beatmap'as šiam įrašui...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Jūsų vietinė beatmap'o kopija šiam  įrašui kitokia nei tikėtasi. Jums gali reikėti atnaujinti arba atsisiųsti beatmap'ą iš naujo.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Jus leidžiate osu! {0}.
-Paspauskite, kad peržiūrėti kas naujo!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Yra atnaujinimų! Spustelėkite, kad paleistumėte iš naujo!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Tai nėra oficialus žaidimo leidimas.  Taškai nebus pateikiami ir kitos tinklo sistemos gali veikti netinkamai.</value>
+    <value>Atsisiunčiamas trūkstamas šio pakartojimo beatmapas...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
-    <value>Atsiunčiamas atnaujinimas...</value>
+    <value>Atsisiunčiamas naujinimas...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Šis tinklo kambarys nebegalioja. Paspauskite, kad peržiūrėtumet kambario rezultatus.</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Paleidus type!beat kaip {0}, našumas nepagerėja, gali sutrikti integracijos ir kyla saugumo rizika. Paleisk žaidimą kaip įprastas naudotojas</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Gautas planšetės įspėjimas, planšetė gali veikti netinkamai. Spustelėk čia, kad pamatytum visų palaikomų planšečių sąrašą</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Apie šią klaidą kūrėjų komandai pranešta automatiškai</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Eksportuota {0}! Spustelėk, kad peržiūrėtum</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Eksportuojama {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Atsijungė: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Prisijungė: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Žaidimo garsumas per mažas, nieko negirdėsi! Spustelėk čia, kad jį atkurtum</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>laukiam tavęs</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>pranešimai</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} pakvietė tave į daugelio žaidėjų mačą „{1}“! Spustelėk, kad prisijungtum</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Žurnalai eksportuoti! Spustelėk, kad peržiūrėtum</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Eksportuojami žurnalai...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>Sistemoje macOS type!beat įdiegus ne į /Applications ar {0}/Applications, gali kilti problemų su žaidimo naujinimu. Perkelk žaidimą į vieną iš šių vietų</value>
   </data>
   <data name="mention" xml:space="preserve">
     <value>Paminėjimas</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} kanale {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Tavo vietinė šio pakartojimo beatmapo kopija, atrodo, skiriasi nuo tikėtos. Gali tekti ją atnaujinti arba atsisiųsti iš naujo</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Neturi šio pakartojimo beatmapo</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Daugelio žaidėjų serveris tuoj grįš...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Daugelio žaidėjų serveris persikraus po {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Dabartinis žaidimo režimas neturi autoplay modifikatoriaus!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Skaitomos kolekcijos...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Vykdomos užduotys</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Taškų perdanga šiuo metu išjungta. Gali ją perjungti paspaudęs {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Ekrano nuotrauka išsaugota! Spustelėk, kad peržiūrėtum.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Per greitai bandai įkelti ekrano nuotraukas!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Nepavyko įkelti ekrano nuotraukos</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Ekrano nuotrauka įkelta! Nuoroda nukopijuota į iškarpinę</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Vėlesni pranešimai užregistruoti. Spustelėk, kad peržiūrėtum žurnalo failus</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Planšetės palaikymas išjungiamas dėl klaidos: „{0}“</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Šis nuorodos tipas dar nepalaikomas!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0} naudoja nepalaikomą arba pavojingą protokolą ir nebus atidarytas</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>Rastas naujesnis type!beat leidimas ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Spustelėk čia, kad atsisiųstum naują versiją, kurią galima įdiegti ant esamos</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Pasitikrink su savo paketų tvarkykle / teikėju, kad atnaujintum type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Naujinimas paruoštas diegti. Spustelėk, kad paleistum iš naujo!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Įkeliama ekrano nuotrauka...</value>
   </data>
 </root>

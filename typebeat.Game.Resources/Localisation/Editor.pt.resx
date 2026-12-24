@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,126 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Editor de beatmap</value>
-  </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Opacidade das ondas</value>
-  </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Mostrar marcadores de acerto</value>
-  </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Procurar automaticamente após colocar objetos</value>
-  </data>
-  <data name="timing" xml:space="preserve">
-    <value>Tempo</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Definir amostra ao momento atual</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Mover objetos já colocados quando mudar o tempo</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Para edição (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>Para compatibilidade (.osz)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Criar nova dificuldade</value>
-  </data>
-  <data name="change_difficulty" xml:space="preserve">
-    <value>Alterar dificuldade</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Eliminar dificuldade</value>
-  </data>
-  <data name="edit_externally" xml:space="preserve">
-    <value>Editar externamente</value>
-  </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Enviar beatmap</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>definição</value>
-  </data>
-  <data name="compose_screen" xml:space="preserve">
-    <value>compôs</value>
-  </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>aparência</value>
-  </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>tempo</value>
-  </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>verificar</value>
-  </data>
-  <data name="playback_speed" xml:space="preserve">
-    <value>Velocidade de reprodução</value>
-  </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Testar!</value>
-  </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0}°</value>
-  </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (posicionado)</value>
-  </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Limitar distância de posição do encaixo no tempo atual</value>
-  </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Barras laterais do contrato quando não estiverem pairadas</value>
-  </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Deve estar no modo editor para manipular ligações de editor</value>
-  </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Falhou ao analisar ligação de editor</value>
-  </data>
-  <data name="timeline" xml:space="preserve">
-    <value>Cronologia</value>
-  </data>
-  <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>Mostrar alterações de temporização</value>
-  </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Mostrar pausas</value>
-  </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Mostrar marcas</value>
-  </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Marcadores</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Terminar edição e importar alterações</value>
   </data>
   <data name="add_bookmark" xml:space="preserve">
     <value>Adicionar marcador</value>
   </data>
+  <data name="autosave" xml:space="preserve">
+    <value>Gravação automática</value>
+  </data>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>O beatmap está montado externamente</value>
+  </data>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Ainda não há nada para jogar: adiciona uma linha de letra antes de testar a jogabilidade</value>
+  </data>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Marcadores</value>
+  </data>
+  <data name="change_difficulty" xml:space="preserve">
+    <value>Mudar dificuldade</value>
+  </data>
+  <data name="compose_screen" xml:space="preserve">
+    <value>composição</value>
+  </data>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Criar nova dificuldade</value>
+  </data>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Eliminar dificuldade...</value>
+  </data>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Editar externamente...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Falha na exportação!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Para edição (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>A limpar...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>A exportar para edição...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Quaisquer alterações feitas à pasta exportada serão importadas para o jogo, incluindo adições, modificações e eliminações de ficheiros</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Falha ao interpretar a ligação do editor</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Falha na importação!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>É preciso estar no modo de edição para tratar ligações do editor</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Abrir pasta</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Jogar desde o início da faixa</value>
+  </data>
+  <data name="playback_speed" xml:space="preserve">
+    <value>Velocidade de reprodução</value>
+  </data>
   <data name="remove_closest_bookmark" xml:space="preserve">
     <value>Remover marcador mais próximo</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Repor marcadores...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Repor para 100%</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (alinhado)</value>
+  </data>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>A gravação ainda não é suportada para este conjunto de regras, desculpa!</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Recuar</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Avançar</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Ir para o último objeto / fim da faixa</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Ir para o marcador seguinte</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Ir para o ponto de sincronização seguinte</value>
   </data>
   <data name="seek_to_previous_bookmark" xml:space="preserve">
     <value>Ir para o marcador anterior</value>
   </data>
-  <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Ir para o próximo marcador</value>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Ir para o ponto de sincronização anterior</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Redefinir favoritos</value>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Ir para o primeiro objeto / início da faixa</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Abrir página de informações do beatmap</value>
+  <data name="select_tool" xml:space="preserve">
+    <value>Selecionar</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Abrir página de discussão do beatmap</value>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Definir ponto de pré-visualização para o momento atual</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>configuração</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Mostrar storyboard</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Submeter beatmap...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Testar!</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Linha temporal</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Mostrar alterações de sincronização</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>Sincronização</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>sincronização</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Definir banco de amostras de adição como automático</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Definir banco de amostras de adição como bateria</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Definir banco de amostras de adição como normal</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Definir banco de amostras de adição como suave</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Alternar som de palmas</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Alternar som final</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Alternar novo combo</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Definir banco de amostras normal como automático</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Definir banco de amostras normal como bateria</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Definir banco de amostras normal como normal</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Definir banco de amostras normal como suave</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Alternar pausa</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Alternar som de assobio</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Opacidade da forma de onda</value>
   </data>
 </root>

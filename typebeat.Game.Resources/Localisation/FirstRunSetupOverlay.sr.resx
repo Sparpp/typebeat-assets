@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Почни</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Кликните да бисте наставили прво покретање у било ком тренутку</value>
+    <value>Кликни да наставиш подешавање првог покретања у било ком тренутку</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Прво покретање</value>
+  <data name="demucs_description" xml:space="preserve">
+    <value>У едитору можеш ићи на Приказ -&gt; Таласни облик вокала да пребацујеш приказ таласног облика између целог звука и звука само са певањем. За издвајање нумере потребно је да је Demucs модел инсталиран локално</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>Конфигуриши osu! према вашим жељама</value>
+    <value>Подеси type!beat по својој мери</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Добродошли</value>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Подешавање првог покретања</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Добродошли у водич за прво покретање!
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Пресет гејмплеја</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Изабери како ће изгледати твој гејмплеј. Све можеш касније променити у Подешавања &gt; Гејмплеј.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Започни</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Инсталирај Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Инсталирај локални аутоматски поравнавач</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Аутоматски поравнавач</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Када направиш мапу, type!beat може да користи ML поравнавач да темпира стихове песме према звуку.
 
-osu! је игра која се може конфигурисати, и зарон директно у подешавања понекад може бити неодољив. Овај водич ће вам помоћи да добијете важне изборе са пута како бисте осигурали одлично прво искуство!</value>
+Поравнавач ради на твом рачунару, преузимање је око 4-5 GB и вреди га инсталирати ако имаш добру графичку картицу или брз процесор.
+
+Поравнавач увек можеш инсталирати касније из подешавања.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Препоручене мапе</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>Величина интерфејса у osu! може се прилагодити вашим жељама.</value>
+    <value>Величина корисничког интерфејса type!beat може се прилагодити по твојој жељи</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Понашање</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Примењене су неке нове подразумеване вредности понашања у игри, са циљем да се побољша искуство игре и учини доступнијом свима.
+  <data name="welcome_description" xml:space="preserve">
+    <value>Добродошао/ла у водич за прво подешавање!
 
-Препоручујемо вам да испробате нове подразумеване вредности али ако желите да ствари изгледају више као класичне верзије osu-a!, можете лако да примените неке разумне подразумеване вредности испод.</value>
+type!beat је веома прилагодљива игра и упуштање право у подешавања понекад може бити преопширно. Овај водич ће ти помоћи да обавиш важне изборе како би твоје прво искуство било одлично!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Нове подразумеване вредности</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Класична подешавања</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Добродошлица</value>
   </data>
 </root>

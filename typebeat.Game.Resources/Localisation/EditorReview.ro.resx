@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} se actualizează deja</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Modificările tale au pornit de la v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Modificările tale au pornit de la o versiune mai veche</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Continuă</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Nu am putut converti modificările tale</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Convertește modificările locale în semnalări de evaluare</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Modificările tale au pornit de la o versiune mai veche a acestei hărți, deci conversia semnalează și ce a schimbat mapperul de atunci, ca și cum ar trebui anulat. Convertești oricum?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Acest tip de hartă nu poate fi convertit</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} modificări erau deja semnalate</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>O modificare era deja semnalată</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>limita maximă de semnalări atinsă, {0} modificări omise</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>limita maximă de semnalări atinsă, o modificare omisă</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} semnalări create din modificările tale</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>O semnalare creată din modificările tale</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Se convertesc modificările tale locale...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Șterge evaluarea mea</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Ștergi evaluarea lui {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Ștergi evaluarea ta?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Șterge</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Această dificultate nu mai face parte din hartă</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Doar dificultățile încărcate pot fi evaluate</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Renunță la modificări</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Suprascrii copia ta cu harta de pe server? Modificările tale se pierd</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} semnalări au fost șterse</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>O semnalare a fost ștearsă</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Versiuni anterioare ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Se preia harta...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Se preia harta ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} semnalări</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 semnalare</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Semnalare actualizată</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Marcată ca rezolvată</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Semnalare mutată. Trimite evaluarea ca s-o trimiți din nou</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Semnalare redeschisă</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Semnalare retrasă</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Marcată ca nerezolvabilă</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Modificările tale nesalvate sunt păstrate</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Modificările nesalvate au fost restaurate</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Modificările nesalvate au fost restaurate, dar această dificultate s-a schimbat între timp, deci verifică-le înainte de salvare</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Ascunse ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Ascunde</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Se încarcă evaluările...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Harta ta locală diferă de harta de pe server</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Harta a fost actualizată în timpul conversiei, încearcă din nou</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Evaluarea trebuie făcută pe harta originală</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>A fost încărcată o versiune mai nouă a acestei hărți</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Evaluarea sau semnalarea nu mai există</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Nicio evaluare încă</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Această hartă nu poate fi evaluată acum</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Toate modificările tale sunt deja semnalate</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nimic de convertit, harta ta locală este identică cu cea de pe server</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Copia ta este o versiune mai veche a hărții</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Copia ta nu mai corespunde cu harta de pe server</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Nu îți poți evalua propria hartă</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (tu)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>evaluare</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>se evaluează</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Evaluare ștearsă</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>limita maximă de semnalări atinsă</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Evaluarea ta este plină ({0} semnalări)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Evaluare ascunsă</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Evaluare trimisă</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Evaluare afișată</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Această dificultate nu este pe server</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>în evaluare (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Evaluările nu sunt disponibile pentru această hartă</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Doar hărțile încărcate pot fi evaluate</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Arată semnalările cu răspuns</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Autentifică-te ca să evaluezi hărți</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Autentifică-te ca să vezi și să scrii evaluări</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Începe o evaluare</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Evaluările se încă încarcă</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Oprește evaluarea</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Trimite</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Această versiune</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Încearcă din nou</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Afișează</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Jucător necunoscut</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} semnalări netrimise</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 semnalare netrimisă</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Semnalările tale nu pot fi trimise acum</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Actualizarea îți suprascrie copia și pierzi modificările nesalvate de pe {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Actualizează copia mea</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Se actualizează {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Ceva nu a mers bine. Încearcă din nou peste un moment</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Evaluarea ta</value>
+  </data>
+</root>

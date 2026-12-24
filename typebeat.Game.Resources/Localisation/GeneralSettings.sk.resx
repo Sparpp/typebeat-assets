@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,22 +7,57 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <data name="change_folder_location" xml:space="preserve">
+    <value>Zmeniť umiestnenie priečinka...</value>
+  </data>
+  <data name="change_folder_location_tooltip" xml:space="preserve">
+    <value>Presunúť aktuálne dáta do nového priečinka alebo nasmerovať type!beat na zálohované dáta v existujúcom umiestnení</value>
+  </data>
+  <data name="check_update" xml:space="preserve">
+    <value>Skontrolovať aktualizácie</value>
+  </data>
+  <data name="checking_for_updates" xml:space="preserve">
+    <value>Kontrola aktualizácií</value>
+  </data>
+  <data name="export_logs" xml:space="preserve">
+    <value>Exportovať logy</value>
+  </data>
+  <data name="installation_header" xml:space="preserve">
+    <value>Inštalácia</value>
+  </data>
+  <data name="language_dropdown" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="language_header" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="open_osu_folder" xml:space="preserve">
+    <value>Otvoriť priečinok type!beat</value>
+  </data>
+  <data name="prefer_original" xml:space="preserve">
+    <value>Uprednostniť metadáta v pôvodnom jazyku</value>
+  </data>
+  <data name="quick_actions_header" xml:space="preserve">
+    <value>Rýchle akcie</value>
+  </data>
+  <data name="run_setup_wizard" xml:space="preserve">
+    <value>Spustiť sprievodcu nastavením</value>
+  </data>
+  <data name="running_latest_release" xml:space="preserve">
+    <value>Používaš najnovšie vydanie ({0})</value>
+  </data>
+  <data name="update_header" xml:space="preserve">
+    <value>Aktualizácie</value>
+  </data>
+  <data name="visit_website" xml:space="preserve">
+    <value>Navštíviť web type!beat</value>
+  </data>
+  <data name="visit_website_tooltip" xml:space="preserve">
+    <value>Beatmapy, poradie a ďalší obsah vo webovom prehliadači</value>
+  </data>
 </root>

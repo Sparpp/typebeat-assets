@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Додато: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Мапа је већ иста као у v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>аудио</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Аудио из v{0} није аудио који ова мапа има сада, па тајминг можда неће одговарати</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>позадина</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Измена: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 измена</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Упореди</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>додато</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} нема ову тежину</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>уклоњено</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Твоје измене су унете, али онлајн ИД-ови мапе нису могли бити сачувани. Пре слања поново се врати на ту верзију и понови измене.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>прво слање</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>фонт</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Ова тежина: ставља мапу из v{0} у едитор, као једну измену коју можеш поништити. Подаци о песми и датотеке остају како јесу.
+Цео сет: замењује твоју локалну копију верзијом v{0}.
+Ништа се не мења онлајн док не пошаљеш.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Учитавање v{0} није успело, па ништа није промењено</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Ова мапа тренутно не може да се врати, па ништа није промењено</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Врати на v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Историја верзија није учитана</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Тражим ову тежину у v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Историја верзија...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Нема измена мапе</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Нема ранијих верзија за поређење</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Враћено на v{0}, али њени онлајн ИД-ови нису могли бити сачувани. Врати се поново на њу пре слања.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>остало</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Уклоњено: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Ово замењује твоју локалну копију верзијом v{0}. Измене које никад нису послате биће изгубљене. Ништа се не мења онлајн док не пошаљеш.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Ова тежина</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Ипак ова тежина</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Историја верзија</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Историја верзија није доступна за ову мапу</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>видео</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>вокал</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Цео сет</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ти</value>
+  </data>
+</root>

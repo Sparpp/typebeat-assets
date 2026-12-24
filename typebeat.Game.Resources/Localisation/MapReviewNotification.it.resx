@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>{0} ha aggiunto {2} segnalazioni alla sua revisione di {1}</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>{0} ha aggiunto {2} segnalazioni alla sua revisione di {1} (precedente alle notifiche)</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>{0} ha aggiunto 1 segnalazione alla sua revisione di {1} (precedente alle notifiche)</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>{0} ha aggiunto 1 segnalazione alla sua revisione di {1}</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>{0} ha risposto alla tua revisione di {1} ({2})</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>{0} ha risposto alla tua revisione di {1} ({2}, precedente alle notifiche)</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>I mapper hanno risposto a {0} tue revisioni</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>I mapper hanno risposto a {0} tue revisioni (precedenti alle notifiche)</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>{0} risolte</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>{0} nuove revisioni sulle tue mappe</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>{0} riaperte</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>{0} ha revisionato {1} ({2} segnalazioni)</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>{0} ha revisionato {1} ({2} segnalazioni, precedente alle notifiche)</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>{0} ha revisionato {1} (1 segnalazione, precedente alle notifiche)</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>{0} ha revisionato {1} (1 segnalazione)</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>{0} revisioni sulle tue mappe</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>{0} revisioni sulle tue mappe hanno nuove segnalazioni</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>{0} non verranno risolte</value>
+  </data>
+</root>

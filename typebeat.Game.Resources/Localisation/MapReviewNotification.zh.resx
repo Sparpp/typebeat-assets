@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>{0} 为 {1} 的审核添加了 {2} 个标记</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>{0} 为 {1} 的审核添加了 {2} 个标记（通知功能上线前）</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>{0} 为 {1} 的审核添加了 1 个标记（通知功能上线前）</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>{0} 为 {1} 的审核添加了 1 个标记</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>{0} 回复了你对 {1} 的审核（{2}）</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>{0} 回复了你对 {1} 的审核（{2}，通知功能上线前）</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>谱师回复了你的 {0} 条审核</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>谱师回复了你的 {0} 条审核（通知功能上线前）</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>{0} 已修复</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>你的谱面有 {0} 条新审核</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>{0} 已重新打开</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>{0} 审核了 {1}（{2} 个标记）</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>{0} 审核了 {1}（{2} 个标记，通知功能上线前）</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>{0} 审核了 {1}（1 个标记，通知功能上线前）</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>{0} 审核了 {1}（1 个标记）</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>你的谱面有 {0} 条审核</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>你的谱面有 {0} 条审核出现新标记</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>{0} 不予修复</value>
+  </data>
+</root>

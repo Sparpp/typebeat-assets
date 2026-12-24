@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,69 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Прозирност таласног облика</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Заврши уређивање и увези измене</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Прикажи маркере погодака</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Додај обележивач</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Аутоматски тражи после постављања објеката</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Аутоматско чување</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Тајминг</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Бит-мапа је монтирана споља</value>
   </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Подеси тачку прегледа на тренутно време</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Још нема шта да се игра: додај ред стихова пре тестирања гејмплеја</value>
   </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>За компатибилност (.osz)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Креирај нову потешкоћу</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Обележивачи</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
-    <value>Промени потешкоћу</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Уклони потешкоћу</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>конфигурација</value>
+    <value>Промени тежину</value>
   </data>
   <data name="compose_screen" xml:space="preserve">
-    <value>уредник</value>
+    <value>компоновање</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>дизајн</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Направи нову тежину</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>тајминг</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Обриши тежину...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>верификација</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Уреди споља...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Извоз није успео!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>За уређивање (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Чишћење...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Извоз за уређивање...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Све измене у извезеној фасцикли биће увезене у игру, укључујући додате, измењене и обрисане датотеке</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Неуспешно читање везе едитора</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Увоз није успео!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Мораш бити у едитору да би отварао везе едитора</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Отвори фасциклу</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Пусти од почетка нумере</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
     <value>Брзина репродукције</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Тест!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Уклони најближи обележивач</value>
   </data>
-  <data name="timeline_waveform" xml:space="preserve">
-    <value>Таласни облик</value>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Поништи обележиваче...</value>
   </data>
-  <data name="timeline_ticks" xml:space="preserve">
-    <value>Тикови</value>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Врати на 100%</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (поравнато)</value>
   </data>
   <data name="rotation_unsnapped" xml:space="preserve">
     <value>{0:0}°</value>
   </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (ротиран)</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Чување још није подржано за овај руleset, извини!</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Премотај уназад</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Премотај унапред</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Премотај на последњи објекат / крај нумере</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Премотај на следећи обележивач</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Премотај на следећу тачку тајминга</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Премотај на претходни обележивач</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Премотај на претходну тачку тајминга</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Премотај на први објекат / почетак нумере</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Изабери</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Постави тачку прегледа на тренутно време</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>подешавање</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Прикажи сторибоард</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Пошаљи бит-мапу...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Тест!</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Временска линија</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Прикажи промене тајминга</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>Тајминг</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>тајминг</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Постави додатни банк семплова на аутоматски</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Постави додатни банк семплова на бубањ</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Постави додатни банк семплова на нормалан</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Постави додатни банк семплова на мек</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Укључи/искључи звук пљеска</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Укључи/искључи завршни звук</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Укључи/искључи нови комбо</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Постави нормални банк семплова на аутоматски</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Постави нормални банк семплова на бубањ</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Постави нормални банк семплова на нормалан</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Постави нормални банк семплова на мек</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Укључи/искључи паузу</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Укључи/искључи звук звиждука</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Прозирност таласног облика</value>
   </data>
 </root>

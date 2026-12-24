@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>{0} pievienoja {2} atzīmējumus savai {1} recenzijai</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>{0} pievienoja {2} atzīmējumus savai {1} recenzijai (pirms paziņojumiem)</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>{0} pievienoja 1 atzīmējumu savai {1} recenzijai (pirms paziņojumiem)</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>{0} pievienoja 1 atzīmējumu savai {1} recenzijai</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>{0} atbildēja uz tavu {1} recenziju ({2})</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>{0} atbildēja uz tavu {1} recenziju ({2}, pirms paziņojumiem)</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>Karšu veidotāji atbildēja uz {0} tavām recenzijām</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>Karšu veidotāji atbildēja uz {0} tavām recenzijām (pirms paziņojumiem)</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>{0} salabotas</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>{0} jaunas recenzijas par tavām kartēm</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>{0} atvērtas atkārtoti</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>{0} recenzēja {1} (atzīmējumi: {2})</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>{0} recenzēja {1} (atzīmējumi: {2}, pirms paziņojumiem)</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>{0} recenzēja {1} (1 atzīmējums, pirms paziņojumiem)</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>{0} recenzēja {1} (1 atzīmējums)</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>{0} recenzijas par tavām kartēm</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>{0} recenzijām par tavām kartēm ir jauni atzīmējumi</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>{0} netiks labotas</value>
+  </data>
+</root>

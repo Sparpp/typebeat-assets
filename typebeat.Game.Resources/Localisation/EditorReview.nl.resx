@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} wordt al bijgewerkt</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Je wijzigingen begonnen vanaf v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Je wijzigingen begonnen vanaf een oudere versie</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Verder</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Je wijzigingen konden niet worden omgezet</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Lokale wijzigingen omzetten naar markeringen</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Je wijzigingen begonnen vanaf een oudere versie van deze map, dus bij het omzetten worden ook de wijzigingen van de mapper sindsdien gemarkeerd, alsof ze ongedaan gemaakt moeten worden. Toch omzetten?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Dit soort map kan niet worden omgezet</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} wijzigingen waren al gemarkeerd</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 wijziging was al gemarkeerd</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>maximum aantal markeringen bereikt, {0} wijzigingen weggelaten</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>maximum aantal markeringen bereikt, 1 wijziging weggelaten</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} markeringen gemaakt op basis van je wijzigingen</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 markering gemaakt op basis van je wijzigingen</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Je lokale wijzigingen worden omgezet...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Mijn beoordeling verwijderen</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Beoordeling van {0} verwijderen?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Je beoordeling verwijderen?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Deze moeilijkheidsgraad maakt geen deel meer uit van de map</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Alleen geüploade moeilijkheidsgraden kunnen worden beoordeeld</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Wijzigingen negeren</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Je kopie overschrijven met de map van de server? Je wijzigingen gaan verloren</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} markeringen zijn verwijderd</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 markering is verwijderd</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Eerdere versies ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Map ophalen...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Map ophalen ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} markeringen</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 markering</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Markering bijgewerkt</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Gemarkeerd als opgelost</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Markering verplaatst. Dien je beoordeling in om hem opnieuw te versturen</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Markering heropend</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Markering ingetrokken</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Gemarkeerd als wordt niet opgelost</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Je niet-opgeslagen wijzigingen blijven bewaard</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen hersteld</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen hersteld, maar deze moeilijkheidsgraad is sindsdien gewijzigd, dus controleer ze voordat je opslaat</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Verborgen ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Verbergen</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Beoordelingen laden...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Je lokale map wijkt af van de map op de server</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>De map is tijdens het omzetten bijgewerkt, probeer het opnieuw</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>De beoordeling moet op de originele map worden gedaan</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Er is een nieuwere versie van deze map geüpload</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Die beoordeling of markering bestaat niet meer</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Nog geen beoordelingen</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Deze map kan nu niet worden beoordeeld</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Al je wijzigingen zijn al gemarkeerd</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Niets om om te zetten, je lokale map komt overeen met de map op de server</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Je kopie is een oudere versie van de map</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Je kopie komt niet meer overeen met de map op de server</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Je kunt je eigen map niet beoordelen</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (jij)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>beoordelen</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>beoordeling bezig</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Beoordeling verwijderd</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>maximum aantal markeringen bereikt</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Je beoordeling is vol ({0} markeringen)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Beoordeling verborgen</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Beoordeling verzonden</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Beoordeling getoond</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Deze moeilijkheidsgraad staat niet op de server</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>beoordeling bezig (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Beoordelingen zijn niet beschikbaar voor deze map</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Alleen geüploade maps kunnen worden beoordeeld</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Beantwoorde markeringen tonen</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Log in om maps te beoordelen</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Log in om beoordelingen te zien en te schrijven</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Beoordeling starten</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Beoordelingen worden nog geladen</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Beoordelen stoppen</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Indienen</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Deze versie</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Opnieuw proberen</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Tonen</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Onbekende speler</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} niet-verzonden markeringen</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 niet-verzonden markering</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Je markeringen kunnen nu niet worden verzonden</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Bijwerken overschrijft je kopie en je verliest je niet-opgeslagen wijzigingen op {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Mijn kopie bijwerken</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>{0} bijwerken</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Er is iets misgegaan. Probeer het zo meteen opnieuw</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Jouw beoordeling</value>
+  </data>
+</root>

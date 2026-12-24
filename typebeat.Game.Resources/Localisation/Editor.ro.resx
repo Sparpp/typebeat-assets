@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,141 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Editor beatmap</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Termină editarea și importă modificările</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Opacitate waveform</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Adaugă marcaj</value>
   </data>
-  <data name="show_storyboard" xml:space="preserve">
-    <value>Arată storyboard</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Salvare automată</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Afișează indicatori lovitură</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmap-ul este montat extern</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Derulează poziția după adăugarea obiectelor</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Nu e nimic de jucat încă: adaugă un rând de versuri înainte de a testa gameplay-ul</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Măsură</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Folosiți momentul actual ca și punct previzualizare</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Mută obiectele deja plasate la schimbarea măsurii</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Pentru editare (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>Pentru compatibilitate (.osz)</value>
-  </data>
-  <data name="export_guest_difficulty" xml:space="preserve">
-    <value>Dificultate pentru oaspeți (.osu)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Creează o nouă dificultate</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Marcaje</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
     <value>Schimbă dificultatea</value>
   </data>
+  <data name="compose_screen" xml:space="preserve">
+    <value>compunere</value>
+  </data>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Creează o dificultate nouă</value>
+  </data>
   <data name="delete_difficulty" xml:space="preserve">
-    <value>Șterge dificultatea</value>
+    <value>Șterge dificultatea...</value>
   </data>
   <data name="edit_externally" xml:space="preserve">
-    <value>Editează extern</value>
+    <value>Editează extern...</value>
   </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Încarcă beatmap</value>
+  <data name="export_failed" xml:space="preserve">
+    <value>Exportul a eșuat!</value>
   </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>configurare</value>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Pentru editare (.typb)</value>
   </data>
-  <data name="compose_screen" xml:space="preserve">
-    <value>compune</value>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Se curăță...</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>design</value>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Se exportă pentru editare...</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>măsură</value>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Orice modificare făcută în folderul exportat va fi importată în joc, inclusiv fișierele adăugate, modificate și șterse</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>verificare</value>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Linkul de editor nu a putut fi interpretat</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Importul a eșuat!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Trebuie să fii în editor pentru a deschide linkuri de editor</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Deschide folderul</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Redă de la începutul piesei</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
     <value>Viteză de redare</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Testează!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Elimină cel mai apropiat marcaj</value>
   </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0.0}°</value>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Resetează marcajele...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Resetează la 100%</value>
   </data>
   <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0.0}° (fixat)</value>
+    <value>{0:0}° (aliniat)</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Limitează folosirea de distance snap la momentul actual</value>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
   </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Minimizează barele laterale când nu sunt utilizate</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Salvarea nu este încă acceptată pentru acest ruleset, scuze!</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Trebuie să fii în modul de editare pentru a accesa link-uri de editor</value>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Caută înapoi</value>
   </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Analiza link-ului de editor a eșuat</value>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Caută înainte</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Caută la ultimul obiect / sfârșitul piesei</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Caută la următorul marcaj</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Caută la următorul punct de sincronizare</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Caută la marcajul anterior</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Caută la punctul de sincronizare anterior</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Caută la primul obiect / începutul piesei</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Selectează</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Setează punctul de previzualizare la momentul curent</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>configurare</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Arată storyboard-ul</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Trimite beatmap-ul...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Testează!</value>
   </data>
   <data name="timeline" xml:space="preserve">
     <value>Cronologie</value>
   </data>
   <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>Afișează modificările de măsură</value>
+    <value>Arată schimbările de sincronizare</value>
   </data>
-  <data name="Finish editing and import changes" xml:space="preserve">
-    <value>Finalizează editarea și importă schimbări</value>
+  <data name="timing" xml:space="preserve">
+    <value>Sincronizare</value>
   </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Arată pauzele</value>
+  <data name="timing_screen" xml:space="preserve">
+    <value>sincronizare</value>
   </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Afișează gradații</value>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri suplimentare pe auto</value>
   </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Marcaje</value>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri suplimentare pe drum</value>
   </data>
-  <data name="add_bookmark" xml:space="preserve">
-    <value>Adaugă marcaj</value>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri suplimentare pe normal</value>
   </data>
-  <data name="remove_closest_bookmark" xml:space="preserve">
-    <value>Elimină cel mai apropiat marcaj</value>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri suplimentare pe soft</value>
   </data>
-  <data name="seek_to_previous_bookmark" xml:space="preserve">
-    <value>Sari la marcajul anterior</value>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Comută sunetul de clap</value>
   </data>
-  <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Sari la următorul marcaj</value>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Comută sunetul de finish</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Resetare marcaje</value>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Comută combo nou</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Deschide pagina de informații a beatmap-ului</value>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri normale pe auto</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Deschide pagina de discuții a beatmap-ului</value>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri normale pe drum</value>
   </data>
-  <data name="check_current_difficulty" xml:space="preserve">
-    <value>Dificultatea actuală</value>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri normale pe normal</value>
   </data>
-  <data name="check_entire_beatmap_set" xml:space="preserve">
-    <value>Întregul set beatmap</value>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Setează banca de sample-uri normale pe soft</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Comută pauza</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Comută sunetul de whistle</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Opacitatea formei de undă</value>
   </data>
 </root>

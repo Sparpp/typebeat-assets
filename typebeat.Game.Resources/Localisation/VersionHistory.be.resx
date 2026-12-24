@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Дададзена: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Чарт ужо такі самы, як у v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>аўдыё</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Аўдыё v{0} не супадае з бягучым аўдыё мапы, таму тайміг можа не пасаваць</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>фон</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Змен: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 змена</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Параўнаць</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>дададзена</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>У v{0} няма гэтай складанасці</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>выдалена</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Твае змены прынятыя, але анлайн-ID мапы не ўдалося захаваць. Перад адпраўкай вярніся да той версіі яшчэ раз і паўтары свае змены.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>першая загрузка</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>шрыфт</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Гэтая складанасць: пераносіць чарт v{0} у рэдактар як адну змену, якую можна адмяніць. Звесткі пра песню і файлы застаюцца як ёсць.
+Увесь набор: замяняе тваю лакальную копію на v{0}.
+У сетцы нічога не мяняецца, пакуль ты не адправіш.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Не ўдалося загрузіць v{0}, таму нічога не змянілася</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Гэтая мапа зараз не можа вярнуцца назад, таму нічога не змянілася</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Вярнуцца да v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Не ўдалося загрузіць гісторыю версій</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Пошук гэтай складанасці ў v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Гісторыя версій...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Мапа не змянялася</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Няма ранейшай версіі для параўнання</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Вернута да v{0}, але яе анлайн-ID не ўдалося захаваць. Вярніся да яе яшчэ раз перад адпраўкай.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>іншае</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Выдалена: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Гэта замяніць тваю лакальную копію на v{0}. Змены, якія ты не адправіў, будуць страчаныя. У сетцы нічога не мяняецца, пакуль ты не адправіш.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Гэтая складанасць</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Усё роўна гэтая складанасць</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Гісторыя версій</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Для гэтай мапы няма гісторыі версій</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>відэа</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>вакал</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Увесь набор</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ты</value>
+  </data>
+</root>

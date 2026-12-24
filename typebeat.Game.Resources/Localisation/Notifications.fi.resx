@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,84 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>ilmoitukset</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Sinut on kirjattu ulos tilisi muutoksen vuoksi. Kirjaudu sisään uudelleen</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>odottelevat sinua</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Toiminto keskeytyi, koska näytettiin valintaikkuna</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Aktiiviset tehtävät</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Sinut on kirjattu ulos tältä laitteelta, koska tilillesi kirjauduttiin toisella laitteella</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Yhteys verkkopalveluihin katkesi. type!beat toimii rajoitetusti</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat ei näytä pystyvän toistamaan ääntä oikein.
+
+Kokeile vaihtaa äänilaite toimivaan asetukseen.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Akun varaus on alhainen! Lataa laite, jotta pelaaminen ei keskeydy</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>Tyhjennä kaikki</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Akun varaus on alhainen! Lataa laitteesi estääksesi pelinaikaiset keskeytykset.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Kokoelmien tuonti käynnistyy...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Pelisi äänenvoimakkuus on liian pienellä kuullaksesi mitään! Palauta se napsauttamalla tästä.</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Tuotiin {0} kokoelmaa</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Automaattinen toisto ei ole saatavilla nykyiselle pelimuodolle!</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Tuotiin {0} / {1} kokoelmaa</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! ei vaikuta pystyvän toistamaan ääntä oikein.
-
-Ole hyvä ja yritä vaihtaa äänilaite toimivaksi asetukseksi.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Pisteiden peitetaso on tällä hetkellä poissa käytöstä. Voit ottaa sen käyttöön painamalla {0}.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL-osoite {0} käyttää protokollaa, jota ei tueta tai on vaarallinen, joten sitä ei avata.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Myöhemmät viestit on tallennettu. Näytä lokitiedostot napsauttamalla.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Piirtopöydän tuki otetaan pois käytöstä virheen vuoksi: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Kohdattiin piirtopöytään liittyvä varoitus, piirtopöytäsi ei välttämättä toimi oikein. Napsauta tätä nähdäksesi luettelon kaikista tuetuista piirtopöydistä.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Tämä linkkityyppi ei ole vielä tuettu!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} kutsui sinut moninpeliotteluun "{1}"! Liity napsauttamalla.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Sinulla ei ole tämän uusinnan rytmikarttaa.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Ladataan {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Ladataan puuttuva rytmikartta tälle uusinnalle...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Paikallinen kopiosi rytmikartasta tätä uusintaa varten näyttää olevan erilainen kuin odotettiin. Voit joutua lataamaan uudelleen tai päivittämään sen.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Käytössäsi on nyt osu! {0}.
-Napsauta nähdäksesi, mitä uutta on tarjolla!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Päivitys on valmis asennettavaksi. Napsauta käynnistääksesi uudelleen!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Tämä ei ole pelin virallinen versio. Pisteitä ei lähetetä ja muut verkon järjestelmät eivät välttämättä toimi tarkoitetulla tavalla.</value>
+    <value>Ladataan tämän replayn puuttuvaa beatmappia...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
     <value>Ladataan päivitystä...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Tämä moninpelihuone on päättynyt. Klikkaa näyttääksesi huoneen tulokset.</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>type!beatin ajaminen käyttäjänä {0} ei paranna suorituskykyä, voi rikkoa integraatioita ja on tietoturvariski. Käytä peliä tavallisena käyttäjänä</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Piirtopöytävaroitus: piirtopöytäsi ei välttämättä toimi oikein. Napsauta tästä nähdäksesi tuettujen piirtopöytien listan</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Tämä virhe on raportoitu automaattisesti kehittäjille</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Viety: {0}! Napsauta nähdäksesi</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Viedään {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Pelin äänenvoimakkuus on liian pieni, jotta kuulisit mitään! Napsauta tästä palauttaaksesi sen</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>odotamme sinua</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>ilmoitukset</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} kutsui sinut moninpeliotteluun "{1}"! Napsauta liittyäksesi</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Lokit viety! Napsauta nähdäksesi</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Viedään lokeja...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>macOS:ssä type!beatin asentaminen muuhun hakemistoon kuin /Applications tai {0}/Applications voi aiheuttaa ongelmia päivityksissä. Siirrä pelin asennus johonkin näistä sijainneista</value>
   </data>
   <data name="mention" xml:space="preserve">
-    <value>Mainitse</value>
+    <value>Maininta</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} kanavalla {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Paikallinen kopiosi tämän replayn beatmapista näyttää poikkeavan odotetusta. Sinun voi olla tarpeen päivittää se tai ladata se uudelleen</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Sinulla ei ole tämän replayn beatmappia</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Moninpelipalvelin palaa pian...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Moninpelipalvelin käynnistyy uudelleen {0} kuluttua</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Nykyisellä pelitilalla ei ole autoplay-modia!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Luetaan kokoelmia...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Käynnissä olevat tehtävät</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Pisteiden peittokerros on tällä hetkellä pois käytöstä. Voit vaihtaa sen painamalla {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Kuvakaappaus tallennettu! Napsauta nähdäksesi.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Yrität lähettää kuvakaappauksia liian nopeasti!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Kuvakaappauksen lähetys epäonnistui</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Kuvakaappaus lähetetty! Linkki on kopioitu leikepöydälle</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Seuraavat viestit on kirjattu lokiin. Napsauta nähdäksesi lokitiedostot</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Piirtopöytätuki poistetaan käytöstä virheen vuoksi: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Tätä linkkityyppiä ei tueta vielä!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>Osoitteen {0} protokolla on tuntematon tai vaarallinen, joten sitä ei avata</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>type!beatista on saatavilla uudempi versio ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Napsauta tästä ladataksesi uuden version, jonka voi asentaa nykyisen asennuksen päälle</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Päivitä type!beat pakettienhallinnan tai jakelijan kautta!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Päivitys on valmis asennettavaksi. Napsauta käynnistääksesi uudelleen!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Lähetetään kuvakaappausta...</value>
   </data>
 </root>

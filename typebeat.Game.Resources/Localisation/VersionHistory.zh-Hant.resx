@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>已新增 {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>此譜面已與 v{0} 相同</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>音訊</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>v{0} 的音訊與此譜面目前的音訊不同，時間點可能不吻合</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>背景圖片</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} 項變更</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 項變更</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>已新增</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} 沒有此難度</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>已移除</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>變更已套用，但譜面的線上 ID 無法保留。提交前請再次回到該版本，並重做變更。</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>首次上傳</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>字型</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>此難度：將 v{0} 的譜面放入編輯器，作為一次可復原的變更。歌曲詳細資料與檔案維持不變。
+整個譜面集：以 v{0} 取代本機副本。
+提交前，線上不會有任何變更。</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>無法載入 v{0}，未變更任何內容</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>此譜面目前無法回溯，未變更任何內容</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>回到 v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>無法載入版本記錄</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>正在 v{0} 中尋找此難度...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>版本記錄...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>譜面沒有變更</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>沒有更早的版本可供比較</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>已回到 v{0}，但其線上 ID 無法保留。提交前請再次回到該版本。</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>已移除 {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>這會以 v{0} 取代本機副本，未提交的變更將會遺失。提交前，線上不會有任何變更。</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>此難度</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>仍然僅還原此難度</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>版本記錄</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>此譜面沒有可用的版本記錄</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>影片</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>人聲</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>整個譜面集</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>我</value>
+  </data>
+</root>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM vagy több</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>{0} csillag alatt|{0} csillag alatt</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Intróban engedélyezve</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Kedvencek</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Elmúlt hónap</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Elmúlt hét</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>Legfeljebb {0} perc|Legfeljebb {0} perc</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>{0} hónapja|{0} hónapja</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Saját pályák</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Soha</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Nincs intró beállítva</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Nincs nyelv beállítva</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Nincs gyűjteményben</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Nem intróban</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Egyéb</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>{0} BPM felett</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>{0} percnél hosszabb|{0} percnél hosszabb</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>{0} hónapnál régebbi|{0} hónapnál régebbi</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>{0} csillag felett|{0} csillag felett</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0}-{1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} csillag|{0} csillag</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Ma</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>{0} BPM alatt</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>{0} WPM alatt</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Ismeretlen</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Nem játszott</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Nem rangsorolt</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Forrás nélkül</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Tegnap</value>
+  </data>
+</root>

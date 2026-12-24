@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,47 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>让我们开始吧！</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>点击这里回到首次启动设置</value>
+    <value>点击可随时继续首次运行设置</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>首次启动设置</value>
+  <data name="demucs_description" xml:space="preserve">
+    <value>在编辑器中，可前往 视图 -&gt; 人声波形，在完整音频与仅人声音频的波形视图之间切换。提取曲目需要在本地安装 Demucs 模型</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>调整 osu! 以更贴合你的习惯</value>
+    <value>按你的喜好设置 type!beat</value>
+  </data>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>首次运行设置</value>
+  </data>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>游戏玩法预设</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>选择游戏画面的外观。之后可在 设置 &gt; 游戏玩法 中更改所有选项。</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>开始使用</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>安装 Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>安装本地自动对齐器</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>自动对齐器</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>创建谱面时，type!beat 可使用机器学习对齐器，将歌曲歌词与音频对准时间。
+
+对齐器在你自己的设备上运行，下载大小约 4-5 GB，如果你有不错的显卡或较快的 CPU，值得安装。
+
+之后也可随时在设置中安装对齐器。</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>推荐谱面</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>type!beat 用户界面的大小可按你的喜好调整</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>欢迎使用首次运行设置向导！
+
+type!beat 可配置项很多，直接进入设置有时会让人不知所措。本向导将帮你先完成重要选择，确保良好的初次体验！</value>
   </data>
   <data name="welcome_title" xml:space="preserve">
     <value>欢迎</value>
-  </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>欢迎来到首次启动设置指南页！
-
-osu! 是一款可高度自由化配置的游戏，但初面这些繁多复杂的设置可能会让你不知所措。
-这个指南能帮你快速设定一些重要设置项，确保你有一个良好的初次游戏体验！</value>
-  </data>
-  <data name="ui_scale_description" xml:space="preserve">
-    <value>您可以按自己的喜好来调整 osu! 的界面尺寸。</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>游戏表现</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>游戏提供了部分表现内容的新预设，旨在易于玩家理解，并提升玩家的游玩体验。
-
-我们建议您先试用一下新预设，但如果您更偏好经典 osu! 的表现风格，也可轻松设置并应用经典预设。</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>新预设</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>经典预设</value>
   </data>
 </root>

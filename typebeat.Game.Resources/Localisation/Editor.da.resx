@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,141 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Beatmap redigeringsværktøj</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Afslut redigering og importér ændringer</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Gennemsigtig for bølgeform</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Tilføj bogmærke</value>
   </data>
-  <data name="show_storyboard" xml:space="preserve">
-    <value>Vis storyboard</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Autogem</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Vis pletskudsmarkører</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmap er monteret eksternt</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Søg automatisk efter placering af objekter</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Der er intet at spille endnu: tilføj en sangtekstlinje, før gameplay testes</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Timing</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Sæt forhåndsvisningspunkt til aktuel tid</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Flyt allerede placerede objekter ved ændring af timing</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Til redigering (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>For kompatibilitet (.osz)</value>
-  </data>
-  <data name="export_guest_difficulty" xml:space="preserve">
-    <value>Gæstesværhedsgrad (.osu)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Opret ny sværhedsgrad</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Bogmærker</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
     <value>Skift sværhedsgrad</value>
   </data>
+  <data name="compose_screen" xml:space="preserve">
+    <value>komponér</value>
+  </data>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Opret ny sværhedsgrad</value>
+  </data>
   <data name="delete_difficulty" xml:space="preserve">
-    <value>Slet sværhedsgrad</value>
+    <value>Slet sværhedsgrad...</value>
   </data>
   <data name="edit_externally" xml:space="preserve">
-    <value>Rediger eksternt</value>
+    <value>Rediger eksternt...</value>
   </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Indsend beatmap</value>
+  <data name="export_failed" xml:space="preserve">
+    <value>Eksport mislykkedes!</value>
   </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>opsætning</value>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Til redigering (.typb)</value>
   </data>
-  <data name="compose_screen" xml:space="preserve">
-    <value>komponer</value>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Rydder op...</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>design</value>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Eksporterer til redigering...</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>timing</value>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Alle ændringer i den eksporterede mappe importeres til spillet, inklusive tilføjede, ændrede og slettede filer</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>bekræft</value>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Editorlinket kunne ikke tolkes</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Import mislykkedes!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Man skal være i editoren for at håndtere editorlinks</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Åbn mappe</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Afspil fra nummerets start</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
     <value>Afspilningshastighed</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Afprøv!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Fjern nærmeste bogmærke</value>
   </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0}°</value>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Nulstil bogmærker...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Nulstil til 100%</value>
   </data>
   <data name="rotation_snapped" xml:space="preserve">
     <value>{0:0}° (snappet)</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Begræns afstanden af snap-placering til den aktuelle tid</value>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
   </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Rul sidepaneler ad vejen, når der ikke svæves</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Lagring understøttes ikke for dette regelsæt endnu, beklager!</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Skal være i redigeringstilstand for at håndtere redigeringslinks</value>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Spol tilbage</value>
   </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Fortolkning af redigeringslinks mislykkedes</value>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Spol frem</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Spol til sidste objekt / nummerets slutning</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Spol til næste bogmærke</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Spol til næste timingpunkt</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Spol til forrige bogmærke</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Spol til forrige timingpunkt</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Spol til første objekt / nummerets start</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Vælg</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Sæt forhåndsvisningspunkt til nuværende tid</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>opsætning</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Vis storyboard</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Indsend beatmap...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Test!</value>
   </data>
   <data name="timeline" xml:space="preserve">
     <value>Tidslinje</value>
   </data>
   <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>Vis ændringer af timing</value>
+    <value>Vis timingændringer</value>
   </data>
-  <data name="Finish editing and import changes" xml:space="preserve">
-    <value>Afslut redigering og importér ændringer</value>
+  <data name="timing" xml:space="preserve">
+    <value>Timing</value>
   </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Vis pauser</value>
+  <data name="timing_screen" xml:space="preserve">
+    <value>timing</value>
   </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Vis ticks</value>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Sæt sample-bank for tilføjelser til auto</value>
   </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Bogmærker</value>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Sæt sample-bank for tilføjelser til drum</value>
   </data>
-  <data name="add_bookmark" xml:space="preserve">
-    <value>Tilføj bogmærke</value>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Sæt sample-bank for tilføjelser til normal</value>
   </data>
-  <data name="remove_closest_bookmark" xml:space="preserve">
-    <value>Fjern nærmeste bogmærke</value>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Sæt sample-bank for tilføjelser til soft</value>
   </data>
-  <data name="seek_to_previous_bookmark" xml:space="preserve">
-    <value>Søg efter forrige bogmærke</value>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Slå klapplyd til/fra</value>
   </data>
-  <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Søg efter næste bogmærke</value>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Slå finish-lyd til/fra</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Nulstil bogmærker</value>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Slå ny combo til/fra</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Åbn beatmap infoside</value>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Sæt normal sample-bank til auto</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Åbn diskussionsside for beatmap</value>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Sæt normal sample-bank til drum</value>
   </data>
-  <data name="check_current_difficulty" xml:space="preserve">
-    <value>Nuværende sværhedsgrad</value>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Sæt normal sample-bank til normal</value>
   </data>
-  <data name="check_entire_beatmap_set" xml:space="preserve">
-    <value>Hele beatmap-sæt</value>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Sæt normal sample-bank til soft</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Slå pause til/fra</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Slå fløjtelyd til/fra</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Bølgeformens gennemsigtighed</value>
   </data>
 </root>

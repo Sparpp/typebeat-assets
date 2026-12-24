@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,141 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Editor de mapas</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Editor.FinishEditingExternally	Terminar de editar e importar cambios</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Opacidad de la forma de onda</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Editor.AddBookmark	Añadir marcador</value>
   </data>
-  <data name="show_storyboard" xml:space="preserve">
-    <value>Mostrar storyboard</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Editor.Autosave	Autoguardado</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Mostrar marcadores de golpe</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Editor.BeatmapMountedExternally	El beatmap está montado externamente</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Buscar automáticamente después de colocar objetos</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Editor.BlankBeatmapCannotBeTested	Aún no hay nada que jugar: añade una línea de letra antes de probar la jugabilidad</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Tiempo</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Establecer el punto de previsualización al tiempo actual</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Mover los objetos ya colocados al cambiar la temporización</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Para editar (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>Para compatibilidad (.osz)</value>
-  </data>
-  <data name="export_guest_difficulty" xml:space="preserve">
-    <value>Dificultad de invitado (.osu)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Crear nueva dificultad</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Editor.Bookmarks	Marcadores</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
-    <value>Cambiar dificultad</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Eliminar dificultad</value>
-  </data>
-  <data name="edit_externally" xml:space="preserve">
-    <value>Editar externamente</value>
-  </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Enviar mapa</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>configurar</value>
+    <value>Editor.ChangeDifficulty	Cambiar dificultad</value>
   </data>
   <data name="compose_screen" xml:space="preserve">
-    <value>componer</value>
+    <value>Editor.ComposeScreen	componer</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>diseño</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Editor.CreateNewDifficulty	Crear dificultad nueva</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>tiempo</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Editor.DeleteDifficulty	Eliminar dificultad...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>verificar</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Editor.EditExternally	Editar externamente...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Editor.ExportFailed	¡Error al exportar!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Editor.ExportForEditing	Para edición (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Editor.ExternalEditCleaningUp	Limpiando...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Editor.ExternalEditExporting	Exportando para editar...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Editor.ExternalEditMountedExplanation	Cualquier cambio hecho en la carpeta exportada se importará al juego, incluidas las adiciones, modificaciones y eliminaciones de archivos</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Editor.FailedToParseEditorLink	No se pudo interpretar el enlace del editor</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Editor.ImportFailed	¡Error al importar!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Editor.MustBeInEditorToHandleLinks	Debes estar en el modo de edición para gestionar enlaces del editor</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Editor.OpenFolder	Abrir carpeta</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Editor.PlayFromStart	Reproducir desde el inicio de la pista</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
-    <value>Velocidad de reproducción</value>
+    <value>Editor.PlaybackSpeed	Velocidad de reproducción</value>
   </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>¡Probar!</value>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Editor.RemoveClosestBookmark	Quitar el marcador más cercano</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Editor.ResetBookmarks	Restablecer marcadores...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Editor.ResetPlaybackSpeed	Restablecer al 100 %</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>Editor.RotationSnapped (float newRotation)	{0:0}° (ajustado)</value>
   </data>
   <data name="rotation_unsnapped" xml:space="preserve">
     <value>{0:0}°</value>
   </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (ajustado)</value>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Editor.RulesetNotSupportSaving	Este conjunto de reglas aún no admite el guardado, ¡lo sentimos!</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Limitar la ubicación del ajuste de distancia al tiempo actual</value>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Editor.SeekBackwards	Retroceder</value>
   </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Contraer las barras laterales cuando no se pase el ratón por encima</value>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Editor.SeekForwards	Avanzar</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Debes estar en modo edición para acceder a los enlaces del editor</value>
-  </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>No se ha podido acceder al enlace del editor</value>
-  </data>
-  <data name="timeline" xml:space="preserve">
-    <value>Línea de tiempo</value>
-  </data>
-  <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>Mostrar cambios de temporización</value>
-  </data>
-  <data name="Finish editing and import changes" xml:space="preserve">
-    <value>Terminar la edición e importar cambios</value>
-  </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Mostrar descansos</value>
-  </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Mostrar marcas</value>
-  </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Marcadores</value>
-  </data>
-  <data name="add_bookmark" xml:space="preserve">
-    <value>Añadir marcador</value>
-  </data>
-  <data name="remove_closest_bookmark" xml:space="preserve">
-    <value>Eliminar el marcador más cercano</value>
-  </data>
-  <data name="seek_to_previous_bookmark" xml:space="preserve">
-    <value>Ir al marcador anterior</value>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Editor.SeekToEnd	Ir al último objeto / final de la pista</value>
   </data>
   <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Ir al siguiente marcador</value>
+    <value>Editor.SeekToNextBookmark	Ir al marcador siguiente</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Restablecer marcadores</value>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Editor.SeekToNextTimingPoint	Ir al siguiente punto de timing</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Abrir la página de información del mapa</value>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Editor.SeekToPreviousBookmark	Ir al marcador anterior</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Abrir la página de discusión del mapa</value>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Editor.SeekToPreviousTimingPoint	Ir al punto de timing anterior</value>
   </data>
-  <data name="check_current_difficulty" xml:space="preserve">
-    <value>Dificultad actual</value>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Editor.SeekToStart	Ir al primer objeto / inicio de la pista</value>
   </data>
-  <data name="check_entire_beatmap_set" xml:space="preserve">
-    <value>Todo el conjunto de mapas</value>
+  <data name="select_tool" xml:space="preserve">
+    <value>Editor.SelectTool	Seleccionar</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Editor.SetPreviewPointToCurrent	Fijar el punto de vista previa en el momento actual</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>Editor.SetupScreen	configuración</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Editor.ShowStoryboard	Mostrar storyboard</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Editor.SubmitBeatmap	Enviar beatmap...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Editor.TestBeatmap	¡Probar!</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Editor.Timeline	Línea de tiempo</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Editor.TimelineShowTimingChanges	Mostrar cambios de timing</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>Editor.Timing	Timing</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>Editor.TimingScreen	timing</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionAutoBank	Fijar el banco de samples de adición en automático</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionDrumBank	Fijar el banco de samples de adición en batería</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionNormalBank	Fijar el banco de samples de adición en normal</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Editor.ToggleAdditionSoftBank	Fijar el banco de samples de adición en suave</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Editor.ToggleClapSound	Alternar sonido de palmada</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Editor.ToggleFinishSound	Alternar sonido de final</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Editor.ToggleNewCombo	Alternar nuevo combo</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalAutoBank	Fijar el banco de samples normal en automático</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalDrumBank	Fijar el banco de samples normal en batería</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalNormalBank	Fijar el banco de samples normal en normal</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Editor.ToggleNormalSoftBank	Fijar el banco de samples normal en suave</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Editor.TogglePause	Alternar pausa</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Editor.ToggleWhistleSound	Alternar sonido de silbido</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Editor.WaveformOpacity	Opacidad de la forma de onda</value>
   </data>
 </root>

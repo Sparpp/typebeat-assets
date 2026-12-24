@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,87 +7,111 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="maintenance_section_header" xml:space="preserve">
-    <value>Управление</value>
+  <data name="all_beatmaps_up_to_date" xml:space="preserve">
+    <value>Все бит-мапы актуальны</value>
   </data>
-  <data name="select_directory" xml:space="preserve">
-    <value>Выбрать директорию</value>
+  <data name="all_offsets_reset" xml:space="preserve">
+    <value>Все смещения сброшены!</value>
   </data>
-  <data name="migration_in_progress" xml:space="preserve">
-    <value>Выполняется перенос данных</value>
+  <data name="beatmap_update_check_unavailable" xml:space="preserve">
+    <value>Сервер недоступен</value>
   </data>
-  <data name="migration_description" xml:space="preserve">
-    <value>Это может занять несколько минут в зависимости от скорости Вашего диска(-ов).</value>
+  <data name="beatmaps_updated" xml:space="preserve">
+    <value>Обновлено бит-мап: {0} из {1}</value>
   </data>
-  <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>Пожалуйста, не взаимодействуйте с игрой!</value>
-  </data>
-  <data name="select_new_location" xml:space="preserve">
-    <value>Пожалуйста, выберите новое местоположение папки</value>
-  </data>
-  <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>Выбранный путь уже содержит установку osu!. Воспользоваться этими данными? osu! будет перезапущена.</value>
-  </data>
-  <data name="delete_all_beatmaps" xml:space="preserve">
-    <value>Удалить ВСЕ карты</value>
+  <data name="checking_beatmaps_for_updates" xml:space="preserve">
+    <value>Проверка обновлений ({0} из {1})</value>
   </data>
   <data name="delete_all_beatmap_videos" xml:space="preserve">
-    <value>Удалить ВСЕ видео у карт</value>
+    <value>Удалить ВСЕ видео бит-мап</value>
   </data>
-  <data name="reset_all_offsets" xml:space="preserve">
-    <value>Сбросить ВСЕ назначения сдвига звука</value>
-  </data>
-  <data name="delete_all_scores" xml:space="preserve">
-    <value>Удалить ВСЕ рекорды</value>
-  </data>
-  <data name="delete_all_skins" xml:space="preserve">
-    <value>Удалить ВСЕ скины</value>
+  <data name="delete_all_beatmaps" xml:space="preserve">
+    <value>Удалить ВСЕ бит-мапы</value>
   </data>
   <data name="delete_all_collections" xml:space="preserve">
     <value>Удалить ВСЕ коллекции</value>
   </data>
-  <data name="restore_all_hidden_difficulties" xml:space="preserve">
-    <value>Восстановить все скрытые сложности</value>
-  </data>
-  <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
-    <value>Восстановить недавно удалённые карты</value>
-  </data>
   <data name="delete_all_mod_presets" xml:space="preserve">
     <value>Удалить ВСЕ пресеты модов</value>
   </data>
-  <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>Восстановить недавно удалённые пресеты модов</value>
+  <data name="delete_all_scores" xml:space="preserve">
+    <value>Удалить ВСЕ счета</value>
+  </data>
+  <data name="delete_all_skins" xml:space="preserve">
+    <value>Удалить ВСЕ скины</value>
   </data>
   <data name="deleted_all_collections" xml:space="preserve">
     <value>Все коллекции удалены!</value>
   </data>
-  <data name="no_collections_found_to_delete" xml:space="preserve">
-    <value>В коллекциях нечего удалять!</value>
-  </data>
   <data name="deleted_all_mod_presets" xml:space="preserve">
     <value>Все пресеты модов удалены!</value>
   </data>
+  <data name="locally_modified_beatmaps_skipped" xml:space="preserve">
+    <value>пропущено карт с локальными правками: {0}</value>
+  </data>
+  <data name="maintenance_section_header" xml:space="preserve">
+    <value>Обслуживание</value>
+  </data>
+  <data name="migration_description" xml:space="preserve">
+    <value>Это может занять несколько минут в зависимости от скорости дисков</value>
+  </data>
+  <data name="migration_in_progress" xml:space="preserve">
+    <value>Идёт перенос</value>
+  </data>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>Нет коллекций для удаления!</value>
+  </data>
   <data name="no_mod_presets_found_to_delete" xml:space="preserve">
-    <value>В пресетах модов нечего удалять!</value>
+    <value>Нет пресетов модов для удаления!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>Нет пресетов модов для восстановления!</value>
+  </data>
+  <data name="no_videos_found_to_delete" xml:space="preserve">
+    <value>Нет видео для удаления!</value>
+  </data>
+  <data name="prohibited_interact_during_migration" xml:space="preserve">
+    <value>Не трогайте игру!</value>
+  </data>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>Сбросить ВСЕ смещения бит-мап</value>
+  </data>
+  <data name="reset_all_settings" xml:space="preserve">
+    <value>Сбросить настройки по умолчанию</value>
+  </data>
+  <data name="reset_all_settings_confirmation" xml:space="preserve">
+    <value>Сбросить все настройки по умолчанию?</value>
+  </data>
+  <data name="restore_all_hidden_difficulties" xml:space="preserve">
+    <value>Вернуть все скрытые сложности</value>
+  </data>
+  <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
+    <value>Восстановить все недавно удалённые бит-мапы</value>
+  </data>
+  <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
+    <value>Восстановить все недавно удалённые пресеты модов</value>
   </data>
   <data name="restored_all_deleted_mod_presets" xml:space="preserve">
     <value>Все удалённые пресеты модов восстановлены!</value>
   </data>
-  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
-    <value>В пресетах модов нечего восстанавливать!</value>
+  <data name="select_directory" xml:space="preserve">
+    <value>Выбрать папку</value>
   </data>
-  <data name="stable_directory_select_header" xml:space="preserve">
-    <value>Пожалуйста, выберите путь Вашей установки osu!stable</value>
+  <data name="select_new_location" xml:space="preserve">
+    <value>Выберите новое расположение</value>
   </data>
-  <data name="all_offsets_reset" xml:space="preserve">
-    <value>Все назначения сдвига звука были сброшены!</value>
+  <data name="target_directory_already_installed_osu" xml:space="preserve">
+    <value>В выбранной папке уже есть установка type!beat. Использовать её данные? type!beat перезапустится</value>
   </data>
-  <data name="no_videos_found_to_delete" xml:space="preserve">
-    <value>У карт нет видео для удаления!</value>
+  <data name="update_all_beatmaps" xml:space="preserve">
+    <value>Обновить все бит-мапы</value>
+  </data>
+  <data name="updating_beatmaps" xml:space="preserve">
+    <value>Обновление бит-мап ({0} из {1})</value>
   </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,72 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="audio_section_header" xml:space="preserve">
-    <value>Sonido</value>
+  <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
+    <value>AudioSettings.AdjustBeatmapOffsetAutomatically	Ajustar el desfase del beatmap automáticamente</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
+    <value>AudioSettings.AdjustBeatmapOffsetAutomaticallyTooltip	Si se activa, el desfase sugerido a partir de la última partida en un beatmap se aplica automáticamente</value>
+  </data>
+  <data name="apply_suggested_offset" xml:space="preserve">
+    <value>AudioSettings.ApplySuggestedOffset	Aplicar desfase sugerido</value>
   </data>
   <data name="audio_devices_header" xml:space="preserve">
     <value>Dispositivos</value>
   </data>
-  <data name="volume_header" xml:space="preserve">
-    <value>Volumen</value>
+  <data name="audio_offset" xml:space="preserve">
+    <value>AudioSettings.AudioOffset	Desfase de audio</value>
   </data>
-  <data name="output_device" xml:space="preserve">
-    <value>Dispositivo de salida</value>
-  </data>
-  <data name="positional_hitsound_audio_level" xml:space="preserve">
-    <value>Separación estéreo de los hitsounds</value>
-  </data>
-  <data name="master_volume" xml:space="preserve">
-    <value>General</value>
-  </data>
-  <data name="master_volume_inactive" xml:space="preserve">
-    <value>General (ventana inactiva)</value>
+  <data name="audio_section_header" xml:space="preserve">
+    <value>Audio</value>
   </data>
   <data name="effect_volume" xml:space="preserve">
-    <value>Efectos</value>
+    <value>AudioSettings.EffectVolume	Efectos</value>
+  </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>AudioSettings.HitsoundVolume	Hitsound</value>
+  </data>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>AudioSettings.LegacyAudioLabel	Usar modo de audio heredado</value>
+  </data>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>AudioSettings.LegacyAudioTooltip	Actívalo si tienes problemas de audio. Ten en cuenta que la latencia del audio será mayor al activarlo</value>
+  </data>
+  <data name="master_volume" xml:space="preserve">
+    <value>AudioSettings.MasterVolume	General</value>
+  </data>
+  <data name="master_volume_inactive" xml:space="preserve">
+    <value>AudioSettings.MasterVolumeInactive	General (ventana inactiva)</value>
   </data>
   <data name="music_volume" xml:space="preserve">
-    <value>Música</value>
+    <value>AudioSettings.MusicVolume	Música</value>
   </data>
   <data name="offset_header" xml:space="preserve">
-    <value>Ajuste de compensación</value>
+    <value>AudioSettings.OffsetHeader	Ajuste del desfase</value>
   </data>
-  <data name="audio_offset" xml:space="preserve">
-    <value>Compensación de sonido</value>
-  </data>
-  <data name="suggested_offset_note" xml:space="preserve">
-    <value>¡Juega algunos mapas para recibir una compensación sugerida!</value>
+  <data name="output_device" xml:space="preserve">
+    <value>AudioSettings.OutputDevice	Dispositivo de salida</value>
   </data>
   <data name="suggested_offset_correct" xml:space="preserve">
-    <value>Según tus últimas {0} jugadas, ¡tu compensación es correcta!</value>
+    <value>AudioSettings.SuggestedOffsetCorrect (int plays) PLURAL	Según la última partida ({0}), tu desfase está bien configurado.|Según las últimas {0} partidas, tu desfase está bien configurado.</value>
+  </data>
+  <data name="suggested_offset_note" xml:space="preserve">
+    <value>AudioSettings.SuggestedOffsetNote	¡Juega a unos cuantos beatmaps para recibir un desfase sugerido!</value>
   </data>
   <data name="suggested_offset_value_received" xml:space="preserve">
-    <value>Según las últimas {0} jugadas, la compensación sugerida es {1} ms.</value>
+    <value>AudioSettings.SuggestedOffsetValueReceived (int plays, LocalisableString value) PLURAL	Según la última partida ({0}), el desfase sugerido es de {1} ms.|Según las últimas {0} partidas, el desfase sugerido es de {1} ms.</value>
   </data>
-  <data name="apply_suggested_offset" xml:space="preserve">
-    <value>Aplicar la compensación sugerida</value>
-  </data>
-  <data name="offset_wizard" xml:space="preserve">
-    <value>Asistente de compensación</value>
-  </data>
-  <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
-    <value>Ajustar compensación del mapa automáticamente</value>
-  </data>
-  <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
-    <value>Si se activa, la compensación sugerida de la última jugada de un mapa se aplica automáticamente.</value>
-  </data>
-  <data name="wasapi_label" xml:space="preserve">
-    <value>Usar modo de audio experimental</value>
-  </data>
-  <data name="wasapi_tooltip" xml:space="preserve">
-    <value>Esto intentará iniciar el motor de audio en un modo de menor latencia.</value>
-  </data>
-  <data name="wasapi_notice" xml:space="preserve">
-    <value>Debido a la reducción de la latencia, será necesario ajustar la compensación del audio al activar esta opción. Por lo general, se espera restar entre 20 y 60 ms del valor ya conocido.</value>
+  <data name="volume_header" xml:space="preserve">
+    <value>AudioSettings.VolumeHeader	Volumen</value>
   </data>
 </root>

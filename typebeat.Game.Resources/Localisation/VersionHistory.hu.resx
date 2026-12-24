@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} hozzáadva</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>VersionHistory.AlreadyTheSame (int version)	A pálya már megegyezik a v{0} verzióval</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>VersionHistory.Audio	hang</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>VersionHistory.AudioChanged (int version)	A v{0} hangja nem egyezik a pálya mostani hangjával, ezért az időzítés eltérhet</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>VersionHistory.Background	háttérkép</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>VersionHistory.ChangeCount (int count)	{0} módosítás</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 változás</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>VersionHistory.Compare	Összehasonlítás</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>hozzáadva</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>VersionHistory.DifficultyMissing (int version)	A v{0} verzióban nincs ilyen nehézség</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>eltávolítva</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>VersionHistory.ExternalEditLostOnlineIds	A módosításaid bekerültek, de a pálya online azonosítóit nem sikerült megőrizni. Beküldés előtt térj vissza újra ahhoz a verzióhoz, és végezd el újra a módosításokat.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>VersionHistory.FirstUpload	első feltöltés</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>VersionHistory.Font	betűtípus</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>VersionHistory.GoBackDescription (int version)	Ez a nehézség: a v{0} pályáját betölti a szerkesztőbe, egyetlen visszavonható módosításként. A dal adatai és a fájlok változatlanok maradnak.
+Teljes csomag: a helyi másolatot lecseréli a v{0} verzióra.
+Online semmi sem változik, amíg be nem küldöd.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>VersionHistory.GoBackFailed (int version)	A v{0} betöltése nem sikerült, ezért semmi sem változott</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>VersionHistory.GoBackRefused	Ez a pálya most nem állítható vissza, ezért semmi sem változott</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Vissza a v{0} verzióra</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>VersionHistory.LoadFailed	A verzióelőzmények betöltése nem sikerült</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>VersionHistory.LookingForDifficulty (int version)	Nehézség keresése a v{0} verzióban...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>VersionHistory.MenuItem	Verzióelőzmények...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>VersionHistory.NoChanges	A pályán nincs módosítás</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>VersionHistory.NoUploader	type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>VersionHistory.NothingEarlier	Nincs korábbi verzió az összehasonlításhoz</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>VersionHistory.OnlineIdsNotKept (int version)	Visszatértél a v{0} verzióhoz, de az online azonosítókat nem sikerült megőrizni. Beküldés előtt térj vissza hozzá újra.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>VersionHistory.Other	egyéb</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} eltávolítva</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>VersionHistory.ReplacesLocalCopy (int version)	Ez lecseréli a helyi másolatot a v{0} verzióra. A be nem küldött módosítások elvesznek. Online semmi sem változik, amíg be nem küldöd.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>VersionHistory.ThisDifficulty	Ez a nehézség</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>VersionHistory.ThisDifficultyAnyway	Ez a nehézség mindenképp</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>VersionHistory.Title	Verzióelőzmények</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>VersionHistory.Unavailable	Ehhez a pályához nincsenek verzióelőzmények</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>VersionHistory.Video	videó</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>VersionHistory.Vocals	ének</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>VersionHistory.WholeSet	Teljes csomag</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>VersionHistory.You	Te</value>
+  </data>
+</root>

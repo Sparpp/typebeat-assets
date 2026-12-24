@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,87 +7,111 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="maintenance_section_header" xml:space="preserve">
-    <value>관리</value>
-  </data>
-  <data name="select_directory" xml:space="preserve">
-    <value>디렉토리 선택</value>
-  </data>
-  <data name="migration_in_progress" xml:space="preserve">
-    <value>이전 작업 진행 중</value>
-  </data>
-  <data name="migration_description" xml:space="preserve">
-    <value>이 작업은 저장 공간의 속도에 따라 수분이 걸릴 수 있습니다.</value>
-  </data>
-  <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>게임 조작을 잠시 멈춰주세요!</value>
-  </data>
-  <data name="select_new_location" xml:space="preserve">
-    <value>새로운 경로를 선택해 주세요</value>
-  </data>
-  <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>이 위치에 이미 osu! 설치 파일이 존재하는 것으로 보이네요. 이 데이터를 대신 사용해볼까요?</value>
-  </data>
-  <data name="delete_all_beatmaps" xml:space="preserve">
-    <value>모든 비트맵을 삭제</value>
-  </data>
-  <data name="delete_all_beatmap_videos" xml:space="preserve">
-    <value>모든 비트맵 비디오를 삭제</value>
-  </data>
-  <data name="reset_all_offsets" xml:space="preserve">
-    <value>모든 비트맵 오프셋을 초기화</value>
-  </data>
-  <data name="delete_all_scores" xml:space="preserve">
-    <value>모든 점수 삭제</value>
-  </data>
-  <data name="delete_all_skins" xml:space="preserve">
-    <value>모든 스킨 삭제</value>
-  </data>
-  <data name="delete_all_collections" xml:space="preserve">
-    <value>모든 모음집 삭제</value>
-  </data>
-  <data name="restore_all_hidden_difficulties" xml:space="preserve">
-    <value>숨겨진 모든 난이도 복구</value>
-  </data>
-  <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
-    <value>최근에 삭제된 모든 비트맵을 복구</value>
-  </data>
-  <data name="delete_all_mod_presets" xml:space="preserve">
-    <value>모든 모드 프리셋을 삭제</value>
-  </data>
-  <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>최근에 삭제된 모든 모드 프리셋을 복구</value>
-  </data>
-  <data name="deleted_all_collections" xml:space="preserve">
-    <value>모든 모음집을 삭제했어요!</value>
-  </data>
-  <data name="no_collections_found_to_delete" xml:space="preserve">
-    <value>지울 컬렉션이 없어요!</value>
-  </data>
-  <data name="deleted_all_mod_presets" xml:space="preserve">
-    <value>모든 모드 프리셋을 삭제했어요!</value>
-  </data>
-  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
-    <value>지울 모드 프리셋이 없어요!</value>
-  </data>
-  <data name="restored_all_deleted_mod_presets" xml:space="preserve">
-    <value>삭제된 모든 모드 프리셋을 복구했어요!</value>
-  </data>
-  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
-    <value>저장할 모드 프리셋이 없어요!</value>
-  </data>
-  <data name="stable_directory_select_header" xml:space="preserve">
-    <value>osu!stable 설치 위치를 선택해 주세요</value>
+  <data name="all_beatmaps_up_to_date" xml:space="preserve">
+    <value>MaintenanceSettings.AllBeatmapsUpToDate	모든 비트맵이 최신 상태입니다</value>
   </data>
   <data name="all_offsets_reset" xml:space="preserve">
-    <value>모든 오프셋이 초기화되었어요!</value>
+    <value>MaintenanceSettings.AllOffsetsReset	모든 오프셋을 초기화했습니다!</value>
+  </data>
+  <data name="beatmap_update_check_unavailable" xml:space="preserve">
+    <value>MaintenanceSettings.BeatmapUpdateCheckUnavailable	서버에 연결할 수 없습니다</value>
+  </data>
+  <data name="beatmaps_updated" xml:space="preserve">
+    <value>MaintenanceSettings.BeatmapsUpdated (int updated, int total)	비트맵 {1}개 중 {0}개 업데이트됨</value>
+  </data>
+  <data name="checking_beatmaps_for_updates" xml:space="preserve">
+    <value>MaintenanceSettings.CheckingBeatmapsForUpdates (int checkedCount, int total)	업데이트 확인 중 ({0}/{1})</value>
+  </data>
+  <data name="delete_all_beatmap_videos" xml:space="preserve">
+    <value>MaintenanceSettings.DeleteAllBeatmapVideos	모든 비트맵 영상 삭제</value>
+  </data>
+  <data name="delete_all_beatmaps" xml:space="preserve">
+    <value>MaintenanceSettings.DeleteAllBeatmaps	모든 비트맵 삭제</value>
+  </data>
+  <data name="delete_all_collections" xml:space="preserve">
+    <value>MaintenanceSettings.DeleteAllCollections	모든 컬렉션 삭제</value>
+  </data>
+  <data name="delete_all_mod_presets" xml:space="preserve">
+    <value>MaintenanceSettings.DeleteAllModPresets	모든 모드 프리셋 삭제</value>
+  </data>
+  <data name="delete_all_scores" xml:space="preserve">
+    <value>MaintenanceSettings.DeleteAllScores	모든 점수 삭제</value>
+  </data>
+  <data name="delete_all_skins" xml:space="preserve">
+    <value>MaintenanceSettings.DeleteAllSkins	모든 스킨 삭제</value>
+  </data>
+  <data name="deleted_all_collections" xml:space="preserve">
+    <value>MaintenanceSettings.DeletedAllCollections	모든 컬렉션을 삭제했습니다!</value>
+  </data>
+  <data name="deleted_all_mod_presets" xml:space="preserve">
+    <value>MaintenanceSettings.DeletedAllModPresets	모든 모드 프리셋을 삭제했습니다!</value>
+  </data>
+  <data name="locally_modified_beatmaps_skipped" xml:space="preserve">
+    <value>MaintenanceSettings.LocallyModifiedBeatmapsSkipped (int count)	로컬 수정이 있는 맵 {0}개 건너뜀</value>
+  </data>
+  <data name="maintenance_section_header" xml:space="preserve">
+    <value>MaintenanceSettings.MaintenanceSectionHeader	유지 관리</value>
+  </data>
+  <data name="migration_description" xml:space="preserve">
+    <value>MaintenanceSettings.MigrationDescription	디스크 속도에 따라 몇 분 걸릴 수 있습니다</value>
+  </data>
+  <data name="migration_in_progress" xml:space="preserve">
+    <value>MaintenanceSettings.MigrationInProgress	마이그레이션 진행 중</value>
+  </data>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>MaintenanceSettings.NoCollectionsFoundToDelete	삭제할 컬렉션이 없습니다!</value>
+  </data>
+  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
+    <value>MaintenanceSettings.NoModPresetsFoundToDelete	삭제할 모드 프리셋이 없습니다!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>MaintenanceSettings.NoModPresetsFoundToRestore	복원할 모드 프리셋이 없습니다!</value>
   </data>
   <data name="no_videos_found_to_delete" xml:space="preserve">
-    <value>지울 비디오가 없어요!</value>
+    <value>MaintenanceSettings.NoVideosFoundToDelete	삭제할 영상이 없습니다!</value>
+  </data>
+  <data name="prohibited_interact_during_migration" xml:space="preserve">
+    <value>MaintenanceSettings.ProhibitedInteractDuringMigration	게임을 조작하지 마세요!</value>
+  </data>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>MaintenanceSettings.ResetAllOffsets	모든 비트맵 오프셋 초기화</value>
+  </data>
+  <data name="reset_all_settings" xml:space="preserve">
+    <value>MaintenanceSettings.ResetAllSettings	설정을 기본값으로 초기화</value>
+  </data>
+  <data name="reset_all_settings_confirmation" xml:space="preserve">
+    <value>MaintenanceSettings.ResetAllSettingsConfirmation	모든 설정을 기본값으로 초기화할까요?</value>
+  </data>
+  <data name="restore_all_hidden_difficulties" xml:space="preserve">
+    <value>MaintenanceSettings.RestoreAllHiddenDifficulties	숨긴 난이도 모두 복원</value>
+  </data>
+  <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
+    <value>MaintenanceSettings.RestoreAllRecentlyDeletedBeatmaps	최근 삭제한 비트맵 모두 복원</value>
+  </data>
+  <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
+    <value>MaintenanceSettings.RestoreAllRecentlyDeletedModPresets	최근 삭제한 모드 프리셋 모두 복원</value>
+  </data>
+  <data name="restored_all_deleted_mod_presets" xml:space="preserve">
+    <value>MaintenanceSettings.RestoredAllDeletedModPresets	삭제한 모드 프리셋을 모두 복원했습니다!</value>
+  </data>
+  <data name="select_directory" xml:space="preserve">
+    <value>MaintenanceSettings.SelectDirectory	폴더 선택</value>
+  </data>
+  <data name="select_new_location" xml:space="preserve">
+    <value>MaintenanceSettings.SelectNewLocation	새 위치를 선택해 주세요</value>
+  </data>
+  <data name="target_directory_already_installed_osu" xml:space="preserve">
+    <value>MaintenanceSettings.TargetDirectoryAlreadyInstalledOsu	대상 폴더에 이미 type!beat가 설치된 것 같습니다. 해당 데이터를 사용할까요? type!beat가 다시 시작됩니다</value>
+  </data>
+  <data name="update_all_beatmaps" xml:space="preserve">
+    <value>MaintenanceSettings.UpdateAllBeatmaps	모든 비트맵 업데이트</value>
+  </data>
+  <data name="updating_beatmaps" xml:space="preserve">
+    <value>MaintenanceSettings.UpdatingBeatmaps (int started, int total)	비트맵 업데이트 중 ({0}/{1})</value>
   </data>
 </root>

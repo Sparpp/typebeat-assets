@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="location_is_empty" xml:space="preserve">
+    <value>StorageErrorDialog.LocationIsEmpty (string? loc2)	De opgegeven type!beat-gegevenslocatie ("{0}") is leeg. Als je de bestanden hebt verplaatst, sluit dan type!beat af en zet ze terug</value>
+  </data>
+  <data name="location_is_not_accessible" xml:space="preserve">
+    <value>StorageErrorDialog.LocationIsNotAccessible (string? loc)	De opgegeven type!beat-gegevenslocatie ("{0}") is niet toegankelijk. Als die op externe opslag staat, sluit het apparaat dan opnieuw aan en probeer het nog eens</value>
+  </data>
+  <data name="reset_to_default_location" xml:space="preserve">
+    <value>StorageErrorDialog.ResetToDefaultLocation	Standaardlocatie herstellen</value>
+  </data>
+  <data name="start_fresh" xml:space="preserve">
+    <value>StorageErrorDialog.StartFresh	Opnieuw beginnen op opgegeven locatie</value>
+  </data>
+  <data name="storage_error" xml:space="preserve">
+    <value>StorageErrorDialog.StorageError	type!beat-opslagfout</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>StorageErrorDialog.TryAgain	Opnieuw proberen</value>
+  </data>
+  <data name="use_default_location" xml:space="preserve">
+    <value>StorageErrorDialog.UseDefaultLocation	Standaardlocatie gebruiken tot herstart</value>
+  </data>
+</root>

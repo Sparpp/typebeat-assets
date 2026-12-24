@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,36 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>คุณต้องการสร้างระดับความยากว่างเปล่าหรือไม่?</value>
-  </data>
-  <data name="create_new" xml:space="preserve">
-    <value>ใช่, มาเริ่มกันใหม่!</value>
-  </data>
-  <data name="create_copy" xml:space="preserve">
-    <value>ไม่, สร้างสำเนาที่แน่นอนของความยากนี้</value>
-  </data>
-  <data name="keep_editing" xml:space="preserve">
-    <value>ฉันเปลี่ยนใจ, ฉันต้องการแก้ไขระดับความยากนี้</value>
-  </data>
-  <data name="save_dialog_header" xml:space="preserve">
-    <value>คุณต้องการบันทึกการเปลี่ยนแปลงของคุณหรือไม่</value>
-  </data>
-  <data name="save" xml:space="preserve">
-    <value>บันทึกผลงานชิ้นเอกของฉัน!</value>
-  </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>ลืมการเปลี่ยนแปลงทั้งหมด</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>ไม่ สร้างสำเนาเหมือนทุกอย่างของระดับความยากนี้</value>
   </data>
   <data name="continue_editing" xml:space="preserve">
-    <value>อ๊ะ, แก้ไขต่อไป</value>
+    <value>ใช่ เริ่มใหม่ตั้งแต่ต้น!</value>
+  </data>
+  <data name="create_copy" xml:space="preserve">
+    <value>ไม่ สร้างสำเนาเหมือนทุกอย่างของระดับความยากนี้</value>
+  </data>
+  <data name="create_new" xml:space="preserve">
+    <value>ทิ้งการเปลี่ยนแปลงที่ยังไม่ได้บันทึกทั้งหมดหรือไม่ การทิ้งนี้ย้อนกลับไม่ได้</value>
+  </data>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>ระดับความยาก "{0}" มี {1} วัตถุ</value>
+  </data>
+  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
+    <value>ลืมการเปลี่ยนแปลงทั้งหมด</value>
   </data>
   <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>ต้องรีโหลดเอดิเตอร์เพื่อใช้การเปลี่ยนแปลงนี้. บีทแบพจะถูกบันทึก.</value>
+    <value>เปลี่ยนใจแล้ว ขอแก้ไขระดับความยากนี้ต่อ</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>ต้องการสร้างระดับความยากเปล่าหรือไม่</value>
+  </data>
+  <data name="keep_editing" xml:space="preserve">
+    <value>บันทึกผลงานชิ้นเอก!</value>
+  </data>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>ต้องการบันทึกการเปลี่ยนแปลงหรือไม่</value>
+  </data>
+  <data name="save" xml:space="preserve">
+    <value>บีตแมปจะถูกบันทึกเพื่อดำเนินการนี้ต่อ</value>
+  </data>
+  <data name="save_dialog_header" xml:space="preserve">
+    <value>ฟังดูดี ไปกันเลย!</value>
+  </data>
+  <data name="save_required_dialog_header" xml:space="preserve">
+    <value>การดำเนินการนี้จะเขียนทับศิลปิน ชื่อเพลง แหล่งที่มา และแท็กในระดับความยากอื่นทั้งหมด และย้อนกลับไม่ได้</value>
+  </data>
+  <data name="sounds_good" xml:space="preserve">
+    <value>เสียงโอเค ไปกันเลย!</value>
+  </data>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>ซิงค์คุณสมบัติจังหวะเวลาหรือไม่</value>
+  </data>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>บุ๊กมาร์ก</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>จุดตัวอย่าง</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>บุ๊กมาร์ก</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>ยกเลิก</value>
   </data>
 </root>

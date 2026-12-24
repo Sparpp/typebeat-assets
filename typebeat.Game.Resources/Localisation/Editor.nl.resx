@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,84 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Beatmap editor</value>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Bewerken afronden en wijzigingen importeren</value>
   </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Opaciteit geluidsgolf</value>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Bladwijzer toevoegen</value>
   </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Hit-indactors tonen</value>
+  <data name="autosave" xml:space="preserve">
+    <value>Automatisch opslaan</value>
   </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Automatisch doorspoelen na het plaatsen van objecten</value>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmap is extern gekoppeld</value>
   </data>
-  <data name="timing" xml:space="preserve">
-    <value>Timing</value>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Er valt nog niets te spelen: voeg een regel songtekst toe voordat je de gameplay test</value>
   </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Preview-punt op deze tijd instellen</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>Voor bewerken (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>Voor compatibiliteit (.osz)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Nieuwe moeilijkheidsgraad aanmaken</value>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Bladwijzers</value>
   </data>
   <data name="change_difficulty" xml:space="preserve">
-    <value>Van moeilijkheidsgraad wisselen</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Deze moeilijkheidsgraad verwijderen</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>configuratie</value>
+    <value>Moeilijkheidsgraad wijzigen</value>
   </data>
   <data name="compose_screen" xml:space="preserve">
-    <value>composeren</value>
+    <value>componeren</value>
   </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>ontwerp</value>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Nieuwe moeilijkheidsgraad maken</value>
   </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>timing</value>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Moeilijkheidsgraad verwijderen...</value>
   </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>verifiëren</value>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Extern bewerken...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Exporteren mislukt!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Om te bewerken (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Opruimen...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Exporteren voor bewerking...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Alle wijzigingen in de geëxporteerde map worden in de game geïmporteerd, inclusief toegevoegde, gewijzigde en verwijderde bestanden</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Editorlink kon niet worden verwerkt</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Importeren mislukt!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Je moet in de editor zijn om editorlinks te verwerken</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Map openen</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Afspelen vanaf begin van nummer</value>
   </data>
   <data name="playback_speed" xml:space="preserve">
     <value>Afspeelsnelheid</value>
   </data>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Dichtstbijzijnde bladwijzer verwijderen</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Bladwijzers resetten...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Terug naar 100%</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (uitgelijnd)</value>
+  </data>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Opslaan wordt voor deze ruleset nog niet ondersteund, sorry!</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Terugspoelen</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Vooruitspoelen</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Naar laatste object / einde van nummer</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Naar volgende bladwijzer</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Naar volgend timingpunt</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Naar vorige bladwijzer</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Naar vorig timingpunt</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Naar eerste object / begin van nummer</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Voorbeeldpunt instellen op huidige tijd</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>setup</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Storyboard tonen</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Beatmap indienen...</value>
+  </data>
   <data name="test_beatmap" xml:space="preserve">
     <value>Testen!</value>
   </data>
-  <data name="timeline_waveform" xml:space="preserve">
-    <value>Geluidsgolf</value>
+  <data name="timeline" xml:space="preserve">
+    <value>Tijdlijn</value>
   </data>
-  <data name="timeline_ticks" xml:space="preserve">
-    <value>Maatstrepen</value>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Timingwijzigingen tonen</value>
   </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0.0}°</value>
+  <data name="timing" xml:space="preserve">
+    <value>Timing</value>
   </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0.0}° (gesnapt)</value>
+  <data name="timing_screen" xml:space="preserve">
+    <value>timing</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Beperk distance snap plaatsing tot de huidige tijd</value>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Sample-bank voor toevoeging instellen op auto</value>
   </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Moet in bewerkingsmodus zijn om editor links te verwerken</value>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Sample-bank voor toevoeging instellen op drum</value>
   </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Analyseren van editor link mislukt</value>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Sample-bank voor toevoeging instellen op normal</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Sample-bank voor toevoeging instellen op soft</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Clap-geluid in-/uitschakelen</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Finish-geluid in-/uitschakelen</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Nieuwe combo in-/uitschakelen</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Normale sample-bank instellen op auto</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Normale sample-bank instellen op drum</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Normale sample-bank instellen op normal</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Normale sample-bank instellen op soft</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Pauze in-/uitschakelen</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Whistle-geluid in-/uitschakelen</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Dekking van golfvorm</value>
   </data>
 </root>

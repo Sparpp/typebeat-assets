@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,373 +7,177 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="availability.disabled" xml:space="preserve">
-    <value>Ова мапа није тренутно доступна за преузимање.</value>
+  <data name="availability_disabled" xml:space="preserve">
+    <value>Тренутно не можеш да преузмеш овај сет бит-мапа.</value>
   </data>
-  <data name="availability.parts-removed" xml:space="preserve">
-    <value>Делови ове беатмапе су уклоњени на захтев власника или трећег носиоца права.
-</value>
+  <data name="availability_more_info" xml:space="preserve">
+    <value>Сазнај више</value>
   </data>
-  <data name="availability.more-info" xml:space="preserve">
-    <value>Кликни овде за више информација.</value>
+  <data name="availability_parts_removed" xml:space="preserve">
+    <value>Део садржаја у овом сету бит-мапа уклоњен је на захтев аутора или носиоца права.</value>
   </data>
-  <data name="availability.rule_violation" xml:space="preserve">
-    <value>Нека средства садржана у овој мапи су уклоњена након што су сматрана неприкладним за употребу у osu!.</value>
+  <data name="download_limit_exceeded" xml:space="preserve">
+    <value>Достигнуто је ограничење преузимања. Покушај поново касније.</value>
   </data>
-  <data name="cover.deleted" xml:space="preserve">
-    <value>Обрисана мапа</value>
-  </data>
-  <data name="download.limit_exceeded" xml:space="preserve">
-    <value>Успорите, играјте више.</value>
-  </data>
-  <data name="featured_artist_badge.label" xml:space="preserve">
-    <value>Истакнут уметник</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>Листинг мапа</value>
-  </data>
-  <data name="index.guest_title" xml:space="preserve">
-    <value>Мапе</value>
-  </data>
-  <data name="panel.empty" xml:space="preserve">
-    <value>нема мапе</value>
-  </data>
-  <data name="panel.download.all" xml:space="preserve">
-    <value>преузмите</value>
-  </data>
-  <data name="panel.download.video" xml:space="preserve">
-    <value>преузмите са видеом</value>
-  </data>
-  <data name="panel.download.no_video" xml:space="preserve">
-    <value>преузмите без видеа</value>
-  </data>
-  <data name="panel.download.direct" xml:space="preserve">
-    <value>отвори у osu!direct</value>
-  </data>
-  <data name="nominate.hybrid_requires_modes" xml:space="preserve">
-    <value>Хибридне мапе захтевају да изаберете најмање један режим играња за номинацију.</value>
-  </data>
-  <data name="nominate.incorrect_mode" xml:space="preserve">
-    <value>Немате дозволу да номинујете за mode {0}</value>
-  </data>
-  <data name="nominate.too_many" xml:space="preserve">
-    <value>Услов за номинацију је већ испуњен.</value>
-  </data>
-  <data name="nominate.dialog.confirmation" xml:space="preserve">
-    <value>Да ли сте сигурни да желите да номинујете ову мапу?</value>
-  </data>
-  <data name="nominate.dialog.header" xml:space="preserve">
-    <value>Номинујте ову мапу</value>
-  </data>
-  <data name="nominate.dialog.hybrid_warning" xml:space="preserve">
-    <value>напомена: можете номиновати само једном, па вас молимо да се уверите да номинујете за све модове игре које намеравате да играте</value>
-  </data>
-  <data name="nominate.dialog.which_modes" xml:space="preserve">
-    <value>Номинирај за које модове?</value>
-  </data>
-  <data name="nsfw_badge.label" xml:space="preserve">
+  <data name="nsfw_badge_label" xml:space="preserve">
     <value>Експлицитно</value>
   </data>
-  <data name="show.discussion" xml:space="preserve">
-    <value>Дискусија</value>
-  </data>
-  <data name="show.deleted_banner.title" xml:space="preserve">
-    <value>Ова мапа је избрисана.</value>
-  </data>
-  <data name="show.deleted_banner.message" xml:space="preserve">
-    <value>(ово могу да виде само модератори)</value>
-  </data>
-  <data name="show.details.by_artist" xml:space="preserve">
-    <value>од {0}</value>
-  </data>
-  <data name="show.details.favourite" xml:space="preserve">
-    <value>означите ову мапу као омиљену</value>
-  </data>
-  <data name="show.details.favourite_login" xml:space="preserve">
-    <value>пријави се како би означили мапу као омиљену</value>
-  </data>
-  <data name="show.details.logged-out" xml:space="preserve">
-    <value>мораш се пријавити пре преузимања било које мапе!</value>
-  </data>
-  <data name="show.details.mapped_by" xml:space="preserve">
-    <value>маповано од стране {0}</value>
-  </data>
-  <data name="show.details.mapped_by_guest" xml:space="preserve">
-    <value>гост тешкоће од {0}</value>
-  </data>
-  <data name="show.details.unfavourite" xml:space="preserve">
-    <value>уклони мапу са ознаке омиљено</value>
-  </data>
-  <data name="show.details.updated_timeago" xml:space="preserve">
-    <value>последњи пут ажурирано {0}</value>
-  </data>
-  <data name="show.details.download._" xml:space="preserve">
+  <data name="panel_download_all" xml:space="preserve">
     <value>Преузми</value>
   </data>
-  <data name="show.details.download.no-video" xml:space="preserve">
-    <value>без Видеа</value>
+  <data name="panel_download_no_video" xml:space="preserve">
+    <value>Преузми, без видеа</value>
   </data>
-  <data name="show.details.download.video" xml:space="preserve">
-    <value>са Видеом</value>
+  <data name="panel_download_video" xml:space="preserve">
+    <value>Преузми, са видеом</value>
   </data>
-  <data name="show.details.login_required.bottom" xml:space="preserve">
-    <value>за приступ више функције</value>
+  <data name="show_details_by_artist" xml:space="preserve">
+    <value>од {0}</value>
   </data>
-  <data name="show.details.login_required.top" xml:space="preserve">
-    <value>Пријава</value>
+  <data name="show_details_download_default" xml:space="preserve">
+    <value>Преузми</value>
   </data>
-  <data name="show.details_date.approved" xml:space="preserve">
-    <value>одобрено {0}</value>
+  <data name="show_details_download_no_video" xml:space="preserve">
+    <value>без видеа</value>
   </data>
-  <data name="show.details_date.loved" xml:space="preserve">
-    <value>loved {0}</value>
+  <data name="show_details_download_video" xml:space="preserve">
+    <value>са видеом</value>
   </data>
-  <data name="show.details_date.qualified" xml:space="preserve">
-    <value>квалификовано {0}</value>
+  <data name="show_details_favourite" xml:space="preserve">
+    <value>Додај у омиљено</value>
   </data>
-  <data name="show.details_date.ranked" xml:space="preserve">
-    <value>рангирано {0}</value>
+  <data name="show_details_favourite_login" xml:space="preserve">
+    <value>Пријави се да додаш овај сет бит-мапа у омиљено</value>
   </data>
-  <data name="show.details_date.submitted" xml:space="preserve">
-    <value>постављено {0}</value>
+  <data name="show_details_mapped_by" xml:space="preserve">
+    <value>Бит-мапа: {0}</value>
   </data>
-  <data name="show.details_date.updated" xml:space="preserve">
-    <value>последњи пут ажуриран {0}</value>
+  <data name="show_details_unfavourite" xml:space="preserve">
+    <value>Уклони из омиљеног</value>
   </data>
-  <data name="show.favourites.limit_reached" xml:space="preserve">
-    <value>Имате превише омиљених мапа! Молимо уклоните неке од њих пре него што покушате поново.</value>
-  </data>
-  <data name="show.hype.action" xml:space="preserve">
-    <value>Хајпујте ову мапу ако сте уживали играјући је и да им помогнете да напредује до статуса &lt;strong&gt;Рангирана&lt;/strong&gt;.</value>
-  </data>
-  <data name="show.hype.current._" xml:space="preserve">
-    <value>Ова мапа је тренутно {0}.</value>
-  </data>
-  <data name="show.hype.current.status.pending" xml:space="preserve">
-    <value>на чекању</value>
-  </data>
-  <data name="show.hype.current.status.qualified" xml:space="preserve">
-    <value>квалификовано</value>
-  </data>
-  <data name="show.hype.current.status.wip" xml:space="preserve">
-    <value>рад у току</value>
-  </data>
-  <data name="show.hype.disqualify._" xml:space="preserve">
-    <value>Ако нађете проблем са овом мапом, молимо дисквалификујте их {0}.</value>
-  </data>
-  <data name="show.hype.report._" xml:space="preserve">
-    <value>Ако нађете проблем са овом мапом, пријавите {0} да упозорите тим.</value>
-  </data>
-  <data name="show.hype.report.button" xml:space="preserve">
-    <value>Пријавите Проблем</value>
-  </data>
-  <data name="show.hype.report.link" xml:space="preserve">
-    <value>овде</value>
-  </data>
-  <data name="show.info.description" xml:space="preserve">
+  <data name="show_info_description" xml:space="preserve">
     <value>Опис</value>
   </data>
-  <data name="show.info.genre" xml:space="preserve">
+  <data name="show_info_genre" xml:space="preserve">
     <value>Жанр</value>
   </data>
-  <data name="show.info.language" xml:space="preserve">
+  <data name="show_info_language" xml:space="preserve">
     <value>Језик</value>
   </data>
-  <data name="show.info.no_scores" xml:space="preserve">
-    <value>Подаци се још израчунавају...</value>
+  <data name="show_info_mapper_tags" xml:space="preserve">
+    <value>Ознаке мапера</value>
   </data>
-  <data name="show.info.nominators" xml:space="preserve">
+  <data name="show_info_nominators" xml:space="preserve">
     <value>Номинатори</value>
   </data>
-  <data name="show.info.nsfw" xml:space="preserve">
-    <value>Експлицитни садржај</value>
-  </data>
-  <data name="show.info.offset" xml:space="preserve">
-    <value>Онлајн офсет</value>
-  </data>
-  <data name="show.info.points-of-failure" xml:space="preserve">
-    <value>Тачке Неуспеха</value>
-  </data>
-  <data name="show.info.source" xml:space="preserve">
+  <data name="show_info_source" xml:space="preserve">
     <value>Извор</value>
   </data>
-  <data name="show.info.storyboard" xml:space="preserve">
-    <value>Ова мапа садржи storyboard</value>
+  <data name="show_info_success_rate" xml:space="preserve">
+    <value>Стопа успеха</value>
   </data>
-  <data name="show.info.success-rate" xml:space="preserve">
-    <value>Стопа Успеха</value>
+  <data name="show_info_user_tags" xml:space="preserve">
+    <value>Ознаке корисника</value>
   </data>
-  <data name="show.info.video" xml:space="preserve">
-    <value>Ова мапа садржи видео</value>
+  <data name="show_info_video" xml:space="preserve">
+    <value>Ова бит-мапа има видео</value>
   </data>
-  <data name="show.nsfw_warning.details" xml:space="preserve">
-    <value>Ова мапа садржи експлицитан, увредљив или узнемирујући садржај. Желите ли га ипак погледати?</value>
+  <data name="show_scoreboard_headers_accuracy" xml:space="preserve">
+    <value>Тачност</value>
   </data>
-  <data name="show.nsfw_warning.title" xml:space="preserve">
-    <value>Експлицитни Садржај</value>
+  <data name="show_scoreboard_headers_combo" xml:space="preserve">
+    <value>Максимални комбо</value>
   </data>
-  <data name="show.nsfw_warning.buttons.disable" xml:space="preserve">
-    <value>Онемогући упозорење</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.listing" xml:space="preserve">
-    <value>Листинг мапа</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.show" xml:space="preserve">
-    <value>Прикажи</value>
-  </data>
-  <data name="show.scoreboard.achieved" xml:space="preserve">
-    <value>постигнуто {0}</value>
-  </data>
-  <data name="show.scoreboard.country" xml:space="preserve">
-    <value>Државни Ранг</value>
-  </data>
-  <data name="show.scoreboard.error" xml:space="preserve">
-    <value>Неуспешно учитавање рангирања</value>
-  </data>
-  <data name="show.scoreboard.friend" xml:space="preserve">
-    <value>Ранг Пријатеља</value>
-  </data>
-  <data name="show.scoreboard.global" xml:space="preserve">
-    <value>Глобални Ранг</value>
-  </data>
-  <data name="show.scoreboard.supporter-link" xml:space="preserve">
-    <value>Кликните &lt;a href="{0}"&gt;овде&lt;/a&gt; да видите све фенси функције које добијате!</value>
-  </data>
-  <data name="show.scoreboard.supporter-only" xml:space="preserve">
-    <value>Мораш бити osu!supporter да приступите рангирању специфичним за пријатеље, државу или мод!</value>
-  </data>
-  <data name="show.scoreboard.title" xml:space="preserve">
-    <value>Scoreboard</value>
-  </data>
-  <data name="show.scoreboard.headers.accuracy" xml:space="preserve">
-    <value>Прецизност</value>
-  </data>
-  <data name="show.scoreboard.headers.combo" xml:space="preserve">
-    <value>Макс Комбо</value>
-  </data>
-  <data name="show.scoreboard.headers.miss" xml:space="preserve">
-    <value>Грешке</value>
-  </data>
-  <data name="show.scoreboard.headers.mods" xml:space="preserve">
+  <data name="show_scoreboard_headers_mods" xml:space="preserve">
     <value>Модови</value>
   </data>
-  <data name="show.scoreboard.headers.pin" xml:space="preserve">
-    <value>Закачи</value>
-  </data>
-  <data name="show.scoreboard.headers.player" xml:space="preserve">
+  <data name="show_scoreboard_headers_player" xml:space="preserve">
     <value>Играч</value>
   </data>
-  <data name="show.scoreboard.headers.rank" xml:space="preserve">
+  <data name="show_scoreboard_headers_rank" xml:space="preserve">
     <value>Ранг</value>
   </data>
-  <data name="show.scoreboard.headers.score" xml:space="preserve">
-    <value>Резултат</value>
+  <data name="show_scoreboard_headers_score" xml:space="preserve">
+    <value>Скор</value>
   </data>
-  <data name="show.scoreboard.headers.score_total" xml:space="preserve">
-    <value>Укупан Резултат</value>
+  <data name="show_scoreboard_headers_score_total" xml:space="preserve">
+    <value>Укупан скор</value>
   </data>
-  <data name="show.scoreboard.headers.time" xml:space="preserve">
+  <data name="show_scoreboard_headers_time" xml:space="preserve">
     <value>Време</value>
   </data>
-  <data name="show.scoreboard.no_scores.country" xml:space="preserve">
-    <value>Нико из твоје државе још није поставио резултат на овој мапи!</value>
+  <data name="show_scoreboard_headerspp" xml:space="preserve">
+    <value>pp</value>
   </data>
-  <data name="show.scoreboard.no_scores.friend" xml:space="preserve">
-    <value>Нико од твојих пријатеља још није поставио резултат на овој мапи!</value>
+  <data name="show_scoreboard_no_scores_country" xml:space="preserve">
+    <value>Нико из твоје земље још нема скор на овој мапи.</value>
   </data>
-  <data name="show.scoreboard.no_scores.global" xml:space="preserve">
-    <value>Још нема резултата. Можда би требало да покушате да поставите неке?</value>
+  <data name="show_scoreboard_no_scores_friend" xml:space="preserve">
+    <value>Твоји пријатељи још нису постигли скор на овој мапи.</value>
   </data>
-  <data name="show.scoreboard.no_scores.loading" xml:space="preserve">
-    <value>Учитавање резултата...</value>
+  <data name="show_scoreboard_no_scores_global" xml:space="preserve">
+    <value>Још нема скорова. Буди први.</value>
   </data>
-  <data name="show.scoreboard.no_scores.unranked" xml:space="preserve">
-    <value>Нерангиране мапе.</value>
+  <data name="show_scoreboard_no_scores_team" xml:space="preserve">
+    <value>Нико из твог тима још нема скор на овој мапи.</value>
   </data>
-  <data name="show.scoreboard.score.first" xml:space="preserve">
-    <value>У вођству</value>
+  <data name="show_stats_accuracy" xml:space="preserve">
+    <value>Тачност</value>
   </data>
-  <data name="show.scoreboard.score.own" xml:space="preserve">
-    <value>Твој Рекорд</value>
+  <data name="show_stats_ar" xml:space="preserve">
+    <value>Брзина приласка</value>
   </data>
-  <data name="show.scoreboard.supporter_link._" xml:space="preserve">
-    <value>Кликните {0} да видите све фенси функције које добијате!</value>
-  </data>
-  <data name="show.scoreboard.supporter_link.here" xml:space="preserve">
-    <value>овде</value>
-  </data>
-  <data name="show.stats.cs" xml:space="preserve">
-    <value>Величина Кругова</value>
-  </data>
-  <data name="show.stats.cs-mania" xml:space="preserve">
-    <value>Број типки</value>
-  </data>
-  <data name="show.stats.drain" xml:space="preserve">
-    <value>HP Трошак</value>
-  </data>
-  <data name="show.stats.accuracy" xml:space="preserve">
-    <value>Прецизност</value>
-  </data>
-  <data name="show.stats.ar" xml:space="preserve">
-    <value>Стопа Приближавања</value>
-  </data>
-  <data name="show.stats.stars" xml:space="preserve">
-    <value>Оцена Тежине</value>
-  </data>
-  <data name="show.stats.total_length" xml:space="preserve">
-    <value>Дужина (Дужина одвода: {0})</value>
-  </data>
-  <data name="show.stats.bpm" xml:space="preserve">
+  <data name="show_stats_bpm" xml:space="preserve">
     <value>BPM</value>
   </data>
-  <data name="show.stats.count_circles" xml:space="preserve">
-    <value>Број Кругова</value>
+  <data name="show_stats_cs" xml:space="preserve">
+    <value>Величина кружића</value>
   </data>
-  <data name="show.stats.count_sliders" xml:space="preserve">
-    <value>Број Слајдера</value>
+  <data name="show_stats_drain" xml:space="preserve">
+    <value>Пражњење здравља</value>
   </data>
-  <data name="show.stats.offset" xml:space="preserve">
-    <value>Онлајн офсет: {0}</value>
+  <data name="show_stats_favourites" xml:space="preserve">
+    <value>Омиљено</value>
   </data>
-  <data name="show.stats.user-rating" xml:space="preserve">
-    <value>Корисничка Оцена</value>
+  <data name="show_stats_no_favourites" xml:space="preserve">
+    <value>Још нико није означио као омиљено</value>
   </data>
-  <data name="show.stats.rating-spread" xml:space="preserve">
-    <value>Ширење Оцена</value>
-  </data>
-  <data name="show.stats.nominations" xml:space="preserve">
-    <value>Номинације</value>
-  </data>
-  <data name="show.stats.playcount" xml:space="preserve">
+  <data name="show_stats_playcount" xml:space="preserve">
     <value>Број играња</value>
   </data>
-  <data name="show.status.ranked" xml:space="preserve">
-    <value>Рангирано</value>
+  <data name="show_stats_rating_spread" xml:space="preserve">
+    <value>Распон оцена</value>
   </data>
-  <data name="show.status.approved" xml:space="preserve">
-    <value>Одобрено</value>
+  <data name="show_stats_stars" xml:space="preserve">
+    <value>Оцена у звездицама</value>
   </data>
-  <data name="show.status.loved" xml:space="preserve">
-    <value>Loved</value>
+  <data name="show_stats_total_length" xml:space="preserve">
+    <value>Дужина за играње: {0}</value>
   </data>
-  <data name="show.status.qualified" xml:space="preserve">
-    <value>Квалификован</value>
+  <data name="show_stats_user_rating" xml:space="preserve">
+    <value>Оцена корисника</value>
   </data>
-  <data name="show.status.wip" xml:space="preserve">
-    <value>Рад у току</value>
+  <data name="show_status_approved" xml:space="preserve">
+    <value>Одобрена</value>
   </data>
-  <data name="show.status.pending" xml:space="preserve">
+  <data name="show_status_graveyard" xml:space="preserve">
+    <value>Гробље</value>
+  </data>
+  <data name="show_status_pending" xml:space="preserve">
     <value>На чекању</value>
   </data>
-  <data name="show.status.graveyard" xml:space="preserve">
-    <value>Запуштено</value>
+  <data name="show_status_qualified" xml:space="preserve">
+    <value>Квалификована</value>
   </data>
-  <data name="spotlight_badge.label" xml:space="preserve">
-    <value>Истакнуто</value>
+  <data name="show_status_ranked" xml:space="preserve">
+    <value>Рангирана</value>
+  </data>
+  <data name="show_status_wip" xml:space="preserve">
+    <value>У изради</value>
   </data>
 </root>

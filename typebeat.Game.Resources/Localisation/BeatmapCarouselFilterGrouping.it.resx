@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM e oltre</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Sotto {0} stella|Sotto {0} stelle</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Attivo nell'intro</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Preferiti</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Ultimo mese</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Ultima settimana</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} minuto o meno|{0} minuti o meno</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>{0} mese fa|{0} mesi fa</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Le mie mappe</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Mai</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Nessuna intro impostata</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Nessuna lingua impostata</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Non in una collezione</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Non nell'intro</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Altro</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Oltre {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Oltre {0} minuto|Oltre {0} minuti</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Oltre {0} mese fa|Oltre {0} mesi fa</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Oltre {0} stella|Oltre {0} stelle</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>Da {0} a {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} stella|{0} stelle</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Oggi</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Sotto {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>Sotto {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Sconosciuto</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Non giocate</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Non classificate</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Senza fonte</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Ieri</value>
+  </data>
+</root>

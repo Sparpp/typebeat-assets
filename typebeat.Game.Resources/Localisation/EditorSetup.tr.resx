@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,147 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_setup" xml:space="preserve">
-    <value>Beatmap Durumu</value>
-  </data>
-  <data name="beatmap_setup_description" xml:space="preserve">
-    <value>beatmap'inizin genel ayarlarını değiştirin</value>
-  </data>
-  <data name="colours_header" xml:space="preserve">
-    <value>Renkler</value>
-  </data>
-  <data name="hit_circle_slider_combos" xml:space="preserve">
-    <value>Hit circle / Slider Komboları</value>
-  </data>
-  <data name="design_header" xml:space="preserve">
-    <value>Tasarım</value>
-  </data>
-  <data name="enable_countdown" xml:space="preserve">
-    <value>Geri sayımı aç</value>
-  </data>
-  <data name="countdown_description" xml:space="preserve">
-    <value>Açıldığında, bir "Hazır mısın? 3, 2, 1, Haydi!" Geri sayımı beatmap'in başlangıcına eklenecek, bunu yapmak için yeterli zamanın olduğunu varsayarsak. </value>
-  </data>
-  <data name="countdown_speed" xml:space="preserve">
-    <value>Geri sayım hızı</value>
-  </data>
-  <data name="countdown_offset_description" xml:space="preserve">
-    <value>Geri sayımın temposu yanlış gibiyse, onu birkaç vuruş daha önce göstermek için bunu kullanın.</value>
-  </data>
-  <data name="countdown_offset" xml:space="preserve">
-    <value>Geri sayım offseti</value>
-  </data>
-  <data name="widescreen_support" xml:space="preserve">
-    <value>Geniş ekran desteği</value>
-  </data>
-  <data name="widescreen_support_description" xml:space="preserve">
-    <value>Storyboard'ların 4:3 alan ile kısıtlanmak yerine tam ekran alanını kullanmalarına izin verir.</value>
-  </data>
-  <data name="epilepsy_warning" xml:space="preserve">
-    <value>Epilepsi uyarısı</value>
-  </data>
-  <data name="epilepsy_warning_description" xml:space="preserve">
-    <value>Storyboard ya da videoda hızla yanıp sönen renk içeren sahneler mevcut ise önerilir.</value>
-  </data>
-  <data name="letterbox_during_breaks" xml:space="preserve">
-    <value>Mola sırasında letterbox görünümü</value>
-  </data>
-  <data name="letterbox_during_breaks_description" xml:space="preserve">
-    <value>Mola sırasında sinematik bir görünüm için üst ve alta siyah şerit ekler.</value>
-  </data>
-  <data name="samples_match_playback_rate" xml:space="preserve">
-    <value>Vuruş seslerini oynatım hızıyla eşle</value>
-  </data>
-  <data name="samples_match_playback_rate_description" xml:space="preserve">
-    <value>Etkinleştirildiğinde, hız değiştiren modlar açıkken tüm vuruş sesleri hızlanır veya yavaşlar.</value>
-  </data>
-  <data name="circle_size_description" xml:space="preserve">
-    <value>Tüm nesnelerin boyutu</value>
-  </data>
-  <data name="drain_rate_description" xml:space="preserve">
-    <value>Oynanabilir süre boyunca canın kendiliğinden azalma hızı</value>
-  </data>
-  <data name="approach_rate_description" xml:space="preserve">
-    <value>Nesnelerin oyuncuya sunulma hızı</value>
-  </data>
-  <data name="overall_difficulty_description" xml:space="preserve">
-    <value>Ritim açıklığının sertliği ve özel nesnelerin zorluğu (örn. spinner'lar)</value>
-  </data>
-  <data name="tick_rate" xml:space="preserve">
-    <value>Tık Oranı</value>
-  </data>
-  <data name="tick_rate_description" xml:space="preserve">
-    <value>Uzun objelerde ne kadar "tık" oluşacağını belirler. Örneğin tık oranı 1 her ritimde bir tık, 2 ise her ritimde iki tık oluşturur.</value>
-  </data>
-  <data name="base_velocity" xml:space="preserve">
-    <value>Ana Hız</value>
-  </data>
-  <data name="base_velocity_description" xml:space="preserve">
-    <value>Beatmap'in ana hızı, bazı oyun türlerinde slider ve kaydırma hızı gibi istatistikleri etkiler.</value>
-  </data>
-  <data name="metadata_header" xml:space="preserve">
-    <value>Metaveri</value>
-  </data>
-  <data name="romanised_artist" xml:space="preserve">
-    <value>Sanatçı (Latin harfler)</value>
-  </data>
-  <data name="romanised_title" xml:space="preserve">
-    <value>Başlık (Latin harfler)</value>
-  </data>
-  <data name="creator" xml:space="preserve">
-    <value>Yaratıcı</value>
-  </data>
-  <data name="source" xml:space="preserve">
-    <value>Kaynak</value>
-  </data>
-  <data name="difficulty_name" xml:space="preserve">
-    <value>Zorluk Adı</value>
-  </data>
-  <data name="resources_header" xml:space="preserve">
-    <value>Kaynaklar</value>
-  </data>
-  <data name="audio_track" xml:space="preserve">
-    <value>Ses Parçası</value>
-  </data>
-  <data name="custom_sample_sets" xml:space="preserve">
-    <value>Özel sample setleri</value>
-  </data>
-  <data name="click_to_select_track" xml:space="preserve">
-    <value>Bir parça seçmek için tıklayın</value>
-  </data>
-  <data name="click_to_select_background" xml:space="preserve">
-    <value>Arka plan resmi seçmek için tıkla</value>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>EditorSetup.AccentColoursInBeatmapBackground	Beatmap arka planındaki vurgu renkleri:</value>
   </data>
   <data name="application_scope_selection_title" xml:space="preserve">
-    <value>Bu değişikliği bütün zorluklar için uygula?</value>
+    <value>EditorSetup.ApplicationScopeSelectionTitle	Bu değişiklik tüm zorluklara uygulansın mı?</value>
   </data>
   <data name="apply_to_all_difficulties" xml:space="preserve">
-    <value>Bütün zorluklar için uygula</value>
+    <value>EditorSetup.ApplyToAllDifficulties	Tüm zorluklara uygula</value>
   </data>
   <data name="apply_to_this_difficulty" xml:space="preserve">
-    <value>Sadece bu zorluk için uygula</value>
+    <value>EditorSetup.ApplyToThisDifficulty	Yalnızca bu zorluğa uygula</value>
   </data>
-  <data name="ruleset" xml:space="preserve">
-    <value>Oyun türü ({0})</value>
-  </data>
-  <data name="combo_colour_prefix" xml:space="preserve">
-    <value>Kombo</value>
+  <data name="approach_rate_description" xml:space="preserve">
+    <value>EditorSetup.ApproachRateDescription	Nesnelerin oyuncuya sunulma hızı</value>
   </data>
   <data name="artist" xml:space="preserve">
-    <value>Sanatçı</value>
+    <value>EditorSetup.Artist	Sanatçı</value>
   </data>
-  <data name="title" xml:space="preserve">
-    <value>Başlık</value>
+  <data name="audio_track" xml:space="preserve">
+    <value>EditorSetup.AudioTrack	Ses parçası</value>
+  </data>
+  <data name="base_velocity" xml:space="preserve">
+    <value>EditorSetup.BaseVelocity	Temel hız</value>
+  </data>
+  <data name="base_velocity_description" xml:space="preserve">
+    <value>EditorSetup.BaseVelocityDescription	Beatmap'in temel hızı; bazı kural setlerinde kaydırıcı hızı ve kaydırma hızı gibi şeyleri etkiler</value>
+  </data>
+  <data name="beatmap_setup" xml:space="preserve">
+    <value>EditorSetup.BeatmapSetup	Beatmap kurulumu</value>
+  </data>
+  <data name="beatmap_setup_description" xml:space="preserve">
+    <value>EditorSetup.BeatmapSetupDescription	beatmap'inin genel ayarlarını değiştir</value>
+  </data>
+  <data name="circle_size_description" xml:space="preserve">
+    <value>EditorSetup.CircleSizeDescription	Tüm vuruş nesnelerinin boyutu</value>
+  </data>
+  <data name="click_to_select_background" xml:space="preserve">
+    <value>EditorSetup.ClickToSelectBackground	Arka plan görseli seçmek için tıkla</value>
+  </data>
+  <data name="click_to_select_track" xml:space="preserve">
+    <value>EditorSetup.ClickToSelectTrack	Parça seçmek için tıkla</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>EditorSetup.ClickToSelectVideo	Video seçmek için tıkla</value>
+  </data>
+  <data name="colours_header" xml:space="preserve">
+    <value>EditorSetup.ColoursHeader	Renkler</value>
+  </data>
+  <data name="countdown_description" xml:space="preserve">
+    <value>EditorSetup.CountdownDescription	Etkinse, yeterli süre olması durumunda beatmap'in başına "Hazır mısın? 3, 2, 1, BAŞLA!" geri sayımı eklenir</value>
+  </data>
+  <data name="countdown_offset" xml:space="preserve">
+    <value>EditorSetup.CountdownOffset	Geri sayım ofseti</value>
+  </data>
+  <data name="countdown_offset_description" xml:space="preserve">
+    <value>EditorSetup.CountdownOffsetDescription	Geri sayım zamanında gelmiyormuş gibi geliyorsa, bunu bir veya daha fazla vuruş erken görünmesi için kullan</value>
+  </data>
+  <data name="countdown_speed" xml:space="preserve">
+    <value>EditorSetup.CountdownSpeed	Geri sayım hızı</value>
+  </data>
+  <data name="creator" xml:space="preserve">
+    <value>EditorSetup.Creator	Oluşturan</value>
+  </data>
+  <data name="design_header" xml:space="preserve">
+    <value>EditorSetup.DesignHeader	Tasarım</value>
   </data>
   <data name="difficulty_header" xml:space="preserve">
-    <value>Zorluk</value>
+    <value>EditorSetup.DifficultyHeader	Zorluk</value>
+  </data>
+  <data name="difficulty_name" xml:space="preserve">
+    <value>EditorSetup.DifficultyName	Zorluk adı</value>
   </data>
   <data name="drag_to_set_background" xml:space="preserve">
-    <value>Beatmap arka planını ayarlamak için buraya resim sürükleyin!</value>
+    <value>EditorSetup.DragToSetBackground	Beatmap arka planını ayarlamak için görseli buraya sürükle!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>EditorSetup.DragToSetVideo	Beatmap videosunu ayarlamak için videoyu buraya sürükle!</value>
+  </data>
+  <data name="drain_rate_description" xml:space="preserve">
+    <value>EditorSetup.DrainRateDescription	Oynanabilir süre boyunca pasif can kaybı hızı</value>
+  </data>
+  <data name="enable_countdown" xml:space="preserve">
+    <value>EditorSetup.EnableCountdown	Geri sayımı etkinleştir</value>
+  </data>
+  <data name="epilepsy_warning" xml:space="preserve">
+    <value>EditorSetup.EpilepsyWarning	Epilepsi uyarısı</value>
+  </data>
+  <data name="epilepsy_warning_description" xml:space="preserve">
+    <value>EditorSetup.EpilepsyWarningDescription	Storyboard veya video hızla yanıp sönen renkler içeren sahneler barındırıyorsa önerilir</value>
+  </data>
+  <data name="hit_circle_slider_combos" xml:space="preserve">
+    <value>EditorSetup.HitCircleSliderCombos	Vuruş dairesi / kaydırıcı komboları</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>EditorSetup.Language	Dil</value>
+  </data>
+  <data name="letterbox_during_breaks" xml:space="preserve">
+    <value>EditorSetup.LetterboxDuringBreaks	Aralarda letterbox</value>
+  </data>
+  <data name="letterbox_during_breaks_description" xml:space="preserve">
+    <value>EditorSetup.LetterboxDuringBreaksDescription	Aralarda sinematik bir görünüm için yatay letterbox ekler</value>
+  </data>
+  <data name="metadata_header" xml:space="preserve">
+    <value>EditorSetup.MetadataHeader	Üst veri</value>
+  </data>
+  <data name="overall_difficulty_description" xml:space="preserve">
+    <value>EditorSetup.OverallDifficultyDescription	Vuruş pencerelerinin sertliği ve özel nesnelerin (ör. spinner) zorluğu</value>
+  </data>
+  <data name="resources_header" xml:space="preserve">
+    <value>EditorSetup.ResourcesHeader	Kaynaklar</value>
+  </data>
+  <data name="romanised_artist" xml:space="preserve">
+    <value>EditorSetup.RomanisedArtist	Romanize sanatçı</value>
+  </data>
+  <data name="romanised_title" xml:space="preserve">
+    <value>EditorSetup.RomanisedTitle	Romanize başlık</value>
+  </data>
+  <data name="ruleset" xml:space="preserve">
+    <value>EditorSetup.RulesetHeader (string arg0)	Kural seti ({0})</value>
+  </data>
+  <data name="samples_match_playback_rate" xml:space="preserve">
+    <value>EditorSetup.SamplesMatchPlaybackRate	Örnekler oynatma hızına uysun</value>
+  </data>
+  <data name="samples_match_playback_rate_description" xml:space="preserve">
+    <value>EditorSetup.SamplesMatchPlaybackRateDescription	Etkinse, hız değiştiren modlar açıkken tüm örnekler hızlanır veya yavaşlar</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>EditorSetup.Source	Kaynak</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>EditorSetup.SyncMetadataWithAllDifficulties	Üst veriyi tüm zorluklarla eşitle</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>EditorSetup.SyncMetadataWithAllDifficultiesTooltip	Sanatçı, başlık, kaynak ve etiketleri tüm zorluklara kopyalar</value>
+  </data>
+  <data name="tick_rate" xml:space="preserve">
+    <value>EditorSetup.TickRate	Tik hızı</value>
+  </data>
+  <data name="tick_rate_description" xml:space="preserve">
+    <value>EditorSetup.TickRateDescription	Uzun vuruş nesnelerinde kaç "tik" oluşturulacağını belirler. 1 tik hızı her vuruşta tik oluşturur, 2 vuruş başına iki tik oluşturur, vb.</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>EditorSetup.Title	Başlık</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>EditorSetup.Video	Video</value>
+  </data>
+  <data name="widescreen_support" xml:space="preserve">
+    <value>EditorSetup.WidescreenSupport	Geniş ekran desteği</value>
+  </data>
+  <data name="widescreen_support_description" xml:space="preserve">
+    <value>EditorSetup.WidescreenSupportDescription	Storyboard'ların 4:3 alana sıkışmak yerine ekran alanının tamamını kullanmasına izin verir</value>
   </data>
 </root>

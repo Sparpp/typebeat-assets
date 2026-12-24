@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,40 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="skin_editor" xml:space="preserve">
-    <value>Išvaizdos redagavimas</value>
+  <data name="anchor" xml:space="preserve">
+    <value>Inkaras</value>
+  </data>
+  <data name="bring_to_front" xml:space="preserve">
+    <value>Perkelti į priekį</value>
+  </data>
+  <data name="closest" xml:space="preserve">
+    <value>Artimiausias</value>
   </data>
   <data name="components" xml:space="preserve">
     <value>Komponentai</value>
   </data>
-  <data name="scene_library" xml:space="preserve">
-    <value>Scenos biblioteka</value>
-  </data>
-  <data name="song_select" xml:space="preserve">
-    <value>Dainų Pasirinkimas</value>
-  </data>
-  <data name="gameplay" xml:space="preserve">
-    <value>Žaidžiant</value>
-  </data>
-  <data name="settings" xml:space="preserve">
-    <value>Nustatymai ({0})</value>
+  <data name="current_working_layer" xml:space="preserve">
+    <value>Dabartinis darbo sluoksnis</value>
   </data>
   <data name="currently_editing" xml:space="preserve">
     <value>Šiuo metu redaguojama</value>
   </data>
-  <data name="revert_to_default_description" xml:space="preserve">
-    <value>Visi išdėstyti elementai šio ekrano sluoksnyje bus grąžinti į numatytuosius.</value>
+  <data name="gameplay" xml:space="preserve">
+    <value>Žaidimo eiga</value>
   </data>
-  <data name="closest" xml:space="preserve">
-    <value>Arčiausia</value>
-  </data>
-  <data name="anchor" xml:space="preserve">
-    <value>Pririštis</value>
+  <data name="navigate_to_skinnable_screen" xml:space="preserve">
+    <value>Scenų bibliotekoje pasirink ekraną, kuriam galima taikyti apvalkalą</value>
   </data>
   <data name="origin" xml:space="preserve">
-    <value>Pradžia</value>
+    <value>Pradžios taškas</value>
   </data>
   <data name="reset_position" xml:space="preserve">
-    <value>Atstatyti poziciją</value>
+    <value>Atstatyti padėtį</value>
   </data>
   <data name="reset_rotation" xml:space="preserve">
     <value>Atstatyti pasukimą</value>
@@ -100,13 +48,25 @@
   <data name="reset_scale" xml:space="preserve">
     <value>Atstatyti mastelį</value>
   </data>
-  <data name="bring_to_front" xml:space="preserve">
-    <value>Iškelti į priekį</value>
+  <data name="return_to_game" xml:space="preserve">
+    <value>Grįžti į žaidimą</value>
+  </data>
+  <data name="revert_to_default_description" xml:space="preserve">
+    <value>Visi dabartinio ekrano sluoksnių išdėstymo elementai bus atstatyti į numatytuosius</value>
+  </data>
+  <data name="scene_library" xml:space="preserve">
+    <value>Scenų biblioteka</value>
   </data>
   <data name="send_to_back" xml:space="preserve">
-    <value>Nustumti į užnugarį</value>
+    <value>Perkelti į galą</value>
   </data>
-  <data name="current_working_layer" xml:space="preserve">
-    <value>Redaguojamas sluoksnis</value>
+  <data name="settings" xml:space="preserve">
+    <value>Nustatymai ({0})</value>
+  </data>
+  <data name="skin_editor" xml:space="preserve">
+    <value>Apvalkalo redaktorius</value>
+  </data>
+  <data name="song_select" xml:space="preserve">
+    <value>Dainos pasirinkimas</value>
   </data>
 </root>

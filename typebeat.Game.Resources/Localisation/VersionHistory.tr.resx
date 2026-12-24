@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} eklendi</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Map zaten v{0} ile aynı</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>ses</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>v{0} sürümünün sesi bu mapin şu anki sesi değil, bu yüzden zamanlama uymayabilir</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>arka plan</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} değişiklik</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 değişiklik</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Karşılaştır</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>eklendi</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} sürümünde bu zorluk yok</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>kaldırıldı</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Değişikliklerin uygulandı ama mapin çevrimiçi kimlikleri korunamadı. Göndermeden önce o sürüme tekrar dön ve değişikliklerini yeniden yap.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>ilk yükleme</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>yazı tipi</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Bu zorluk: v{0} sürümünün mapini editöre, geri alabileceğin tek bir değişiklik olarak koyar. Şarkı bilgileri ve dosyalar olduğu gibi kalır.
+Tüm set: yerel kopyanı v{0} ile değiştirir.
+Göndermeden çevrimiçi hiçbir şey değişmez.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>v{0} yüklenemedi, hiçbir şey değişmedi</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Bu map şu an geri dönemez, hiçbir şey değişmedi</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>v{0} sürümüne dön</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Sürüm geçmişi yüklenemedi</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Bu zorluk v{0} içinde aranıyor...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Sürüm geçmişi...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Mapte değişiklik yok</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Karşılaştırılacak daha eski sürüm yok</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>v{0} sürümüne dönüldü ama çevrimiçi kimlikleri korunamadı. Göndermeden önce tekrar ona dön.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>diğer</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} kaldırıldı</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Bu işlem yerel kopyanı v{0} ile değiştirir. Hiç göndermediğin değişiklikler kaybolur. Göndermeden çevrimiçi hiçbir şey değişmez.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Bu zorluk</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Yine de bu zorluk</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Sürüm geçmişi</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Bu map için sürüm geçmişi yok</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>vokal</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Tüm set</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Sen</value>
+  </data>
+</root>

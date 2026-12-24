@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,39 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>Θέλεις να δημιουργήσεις μια κενή δυσκολία;</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>Όλοι οι σελιδοδείκτες</value>
   </data>
-  <data name="create_new" xml:space="preserve">
-    <value>Ναι, ας ξεκινήσουμε απ' την αρχή!</value>
+  <data name="continue_editing" xml:space="preserve">
+    <value>Ωχ, συνέχεια επεξεργασίας</value>
   </data>
   <data name="create_copy" xml:space="preserve">
-    <value>Όχι, δημιούργησε ένα ακριβές αντίγραφο της δυσκολίας</value>
+    <value>Όχι, δημιουργία ακριβούς αντιγράφου αυτής της δυσκολίας</value>
+  </data>
+  <data name="create_new" xml:space="preserve">
+    <value>Ναι, ας ξεκινήσουμε από το μηδέν!</value>
+  </data>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>Δυσκολία "{0}" με {1} αντικείμενα</value>
+  </data>
+  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
+    <value>Απόρριψη όλων των μη αποθηκευμένων αλλαγών; Δεν μπορεί να αναιρεθεί</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>Ο επεξεργαστής πρέπει να φορτώσει ξανά για να εφαρμοστεί αυτή η αλλαγή. Το beatmap θα αποθηκευτεί</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>Απόρριψη όλων των αλλαγών</value>
   </data>
   <data name="keep_editing" xml:space="preserve">
-    <value>Άλλαξα γνώμη, θέλω να συνεχίσω να επεξεργάζομαι αυτή τη δυσκολία</value>
+    <value>Άλλαξα γνώμη, θέλω να συνεχίσω την επεξεργασία αυτής της δυσκολίας</value>
   </data>
-  <data name="save_dialog_header" xml:space="preserve">
-    <value>Θέλεις να αποθηκεύσεις τις αλλαγές σου;</value>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>Θέλεις να δημιουργήσεις μια κενή δυσκολία;</value>
   </data>
   <data name="save" xml:space="preserve">
     <value>Αποθήκευσε το αριστούργημά μου!</value>
   </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>Ξέχνα όλες τις αλλαγές</value>
+  <data name="save_dialog_header" xml:space="preserve">
+    <value>Θέλεις να αποθηκεύσεις τις αλλαγές σου;</value>
   </data>
-  <data name="continue_editing" xml:space="preserve">
-    <value>Ουπς, συνέχισε την επεξεργασία</value>
+  <data name="save_required_dialog_header" xml:space="preserve">
+    <value>Το beatmap θα αποθηκευτεί για να συνεχιστεί αυτή η ενέργεια</value>
   </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>Ο επεξεργαστής θα πρέπει να ανανεωθεί για να εφαρμοστεί αυτή η αλλαγή. Θα αποθηκευτεί το beatmap.</value>
+  <data name="sounds_good" xml:space="preserve">
+    <value>Ωραία, πάμε!</value>
   </data>
-  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>Απόρριψη όλων των μη αποθηκευμένων αλλαγών; Αυτό δεν μπορεί να αναιρεθεί.</value>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>Αυτό αντικαθιστά τον καλλιτέχνη, τον τίτλο, την πηγή και τις ετικέτες σε όλες τις άλλες δυσκολίες. Δεν μπορεί να αναιρεθεί</value>
+  </data>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>Επίλεξε τα στοιχεία χρονισμού που θα συγχρονιστούν από αυτή τη δυσκολία σε όλες τις άλλες. Δεν μπορεί να αναιρεθεί</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>Συγχρονισμός στοιχείων χρονισμού;</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>Σελιδοδείκτες</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>Σημείο προεπισκόπησης</value>
   </data>
 </root>

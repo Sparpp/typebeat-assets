@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Comença</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Feu clic per reprendre la configuració de la primera execució en qualsevol punt</value>
+    <value>Fes clic per reprendre la configuració inicial en qualsevol moment</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Configuració de la primera execució</value>
+  <data name="demucs_description" xml:space="preserve">
+    <value>A l'editor, pots anar a Veure -&gt; Forma d'ona de la veu per alternar la forma d'ona entre l'àudio complet i l'àudio només amb el cant. Per extreure la pista, cal tenir el model Demucs instal·lat localment</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>Configura osu! per adaptar-te a tu</value>
+    <value>Configura type!beat al teu gust</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Benvingut</value>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Configuració inicial</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Us donem la benvinguda a la guia de configuració de la primera execució!
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Configuració predefinida de jugabilitat</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Tria com es veu la teva jugabilitat. Tot es pot canviar més endavant a Configuració &gt; Jugabilitat.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Començar</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Instal·lar Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Instal·lar l'auto-alineador local</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Auto-alineador</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Quan crees un mapa, type!beat pot usar un alineador d'ML per sincronitzar la lletra de la cançó amb l'àudio.
 
-osu! És un joc molt configurable, i submergir-se directament a la configuració de vegades pot ser aclaparador. Aquesta guia us ajudarà a treure les opcions importants del camí per assegurar una gran primera experiència!</value>
+L'alineador s'executa a la teva màquina, és una baixada d'uns 4-5 GB i val la pena instal·lar-lo si tens una bona targeta gràfica o una CPU ràpida.
+
+Sempre pots instal·lar l'alineador més tard des de Configuració.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Mapes recomanats</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>La mida de la interfície d'usuari d'osu! es pot ajustar al teu gust.</value>
+    <value>La mida de la interfície d'usuari de type!beat es pot ajustar al teu gust</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Comportament</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>S'han implementat alguns nous valors per defecte per a comportaments de joc, amb l'objectiu de millorar l'experiència del joc i fer-lo més accessible per a tothom.
+  <data name="welcome_description" xml:space="preserve">
+    <value>Et donem la benvinguda a la guia de configuració inicial!
 
-Us recomanem que proveu els nous valors per defecte, però si voleu que les coses se sentin més com a versions clàssiques d'osu!, podeu aplicar fàcilment alguns valors per defecte sans a continuació.</value>
+type!beat és un joc molt configurable i endinsar-se directament a la configuració pot ser aclaparador. Aquesta guia t'ajudarà a resoldre les opcions importants per garantir una gran primera experiència!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Valors predeterminats nous</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Predeterminat clàssic</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Benvinguda</value>
   </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,57 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="audio_section_header" xml:space="preserve">
-    <value>Ήχος</value>
+  <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
+    <value>Αυτόματη προσαρμογή μετατόπισης beatmap</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
+    <value>Αν είναι ενεργό, η μετατόπιση που προτείνεται από το τελευταίο παιχνίδι σε ένα beatmap εφαρμόζεται αυτόματα</value>
+  </data>
+  <data name="apply_suggested_offset" xml:space="preserve">
+    <value>Εφαρμογή προτεινόμενης μετατόπισης</value>
   </data>
   <data name="audio_devices_header" xml:space="preserve">
     <value>Συσκευές</value>
   </data>
-  <data name="volume_header" xml:space="preserve">
-    <value>Ένταση</value>
+  <data name="audio_offset" xml:space="preserve">
+    <value>Μετατόπιση ήχου</value>
   </data>
-  <data name="output_device" xml:space="preserve">
-    <value>Συσκευή εξόδου</value>
-  </data>
-  <data name="positional_hitsound_audio_level" xml:space="preserve">
-    <value>Στερεοφωνικός διαχωρισμός Hitsound</value>
-  </data>
-  <data name="master_volume" xml:space="preserve">
-    <value>Κύριος ήχος</value>
-  </data>
-  <data name="master_volume_inactive" xml:space="preserve">
-    <value>Master (παράθυρο ανενεργό)</value>
+  <data name="audio_section_header" xml:space="preserve">
+    <value>Ήχος</value>
   </data>
   <data name="effect_volume" xml:space="preserve">
     <value>Εφέ</value>
+  </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>Hitsound</value>
+  </data>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>Χρήση παλαιάς λειτουργίας ήχου</value>
+  </data>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>Χρησιμοποίησέ το αν αντιμετωπίζεις προβλήματα με τον ήχο. Σημείωση: η καθυστέρηση ήχου είναι μεγαλύτερη όταν είναι ενεργό</value>
+  </data>
+  <data name="master_volume" xml:space="preserve">
+    <value>Κύρια</value>
+  </data>
+  <data name="master_volume_inactive" xml:space="preserve">
+    <value>Κύρια (ανενεργό παράθυρο)</value>
   </data>
   <data name="music_volume" xml:space="preserve">
     <value>Μουσική</value>
   </data>
   <data name="offset_header" xml:space="preserve">
-    <value>Ρύθμιση μετατόπισης</value>
+    <value>Προσαρμογή μετατόπισης</value>
   </data>
-  <data name="audio_offset" xml:space="preserve">
-    <value>Ηχητική μετατόπιση</value>
-  </data>
-  <data name="suggested_offset_note" xml:space="preserve">
-    <value>Παίξε μερικά beatmaps για να λάβεις μια προτεινόμενη μετατόπιση!</value>
+  <data name="output_device" xml:space="preserve">
+    <value>Συσκευή εξόδου</value>
   </data>
   <data name="suggested_offset_correct" xml:space="preserve">
-    <value>Με βάση το/τα τελευταίο/τελευταία παιχνίδι/α {0}, η μετατόπιση σου έχει οριστεί σωστά!</value>
+    <value>Με βάση το τελευταίο {0} παιχνίδι, η μετατόπισή σου είναι σωστή!|Με βάση τα τελευταία {0} παιχνίδια, η μετατόπισή σου είναι σωστή!</value>
+  </data>
+  <data name="suggested_offset_note" xml:space="preserve">
+    <value>Παίξε μερικά beatmap για να λάβεις προτεινόμενη μετατόπιση!</value>
   </data>
   <data name="suggested_offset_value_received" xml:space="preserve">
-    <value>Με βάση την/τις τελευταία/ες αναπαραγωγή/ές {0}, η προτεινόμενη μετατόπιση είναι {1} ms.</value>
+    <value>Με βάση το τελευταίο {0} παιχνίδι, η προτεινόμενη μετατόπιση είναι {1} ms.|Με βάση τα τελευταία {0} παιχνίδια, η προτεινόμενη μετατόπιση είναι {1} ms.</value>
   </data>
-  <data name="apply_suggested_offset" xml:space="preserve">
-    <value>Εφαρμογή προτεινόμενης μετατόπισης</value>
-  </data>
-  <data name="offset_wizard" xml:space="preserve">
-    <value>Οδηγός μετατόπισης</value>
+  <data name="volume_header" xml:space="preserve">
+    <value>Ένταση</value>
   </data>
 </root>

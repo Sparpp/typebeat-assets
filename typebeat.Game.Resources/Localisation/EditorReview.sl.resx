@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} se že posodablja</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Prekliči</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Tvoje spremembe izhajajo iz v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Tvoje spremembe izhajajo iz starejše različice</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Nadaljuj</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Tvojih sprememb ni bilo mogoče pretvoriti</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Pretvori lokalne spremembe v oznake pregleda</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Tvoje spremembe izhajajo iz starejše različice te mape, zato pretvorba označi tudi spremembe, ki jih je mapper naredil od takrat, kot da bi jih bilo treba razveljaviti. Vseeno pretvori?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Te vrste mape ni mogoče pretvoriti</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} sprememb je bilo že označenih</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 sprememba je bila že označena</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>dosežena omejitev oznak, {0} sprememb izpuščenih</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>dosežena omejitev oznak, 1 sprememba izpuščena</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} oznak ustvarjenih iz tvojih sprememb</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 oznaka ustvarjena iz tvojih sprememb</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Pretvarjanje tvojih lokalnih sprememb...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Izbriši moj pregled</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Izbrišem pregled uporabnika {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Izbrišem tvoj pregled?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Izbriši</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Ta težavnost ni več del mape</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Pregledati je mogoče samo naložene težavnosti</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Zavrzi spremembe</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Prepišem tvojo kopijo z mapo s strežnika? Tvoje spremembe bodo izgubljene</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} oznak je bilo odstranjenih</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 oznaka je bila odstranjena</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Starejše različice ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Pridobivanje mape...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Pridobivanje mape ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} oznak</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 oznaka</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Oznaka posodobljena</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Označeno kot popravljeno</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Oznaka premaknjena. Oddaj pregled, da jo pošlješ znova</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Oznaka znova odprta</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Oznaka umaknjena</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Označeno kot "ne bo popravljeno"</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Tvoje neshranjene spremembe so ohranjene</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Neshranjene spremembe obnovljene</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Neshranjene spremembe obnovljene, vendar se je ta težavnost od takrat spremenila, zato jih pred shranjevanjem preveri</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Skrito ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Skrij</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Nalaganje pregledov...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Tvoja lokalna map se razlikuje od mape na strežniku</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Map se je med pretvorbo posodobila, poskusi znova</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Pregled mora biti opravljen na izvirni mapi</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Naložena je bila novejša različica te mape</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Tega pregleda ali oznake ni več</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Še ni pregledov</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Te mape trenutno ni mogoče pregledati</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Vse tvoje spremembe so že označene</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Ni ničesar za pretvorbo, tvoja lokalna map je enaka mapi na strežniku</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Tvoja kopija je starejša različica mape</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Tvoja kopija se ne ujema več z mapo na strežniku</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Svoje mape ne moreš pregledati</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (ti)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>pregled</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>pregledovanje</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Pregled izbrisan</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>dosežena omejitev oznak</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tvoj pregled je poln ({0} oznak)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Pregled skrit</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Pregled poslan</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Pregled prikazan</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Te težavnosti ni na strežniku</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>pregledovanje (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Pregledi za to mapo niso na voljo</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Pregledati je mogoče samo naložene mape</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Pokaži odgovorjene oznake</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Prijavi se, da pregledaš mape</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Prijavi se, da vidiš in pišeš preglede</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Začni pregled</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Pregledi se še nalagajo</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Ustavi pregledovanje</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Oddaj</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Ta različica</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Poskusi znova</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Prikaži</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Neznan igralec</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} neposlanih oznak</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 neposlana oznaka</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Tvojih oznak trenutno ni mogoče poslati</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Posodobitev prepiše tvojo kopijo in izgubiš neshranjene spremembe na: {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Posodobi mojo kopijo</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Posodabljanje: {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Nekaj je šlo narobe. Čez trenutek poskusi znova</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tvoj pregled</value>
+  </data>
+</root>

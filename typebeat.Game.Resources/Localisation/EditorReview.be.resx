@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} ужо абнаўляецца</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Скасаваць</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Твае змены пачаты з v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Твае змены пачаты са старэйшай версіі</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Працягнуць</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Не ўдалося пераўтварыць твае змены</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Пераўтварыць лакальныя змены ў пазнакі рэцэнзіі</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Твае змены пачаты са старэйшай версіі гэтай мапы, таму пры пераўтварэнні будзе пазначана і тое, што мапер змяніў потым, нібы гэта трэба адмяніць. Усё роўна пераўтварыць?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Такую мапу нельга пераўтварыць</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>Ужо пазначана змен: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 змена ўжо пазначана</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>Дасягнуты ліміт пазнак, прапушчана змен: {0}</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Дасягнуты ліміт пазнак, 1 змена прапушчана</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>Створана пазнак з тваіх змен: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>З тваіх змен створана 1 пазнака</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Пераўтварэнне тваіх лакальных змен...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Выдаліць маю рэцэнзію</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Выдаліць рэцэнзію карыстальніка {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Выдаліць тваю рэцэнзію?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Выдаліць</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Гэтай складанасці больш няма ў мапе</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Рэцэнзаваць можна толькі загружаныя складанасці</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Адкінуць змены</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Перазапісаць тваю копію мапай з сервера? Твае змены будуць страчаны</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Выдалена пазнак: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Выдалена 1 пазнака</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Ранейшыя версіі ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Атрыманне мапы...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Атрыманне мапы ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>Пазнак: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 пазнака</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Пазнака абноўлена</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Пазначана як выпраўленае</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Пазнака перанесена. Адправі рэцэнзію, каб даслаць яе зноў</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Пазнака адкрыта зноў</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Пазнака адклікана</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Пазначана як не будзе выпраўлена</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Твае незахаваныя змены захаваны</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Незахаваныя змены адноўлены</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Незахаваныя змены адноўлены, але гэтая складанасць з таго часу змянілася, таму праверь іх перад захаваннем</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Схаваныя ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Схаваць</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Загрузка рэцэнзій...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Твая лакальная мапа адрозніваецца ад мапы на серверы</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Мапа абнавілася падчас пераўтварэння, паспрабуй яшчэ раз</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Рэцэнзія павінна быць на арыгінальнай мапе</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Загружана навейшая версія гэтай мапы</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Гэтай рэцэнзіі або пазнакі больш няма</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Рэцэнзій пакуль няма</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Гэтую мапу цяпер нельга рэцэнзаваць</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Усе твае змены ўжо пазначаны</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Няма чаго пераўтвараць, твая лакальная мапа супадае з мапай на серверы</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Твая копія гэта старэйшая версія мапы</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Твая копія больш не супадае з мапай на серверы</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Нельга рэцэнзаваць сваю мапу</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (ты)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>рэцэнзія</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>рэцэнзаванне</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Рэцэнзія выдалена</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>дасягнуты ліміт пазнак</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Твая рэцэнзія запоўнена (пазнак: {0})</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Рэцэнзія схавана</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Рэцэнзія адпраўлена</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Рэцэнзія паказана</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Гэтай складанасці няма на серверы</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>рэцэнзаванне (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Для гэтай мапы рэцэнзіі недаступныя</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Рэцэнзаваць можна толькі загружаныя мапы</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Паказаць пазнакі з адказам</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Увайдзі, каб рэцэнзаваць мапы</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Увайдзі, каб бачыць і пісаць рэцэнзіі</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Пачаць рэцэнзію</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Рэцэнзіі яшчэ загружаюцца</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Скончыць рэцэнзаванне</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Адправіць</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Гэтая версія</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Паўтарыць</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Паказаць</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Невядомы гулец</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>Неадпраўленых пазнак: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 неадпраўленая пазнака</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Твае пазнакі цяпер нельга адправіць</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Абнаўленне перазапіша тваю копію, і незахаваныя змены ў {0} будуць страчаны</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Абнавіць маю копію</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Абнаўленне {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Нешта пайшло не так. Паспрабуй праз хвіліну</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Твая рэцэнзія</value>
+  </data>
+</root>

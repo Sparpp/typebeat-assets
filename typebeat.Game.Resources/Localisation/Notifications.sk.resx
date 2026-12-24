@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,28 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Z dôvodu zmeny na účte došlo k odhláseniu. Je potrebné sa prihlásiť znova</value>
+  </data>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Akcia bola prerušená zobrazením dialógu</value>
+  </data>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Na tomto zariadení došlo k odhláseniu z dôvodu prihlásenia k tvojmu účtu na inom zariadení</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Spojenie s online službami bolo prerušené. type!beat bude fungovať s obmedzenou funkčnosťou</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat zrejme nevie správne prehrávať zvuk.
+
+Skús zmeniť zvukové zariadenie na funkčné nastavenie.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Slabá batéria! Nabitie zariadenia predíde prerušeniam počas hry</value>
+  </data>
+  <data name="clear_all" xml:space="preserve">
+    <value>Vymazať všetko</value>
+  </data>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Prebieha príprava importu kolekcií...</value>
+  </data>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Importované kolekcie: {0}</value>
+  </data>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Importované kolekcie: {0} z {1}</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Sťahovanie: {0}</value>
+  </data>
+  <data name="downloading_beatmap_for_replay" xml:space="preserve">
+    <value>Sťahovanie chýbajúcej beatmapy pre tento replay...</value>
+  </data>
+  <data name="downloading_update" xml:space="preserve">
+    <value>Sťahovanie aktualizácie...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Spúšťanie type!beat ako {0} nezlepšuje výkon, môže narušiť integrácie a predstavuje bezpečnostné riziko. Hru je vhodné spúšťať ako bežný používateľ</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Zistilo sa upozornenie k tabletu, tvoj tablet nemusí fungovať správne. Kliknutím sa zobrazí zoznam všetkých podporovaných tabletov</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Táto chyba bola automaticky nahlásená vývojárskemu tímu</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Exportované: {0}! Kliknutím sa zobrazí</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Export: {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Hlasitosť hry je príliš nízka na to, aby bolo niečo počuť! Kliknutím sa obnoví</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>čakáme na teba</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>oznámenia</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>Pozvánka od {0} do multiplayer zápasu „{1}“! Kliknutím sa pripojíš</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Logy exportované! Kliknutím sa zobrazia</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Export logov...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>Na macOS môže inštalácia type!beat mimo /Applications alebo {0}/Applications spôsobiť problémy s aktualizáciou hry. Inštaláciu je vhodné presunúť do jedného z týchto umiestnení</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Zmienka</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} v {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Tvoja lokálna kópia beatmapy pre tento replay sa zdá byť iná, než sa čakalo. Možno ju bude treba aktualizovať alebo stiahnuť znova</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Nemáš beatmapu pre tento replay</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Multiplayer server sa čoskoro vráti...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Multiplayer server sa reštartuje o {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Aktuálny herný režim nemá dostupný modifikátor autoplay!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Čítanie kolekcií...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Spustené úlohy</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Overlay skóre je momentálne vypnutý. Prepnúť ho možno stlačením {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Snímka obrazovky uložená! Kliknutím sa zobrazí.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Snímky obrazovky nahrávaš príliš rýchlo!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Snímku obrazovky sa nepodarilo nahrať</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Snímka obrazovky nahraná! Odkaz bol skopírovaný do schránky</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Ďalšie správy boli zapísané do logu. Kliknutím sa zobrazia súbory logu</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Podpora tabletu bola vypnutá kvôli chybe: „{0}“</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Tento typ odkazu zatiaľ nie je podporovaný!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0} má nepodporovaný alebo nebezpečný protokol a nebude otvorená</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>Bolo nájdené novšie vydanie type!beat ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Kliknutím sa stiahne nová verzia, ktorú možno nainštalovať cez existujúcu inštaláciu</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Aktuálnosť type!beat si over u správcu balíkov / poskytovateľa!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Aktualizácia je pripravená na inštaláciu. Kliknutím sa reštartuje!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Nahrávanie snímky obrazovky...</value>
+  </data>
 </root>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="location_is_empty" xml:space="preserve">
+    <value>Наведена локација података type!beat ("{0}") је празна. Ако су датотеке премештене, затвори type!beat и врати их назад</value>
+  </data>
+  <data name="location_is_not_accessible" xml:space="preserve">
+    <value>Наведена локација података type!beat ("{0}") није доступна. Ако је на спољној меморији, поново повежи уређај и покушај опет</value>
+  </data>
+  <data name="reset_to_default_location" xml:space="preserve">
+    <value>Врати на подразумевану локацију</value>
+  </data>
+  <data name="start_fresh" xml:space="preserve">
+    <value>Почни испочетка на наведеној локацији</value>
+  </data>
+  <data name="storage_error" xml:space="preserve">
+    <value>type!beat грешка складишта</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Покушај поново</value>
+  </data>
+  <data name="use_default_location" xml:space="preserve">
+    <value>Користи подразумевану локацију до рестарта</value>
+  </data>
+</root>

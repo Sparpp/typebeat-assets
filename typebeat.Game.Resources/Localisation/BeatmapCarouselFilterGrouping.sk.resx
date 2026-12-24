@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM a viac</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Pod {0} hviezdičku|Pod {0} hviezdičky|Pod {0} hviezdičiek</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Zapnuté v intre</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Obľúbené</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Minulý mesiac</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Minulý týždeň</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} minúta alebo menej|{0} minúty alebo menej|{0} minút alebo menej</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>Pred {0} mesiacom|Pred {0} mesiacmi|Pred {0} mesiacmi</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Moje mapy</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Nikdy</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Bez nastaveného intra</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Bez nastaveného jazyka</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Mimo kolekcie</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Nie v intre</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Iné</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Nad {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Nad {0} minútu|Nad {0} minúty|Nad {0} minút</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Pred viac ako {0} mesiacom|Pred viac ako {0} mesiacmi|Pred viac ako {0} mesiacmi</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Nad {0} hviezdičku|Nad {0} hviezdičky|Nad {0} hviezdičiek</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0} až {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} hviezdička|{0} hviezdičky|{0} hviezdičiek</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Dnes</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Pod {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>Pod {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Neznáme</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Nehrané</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Unranked</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Bez zdroja</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Včera</value>
+  </data>
+</root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,108 +7,147 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="back" xml:space="preserve">
     <value>Назад</value>
   </data>
-  <data name="next" xml:space="preserve">
-    <value>Следеће</value>
-  </data>
-  <data name="finish" xml:space="preserve">
-    <value>Заврши</value>
-  </data>
-  <data name="enabled" xml:space="preserve">
-    <value>Омогућено</value>
-  </data>
-  <data name="disabled" xml:space="preserve">
-    <value>Онемогућено</value>
-  </data>
-  <data name="default" xml:space="preserve">
-    <value>Подразумевано</value>
-  </data>
-  <data name="export" xml:space="preserve">
-    <value>Извези</value>
-  </data>
-  <data name="width" xml:space="preserve">
-    <value>Ширина</value>
-  </data>
-  <data name="height" xml:space="preserve">
-    <value>Висина</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>Преузимање...</value>
-  </data>
-  <data name="importing" xml:space="preserve">
-    <value>Уношење...</value>
-  </data>
-  <data name="deselect_all" xml:space="preserve">
-    <value>Поништи све</value>
-  </data>
-  <data name="select_all" xml:space="preserve">
-    <value>Изабери све</value>
-  </data>
   <data name="beatmaps" xml:space="preserve">
-    <value>Мапе</value>
+    <value>Бит-мапе</value>
   </data>
-  <data name="scores" xml:space="preserve">
-    <value>Резултати</value>
+  <data name="beatmaps_count" xml:space="preserve">
+    <value>{0} бит-мапа|{0} бит-мапе|{0} бит-мапа</value>
   </data>
-  <data name="skins" xml:space="preserve">
-    <value>Скинови</value>
+  <data name="caps_lock" xml:space="preserve">
+    <value>Caps Lock</value>
   </data>
-  <data name="collections" xml:space="preserve">
-    <value>Колекције</value>
-  </data>
-  <data name="mod_presets" xml:space="preserve">
-    <value>Mod presets</value>
-  </data>
-  <data name="name" xml:space="preserve">
-    <value>Име</value>
-  </data>
-  <data name="description" xml:space="preserve">
-    <value>Опис</value>
-  </data>
-  <data name="menu_bar_file" xml:space="preserve">
-    <value>Фајл</value>
-  </data>
-  <data name="menu_bar_edit" xml:space="preserve">
-    <value>Измени</value>
-  </data>
-  <data name="menu_bar_view" xml:space="preserve">
-    <value>Преглед</value>
-  </data>
-  <data name="undo" xml:space="preserve">
-    <value>Опозови</value>
-  </data>
-  <data name="redo" xml:space="preserve">
-    <value>Понови</value>
-  </data>
-  <data name="cut" xml:space="preserve">
-    <value>Исеци</value>
-  </data>
-  <data name="copy" xml:space="preserve">
-    <value>Копирај</value>
-  </data>
-  <data name="paste" xml:space="preserve">
-    <value>Налепи</value>
+  <data name="caps_lock_is_active" xml:space="preserve">
+    <value>Caps Lock је укључен</value>
   </data>
   <data name="clone" xml:space="preserve">
     <value>Клонирај</value>
   </data>
+  <data name="collections" xml:space="preserve">
+    <value>Колекције</value>
+  </data>
+  <data name="copy" xml:space="preserve">
+    <value>Копирај</value>
+  </data>
+  <data name="copy_link" xml:space="preserve">
+    <value>Копирај везу</value>
+  </data>
+  <data name="cut" xml:space="preserve">
+    <value>Исеци</value>
+  </data>
+  <data name="default" xml:space="preserve">
+    <value>Подразумевано</value>
+  </data>
+  <data name="delete_with_confrmation" xml:space="preserve">
+    <value>Обриши...</value>
+  </data>
+  <data name="description" xml:space="preserve">
+    <value>Опис</value>
+  </data>
+  <data name="deselect_all" xml:space="preserve">
+    <value>Поништи избор свега</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>Детаљи...</value>
+  </data>
+  <data name="disabled" xml:space="preserve">
+    <value>Искључено</value>
+  </data>
+  <data name="download" xml:space="preserve">
+    <value>Преузми</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Преузимање...</value>
+  </data>
+  <data name="enabled" xml:space="preserve">
+    <value>Укључено</value>
+  </data>
   <data name="exit" xml:space="preserve">
     <value>Излаз</value>
   </data>
-  <data name="caps_lock_is_active" xml:space="preserve">
-    <value>Caps lock је активан</value>
+  <data name="export" xml:space="preserve">
+    <value>Извези</value>
+  </data>
+  <data name="finish" xml:space="preserve">
+    <value>Заврши</value>
+  </data>
+  <data name="general" xml:space="preserve">
+    <value>Опште</value>
+  </data>
+  <data name="go_to_beatmap" xml:space="preserve">
+    <value>Иди на бит-мапу</value>
+  </data>
+  <data name="height" xml:space="preserve">
+    <value>Висина</value>
+  </data>
+  <data name="importing" xml:space="preserve">
+    <value>Увоз...</value>
+  </data>
+  <data name="items_count" xml:space="preserve">
+    <value>{0} ставка|{0} ставке|{0} ставки</value>
+  </data>
+  <data name="manage" xml:space="preserve">
+    <value>Управљај...</value>
+  </data>
+  <data name="mapper" xml:space="preserve">
+    <value>Мапер</value>
+  </data>
+  <data name="menu_bar_edit" xml:space="preserve">
+    <value>Уреди</value>
+  </data>
+  <data name="menu_bar_file" xml:space="preserve">
+    <value>Датотека</value>
+  </data>
+  <data name="menu_bar_view" xml:space="preserve">
+    <value>Приказ</value>
+  </data>
+  <data name="mod_presets" xml:space="preserve">
+    <value>Пресети модова</value>
+  </data>
+  <data name="name" xml:space="preserve">
+    <value>Име</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>Следеће</value>
+  </data>
+  <data name="open_link" xml:space="preserve">
+    <value>Отвори</value>
+  </data>
+  <data name="paste" xml:space="preserve">
+    <value>Налепи</value>
+  </data>
+  <data name="redo" xml:space="preserve">
+    <value>Понови</value>
+  </data>
+  <data name="rename" xml:space="preserve">
+    <value>Преименуј</value>
   </data>
   <data name="revert_to_default" xml:space="preserve">
     <value>Врати на подразумевано</value>
   </data>
-  <data name="general" xml:space="preserve">
-    <value>Опште</value>
+  <data name="scores" xml:space="preserve">
+    <value>Скорови</value>
+  </data>
+  <data name="select_all" xml:space="preserve">
+    <value>Изабери све</value>
+  </data>
+  <data name="skins" xml:space="preserve">
+    <value>Скинови</value>
+  </data>
+  <data name="undo" xml:space="preserve">
+    <value>Поништи</value>
+  </data>
+  <data name="view_in_browser" xml:space="preserve">
+    <value>Прикажи у прегледачу</value>
+  </data>
+  <data name="width" xml:space="preserve">
+    <value>Ширина</value>
   </data>
 </root>

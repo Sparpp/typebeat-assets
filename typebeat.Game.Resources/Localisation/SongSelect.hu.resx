@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,36 +7,177 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="locally_modified" xml:space="preserve">
-    <value>Helyi</value>
+  <data name="accuracy" xml:space="preserve">
+    <value>SongSelect.Accuracy	Pontosság</value>
   </data>
-  <data name="locally_modified_tooltip" xml:space="preserve">
-    <value>Helyileg lett módosítva</value>
+  <data name="approach_rate" xml:space="preserve">
+    <value>SongSelect.ApproachRate	Közelítési sebesség</value>
   </data>
-  <data name="manage_collections" xml:space="preserve">
-    <value>Gyűjtemények kezelése</value>
+  <data name="artist" xml:space="preserve">
+    <value>SongSelect.Artist	Előadó</value>
   </data>
-  <data name="for_all_difficulties" xml:space="preserve">
-    <value>Összes nehézséghez</value>
+  <data name="author" xml:space="preserve">
+    <value>SongSelect.Author	Szerző</value>
   </data>
-  <data name="delete_beatmap" xml:space="preserve">
-    <value>Beatmap törlése</value>
+  <data name="blank_beatmap_cannot_be_played" xml:space="preserve">
+    <value>SongSelect.BlankBeatmapCannotBePlayed	Ennek a pályának nincs dalszövege</value>
   </data>
-  <data name="for_selected_difficulty" xml:space="preserve">
-    <value>Kiválasztott nehézséghez</value>
+  <data name="bpm" xml:space="preserve">
+    <value>SongSelect.BPM	BPM</value>
   </data>
-  <data name="mark_as_played" xml:space="preserve">
-    <value>Megjelölés játszottnak</value>
+  <data name="circle_size" xml:space="preserve">
+    <value>SongSelect.CircleSize	Körméret</value>
   </data>
   <data name="clear_all_local_scores" xml:space="preserve">
-    <value>Helyi pontszámok törlése</value>
+    <value>SongSelect.ClearAllLocalScores	Összes helyi pontszám törlése...</value>
   </data>
-  <data name="edit_beatmap" xml:space="preserve">
-    <value>Beatmap szerkesztése</value>
+  <data name="collections" xml:space="preserve">
+    <value>SongSelect.Collections	Gyűjtemények</value>
+  </data>
+  <data name="date_added" xml:space="preserve">
+    <value>SongSelect.DateAdded	Hozzáadás dátuma</value>
+  </data>
+  <data name="date_ranked" xml:space="preserve">
+    <value>SongSelect.DateRanked	Rangsorolás dátuma</value>
+  </data>
+  <data name="date_submitted" xml:space="preserve">
+    <value>SongSelect.DateSubmitted	Beküldés dátuma</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>SongSelect.Details	Részletek</value>
+  </data>
+  <data name="difficulty" xml:space="preserve">
+    <value>SongSelect.Difficulty	Nehézség</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>SongSelect.EnabledOnIntro	Bevezetőn engedélyezve</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>SongSelect.Favourites	Kedvencek</value>
+  </data>
+  <data name="for_all_difficulties" xml:space="preserve">
+    <value>SongSelect.ForAllDifficulties	Minden nehézségre</value>
+  </data>
+  <data name="for_selected_difficulty" xml:space="preserve">
+    <value>SongSelect.ForSelectedDifficulty	A kiválasztott nehézségre</value>
+  </data>
+  <data name="group" xml:space="preserve">
+    <value>SongSelect.Group	Csoportosítás</value>
+  </data>
+  <data name="hp_drain" xml:space="preserve">
+    <value>SongSelect.HPDrain	Élet fogyása</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>SongSelect.Language	Nyelv</value>
+  </data>
+  <data name="last_played" xml:space="preserve">
+    <value>SongSelect.LastPlayed	Utoljára játszva</value>
+  </data>
+  <data name="leaderboard" xml:space="preserve">
+    <value>SongSelect.Leaderboard	Ranglista</value>
+  </data>
+  <data name="length" xml:space="preserve">
+    <value>SongSelect.Length	Hossz</value>
+  </data>
+  <data name="locally_modified" xml:space="preserve">
+    <value>SongSelect.LocallyModified	Helyi</value>
+  </data>
+  <data name="locally_modified_tooltip" xml:space="preserve">
+    <value>SongSelect.LocallyModifiedTooltip	Helyileg módosítva lett</value>
+  </data>
+  <data name="mark_as_played" xml:space="preserve">
+    <value>SongSelect.MarkAsPlayed	Megjelölés játszottként</value>
+  </data>
+  <data name="matches_count" xml:space="preserve">
+    <value>SongSelect.MatchesCount (int quantity) PLURAL	{0:#,0} találat|{0:#,0} találat</value>
+  </data>
+  <data name="mods" xml:space="preserve">
+    <value>SongSelect.Mods	Modok</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>SongSelect.MyMaps	Saját pályáim</value>
+  </data>
+  <data name="no_matching_beatmaps" xml:space="preserve">
+    <value>SongSelect.NoMatchingBeatmaps	Nincs egyező beatmap</value>
+  </data>
+  <data name="no_matching_beatmaps_description" xml:space="preserve">
+    <value>SongSelect.NoMatchingBeatmapsDescription	Egy beatmap sem felel meg a szűrőfeltételeknek!</value>
+  </data>
+  <data name="none" xml:space="preserve">
+    <value>SongSelect.None	Nincs</value>
+  </data>
+  <data name="options" xml:space="preserve">
+    <value>SongSelect.Options	Beállítások</value>
+  </data>
+  <data name="personal_plays" xml:space="preserve">
+    <value>SongSelect.PersonalPlays	Saját játékok</value>
+  </data>
+  <data name="random" xml:space="preserve">
+    <value>SongSelect.Random	Véletlen</value>
+  </data>
+  <data name="rank_achieved" xml:space="preserve">
+    <value>SongSelect.RankAchieved	Elért rang</value>
+  </data>
+  <data name="ranked" xml:space="preserve">
+    <value>SongSelect.Ranked	Rangsorolt</value>
+  </data>
+  <data name="ranked_status" xml:space="preserve">
+    <value>SongSelect.RankedStatus	Rangsorolási állapot</value>
+  </data>
+  <data name="ranking" xml:space="preserve">
+    <value>SongSelect.Ranking	Helyezés</value>
+  </data>
+  <data name="remove_from_played" xml:space="preserve">
+    <value>SongSelect.RemoveFromPlayed	Játszottak közül eltávolítás</value>
+  </data>
+  <data name="restore_all_hidden" xml:space="preserve">
+    <value>SongSelect.RestoreAllHidden	Összes rejtett visszaállítása</value>
+  </data>
+  <data name="rewind" xml:space="preserve">
+    <value>SongSelect.Rewind	Visszatekerés</value>
+  </data>
+  <data name="sort" xml:space="preserve">
+    <value>SongSelect.Sort	Rendezés</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>SongSelect.Source	Forrás</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} csillag</value>
+  </data>
+  <data name="status_unknown" xml:space="preserve">
+    <value>SongSelect.StatusUnknown	Ismeretlen</value>
+  </data>
+  <data name="submitted" xml:space="preserve">
+    <value>SongSelect.Submitted	Beküldve</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>SongSelect.Title	Cím</value>
+  </data>
+  <data name="total_plays" xml:space="preserve">
+    <value>SongSelect.TotalPlays	Összes játék</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>SongSelect.Unranked	Nem rangsorolt</value>
+  </data>
+  <data name="update_beatmap_tooltip" xml:space="preserve">
+    <value>SongSelect.UpdateBeatmapTooltip	Beatmap frissítése az online változásokkal</value>
+  </data>
+  <data name="use_on_game_intro" xml:space="preserve">
+    <value>SongSelect.UseOnGameIntro	Használat a játék bevezetőjén</value>
+  </data>
+  <data name="use_these_mods" xml:space="preserve">
+    <value>SongSelect.UseTheseMods	Ezek a modok használata</value>
+  </data>
+  <data name="watch_replay" xml:space="preserve">
+    <value>SongSelect.WatchReplay	Visszajátszás megtekintése</value>
+  </data>
+  <data name="wpm" xml:space="preserve">
+    <value>SongSelect.Wpm	WPM</value>
   </data>
 </root>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Добавена: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Картата вече е същата като във v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>музика</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Музиката на v{0} не е текущата музика на тази карта, така че таймингът може да не пасва</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>фон</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} промени</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 промяна</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Сравни</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>добавена</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} няма тази трудност</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>премахната</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Промените ти са приложени, но онлайн ID-тата на картата не можаха да се запазят. Преди да изпратиш, върни се отново към тази версия и повтори промените.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>първо качване</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>шрифт</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Тази трудност: поставя картата от v{0} в редактора като една промяна, която можеш да отмениш. Данните за песента и файловете остават както са.
+Целият набор: заменя локалното ти копие с v{0}.
+Нищо не се променя онлайн, докато не изпратиш.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>v{0} не можа да се зареди, затова нищо не е променено</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Тази карта не може да се връща назад в момента, затова нищо не е променено</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Върни се към v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Историята на версиите не можа да се зареди</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Търсене на тази трудност във v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>История на версиите...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Няма промени в картата</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Няма по-ранна версия за сравнение</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Върнато към v{0}, но онлайн ID-тата ѝ не можаха да се запазят. Върни се отново към нея, преди да изпратиш.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>друго</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Премахната: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Това заменя локалното ти копие с v{0}. Неизпратените промени се губят. Нищо не се променя онлайн, докато не изпратиш.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Тази трудност</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Тази трудност все пак</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>История на версиите</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Няма история на версиите за тази карта</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>видео</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>вокал</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Целият набор</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ти</value>
+  </data>
+</root>

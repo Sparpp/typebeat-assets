@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} päivittyy jo</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Muutoksesi alkoivat versiosta v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Muutoksesi alkoivat vanhemmasta versiosta</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Jatka</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Muutosten muunto epäonnistui</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Muunna paikalliset muutokset tarkistusmerkinnöiksi</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Muutoksesi alkoivat tämän mapin vanhemmasta versiosta, joten muunnos merkitsee myös mappaajan sen jälkeen tekemät muutokset, ikään kuin ne pitäisi kumota. Muunnetaanko silti?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Tämän tyyppistä mappia ei voi muuntaa</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} muutosta oli jo merkitty</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 muutos oli jo merkitty</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>merkintöjen enimmäisraja saavutettu, {0} muutosta jätettiin pois</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>merkintöjen enimmäisraja saavutettu, 1 muutos jätettiin pois</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} merkintää luotu muutoksistasi</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 merkintä luotu muutoksistasi</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Muunnetaan paikallisia muutoksia...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Poista tarkistukseni</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Poistetaanko käyttäjän {0} tarkistus?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Poistetaanko tarkistuksesi?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Tämä vaikeustaso ei enää kuulu mappiin</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Vain lähetettyjä vaikeustasoja voi tarkistaa</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Hylkää muutokset</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Korvataanko kopiosi palvelimen mapilla? Muutoksesi menetetään</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} merkintää poistettiin</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 merkintä poistettiin</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Aiemmat versiot ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Haetaan mappia...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Haetaan mappia ({0} %)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} merkintää</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 merkintä</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Merkintä päivitetty</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Merkitty korjatuksi</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Merkintä siirretty. Lähetä tarkistuksesi uudelleen</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Merkintä avattu uudelleen</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Merkintä peruttu</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Merkitty ei korjattavaksi</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Tallentamattomat muutoksesi säilytetään</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Tallentamattomat muutokset palautettu</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Tallentamattomat muutokset palautettu, mutta tämä vaikeustaso on muuttunut sen jälkeen, joten tarkista ne ennen tallennusta</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Piilotetut ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Piilota</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Ladataan tarkistuksia...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Paikallinen mappisi eroaa palvelimen mapista</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Mappi päivitettiin muunnon aikana, yritä uudelleen</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Tarkistus on tehtävä alkuperäiselle mapille</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Tästä mapista lähetettiin uudempi versio</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Tuota tarkistusta tai merkintää ei enää ole</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Ei vielä tarkistuksia</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Tätä mappia ei voi tarkistaa juuri nyt</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Kaikki muutoksesi on jo merkitty</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Ei muunnettavaa, paikallinen mappisi vastaa palvelimen mappia</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Kopiosi on mapin vanhempi versio</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Kopiosi ei enää vastaa palvelimen mappia</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Et voi tarkistaa omaa mappiasi</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (sinä)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>tarkistus</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>tarkistetaan</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Tarkistus poistettu</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>merkintöjen enimmäisraja saavutettu</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tarkistuksesi on täynnä ({0} merkintää)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Tarkistus piilotettu</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Tarkistus lähetetty</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Tarkistus näytetty</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Tätä vaikeustasoa ei ole palvelimella</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>tarkistetaan (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Tämän mapin tarkistukset eivät ole saatavilla</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Vain lähetettyjä mappeja voi tarkistaa</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Näytä vastatut merkinnät</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Kirjaudu sisään tarkistaaksesi mappeja</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Kirjaudu sisään nähdäksesi ja kirjoittaaksesi tarkistuksia</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Aloita tarkistus</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Tarkistuksia ladataan vielä</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Lopeta tarkistus</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Lähetä</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Tämä versio</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Yritä uudelleen</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Näytä</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Tuntematon pelaaja</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} lähettämätöntä merkintää</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 lähettämätön merkintä</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Merkintöjäsi ei voi lähettää juuri nyt</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Päivitys korvaa kopiosi ja menetät tallentamattomat muutoksesi kohteessa {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Päivitä kopioni</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Päivitetään {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Jokin meni pieleen. Yritä hetken päästä uudelleen</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tarkistuksesi</value>
+  </data>
+</root>

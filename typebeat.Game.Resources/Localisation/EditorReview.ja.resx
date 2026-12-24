@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0}はすでに更新中です</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>変更はv{0}から開始されています</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>変更は古いバージョンから開始されています</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>続ける</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>変更を変換できませんでした</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>ローカルの変更をレビューフラグに変換</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>変更は、このマップの古いバージョンから開始されています。そのため変換すると、マッパーがその後に加えた変更も、元に戻すべきものとしてフラグされます。それでも変換しますか?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>この種類のマップは変換できません</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0}件の変更は、すでにフラグ済みです</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1件の変更は、すでにフラグ済みです</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>フラグ数の上限に達したため、{0}件の変更を除外しました</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>フラグ数の上限に達したため、1件の変更を除外しました</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>変更から{0}個のフラグを作成しました</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>変更から1個のフラグを作成しました</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>ローカルの変更を変換中...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>自分のレビューを削除</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>{0}のレビューを削除しますか?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>自分のレビューを削除しますか?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>この難易度は、もうマップに含まれていません</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>アップロード済みの難易度のみレビューできます</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>変更を破棄</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>コピーをサーバーのマップで上書きしますか? 変更は失われます</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0}個のフラグを削除しました</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1個のフラグを削除しました</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>以前のバージョン({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>マップを取得中...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>マップを取得中({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0}個のフラグ</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1個のフラグ</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>フラグを更新しました</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>修正済みにしました</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>フラグを移動しました。レビューを送信すると再送されます</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>フラグを再度開きました</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>フラグを取り下げました</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>修正しないことにしました</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>保存されていない変更は保持されます</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>保存されていない変更を復元しました</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>保存されていない変更を復元しましたが、その後この難易度が変更されているため、保存前にご確認ください</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>非表示({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>レビューを読み込み中...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>ローカルのマップがサーバーのマップと異なります</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>変換中にマップが更新されました。もう一度お試しください</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>レビューは元のマップで行う必要があります</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>このマップの新しいバージョンがアップロードされました</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>そのレビューまたはフラグは、もう存在しません</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>レビューはまだありません</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>このマップは現在レビューできません</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>すべての変更は、すでにフラグ済みです</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>変換するものがありません。ローカルのマップはサーバーのマップと一致しています</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>コピーはマップの古いバージョンです</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>コピーがサーバーのマップと一致しなくなりました</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>自分のマップはレビューできません</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0}(自分)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>レビュー</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>レビュー中</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>レビューを削除しました</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>フラグ数の上限に達しました</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>レビューが上限に達しました({0}個のフラグ)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>レビューを非表示にしました</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>レビューを送信しました</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>レビューを表示しました</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>この難易度はサーバーにありません</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>レビュー中(v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>このマップではレビューを利用できません</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>アップロード済みのマップのみレビューできます</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>回答済みのフラグを表示</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>マップをレビューするにはサインインしてください</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>レビューの閲覧と投稿にはサインインが必要です</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>レビューを開始</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>レビューはまだ読み込み中です</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>レビューを終了</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>送信</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>このバージョン</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>再表示</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>不明なプレイヤー</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>未送信のフラグ{0}個</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>未送信のフラグ1個</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>現在、フラグを送信できません</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>更新するとコピーが上書きされ、{0}の保存されていない変更が失われます</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>コピーを更新</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>{0}を更新中</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>問題が発生しました。しばらくしてからもう一度お試しください</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>自分のレビュー</value>
+  </data>
+</root>

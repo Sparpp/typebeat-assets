@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,84 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>mga notipikasyon</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Na-log out ka dahil sa pagbabago sa account mo. Mag-log in muli</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>naghihintay sa'yo</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>May aksyong naantala dahil sa lumabas na dialog</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Mga nagaganap na gawain</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Na-log out ka sa device na ito dahil sa pag-login sa account mo sa ibang device</value>
   </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Alisin lahat</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Ikaw ay low bat na. I-charge ang iyong gamit para maiwasan ang pagka-abala habang nasa gameplay.</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Ang iyong game volume ay masyadong mababa para marinig ang laro. Pindutin dito para ibalik sa orihinal na volume.</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Ang kasalukuyang ruleset ay walang magagamit na autoplay na mod!</value>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Naputol ang koneksyon sa online services. Limitado ang magiging gamit ng type!beat</value>
   </data>
   <data name="audio_playback_issue" xml:space="preserve">
-    <value>Ang osu! ay mukhang hindi nakakapag-tugtog ng audio ng tama.
+    <value>Mukhang hindi makapag-play ng audio nang tama ang type!beat.
 
-Pakisubukang baguhin ang iyong audio device sa isang gumaganang setting.</value>
+Subukang ilipat ang audio device sa gumaganang setting.</value>
   </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Kasalukuyang hindi pinagana ang overlay ng iskor. Maari mo itong i-toggle sa pamamagitan ng pagpindot sa {0}.</value>
+  <data name="battery_low" xml:space="preserve">
+    <value>Mahina na ang baterya mo! I-charge ang device para walang aberya sa gameplay</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>Ang URL na {0} ay may hindi suportado o mapanganib na protocol at hindi bubuksan.</value>
+  <data name="clear_all" xml:space="preserve">
+    <value>Burahin lahat</value>
   </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Ang mga kasunod na mensahe ay nai-log. I-click upang tingnan ang log na mga file.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Sinisimulan ang pag-import ng mga koleksyon...</value>
   </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Hindi pinapagana ang pagsuporta sa tablet dahil sa error: "{0}"</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Na-import ang {0} koleksyon</value>
   </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Nakatagpo ng babala sa tablet, maaaring hindi gumana nang tama ang iyong tablet. Mag-click dito para sa isang listahan ng lahat ng mga tablet na sinusuportahan.</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Na-import ang {0} sa {1} koleksyon</value>
   </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Ang uri ng link na ito ay hindi pa suportado!</value>
-  </data>
-  <data name="private_message_received" xml:space="preserve">
-    <value>Nakatanggap ka ng pribadong mensahe mula kay '{0}'. I-click para basahin ito!</value>
-  </data>
-  <data name="your_name_was_mentioned" xml:space="preserve">
-    <value>Ang iyong pangalan ay binanggit sa chat ni '{0}'. I-click para malaman kung bakit!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>Inimbitahan ka ni {0} sa multiplayer na laban na "{1}"! I-click para sumali.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Wala kang beatmap para sa replay na ito.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Dina-download ang {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Nagda-download ng nawawalang beatmap para sa replay na ito...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Ang iyong lokal na kopya ng beatmap para sa replay na ito ay mukhang iba kaysa sa inaasahan. Maaaring kailanganin mong i-update o muling i-download ito.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Tumatakbo ka na ngayon sa osu! {0}.
-I-click para makita kung ano ang bago!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Ang update ay handa nang i-install. I-click upang i-restart!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Hindi ito ang opisyal na build ng laro. Ang mga iskor ay hindi maisusumite at ang mga ibang online na mga sistema ay maaaring hindi gumana ayon sa nilalayon.</value>
+    <value>Dina-download ang kulang na beatmap para sa replay na ito...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
-    <value>Nagda-download ng update...</value>
+    <value>Dina-download ang update...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Hindi nagpapabilis ang pagpapatakbo ng type!beat bilang {0}, maaari itong makasira ng integrations at may panganib sa seguridad. Patakbuhin ang laro bilang normal na user</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Nagkaroon ng tablet warning, maaaring hindi gumana nang tama ang tablet mo. I-click dito para sa listahan ng lahat ng suportadong tablet</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Awtomatikong naiulat sa dev team ang error na ito</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Na-export ang {0}! I-click para tingnan</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Ine-export ang {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Masyadong mahina ang volume ng laro para may marinig! I-click dito para ibalik</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>naghihintay sa 'yo</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>mga abiso</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>Inimbitahan ka ni {0} sa multiplayer match na "{1}"! I-click para sumali</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Na-export na ang logs! I-click para tingnan</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Ine-export ang logs...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>Sa macOS, kapag ini-install ang type!beat sa direktoryong hindi /Applications o {0}/Applications, maaaring magka-problema sa pag-update ng laro. Ilipat ang installation sa isa sa mga lokasyong ito</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Mention</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} sa {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Mukhang iba sa inaasahan ang lokal na kopya mo ng beatmap para sa replay na ito. Maaaring kailangan mo itong i-update o i-download muli</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Wala ka ng beatmap para sa replay na ito</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Babalik agad ang multiplayer server...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Magre-restart ang multiplayer server sa {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Walang autoplay mod ang kasalukuyang ruleset!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Binabasa ang mga koleksyon...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Mga tumatakbong gawain</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Naka-disable ngayon ang score overlay. Maaari mo itong i-toggle sa pagpindot ng {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Na-save ang screenshot! I-click para tingnan.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Masyadong mabilis ang pag-upload mo ng mga screenshot!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Hindi na-upload ang screenshot</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Na-upload na ang screenshot! Nakopya ang link sa clipboard</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>May mga kasunod na mensaheng na-log. I-click para tingnan ang log files</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Dini-disable ang tablet support dahil sa error: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Hindi pa suportado ang uri ng link na ito!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>May hindi suportado o mapanganib na protocol ang URL na {0} kaya hindi ito bubuksan</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>May nakitang mas bagong release ng type!beat ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>I-click dito para i-download ang bagong bersyon, na maaaring i-install sa ibabaw ng kasalukuyang installation mo</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Magtanong sa package manager / provider mo para ma-update ang type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Handa nang i-install ang update. I-click para mag-restart!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Ina-upload ang screenshot...</value>
   </data>
 </root>

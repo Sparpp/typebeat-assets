@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,40 +7,37 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="maintenance_section_header" xml:space="preserve">
-    <value>Manutenzione</value>
+  <data name="all_beatmaps_up_to_date" xml:space="preserve">
+    <value>Tutte le tue beatmap sono aggiornate</value>
   </data>
-  <data name="select_directory" xml:space="preserve">
-    <value>Seleziona cartella</value>
+  <data name="all_offsets_reset" xml:space="preserve">
+    <value>Tutti gli offset sono stati reimpostati!</value>
   </data>
-  <data name="migration_in_progress" xml:space="preserve">
-    <value>Migrazione in corso</value>
+  <data name="beatmap_update_check_unavailable" xml:space="preserve">
+    <value>Impossibile contattare il server</value>
   </data>
-  <data name="migration_description" xml:space="preserve">
-    <value>Potrebbe richiedere alcuni minuti in base alla velocità del disco.</value>
+  <data name="beatmaps_updated" xml:space="preserve">
+    <value>Aggiornate {0} beatmap su {1}</value>
   </data>
-  <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>Evita di interagire con il gioco!</value>
-  </data>
-  <data name="select_new_location" xml:space="preserve">
-    <value>Seleziona un nuovo percorso</value>
-  </data>
-  <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>Il percorso selezionato sembra avere già un'installazione di osu!. Vuoi utilizzare quei dati? osu! verrà riavviato.</value>
-  </data>
-  <data name="delete_all_beatmaps" xml:space="preserve">
-    <value>Elimina TUTTE le beatmap</value>
+  <data name="checking_beatmaps_for_updates" xml:space="preserve">
+    <value>Controllo aggiornamenti ({0} di {1})</value>
   </data>
   <data name="delete_all_beatmap_videos" xml:space="preserve">
     <value>Elimina TUTTI i video delle beatmap</value>
   </data>
-  <data name="reset_all_offsets" xml:space="preserve">
-    <value>Azzera TUTTI gli offset delle beatmap</value>
+  <data name="delete_all_beatmaps" xml:space="preserve">
+    <value>Elimina TUTTE le beatmap</value>
+  </data>
+  <data name="delete_all_collections" xml:space="preserve">
+    <value>Elimina TUTTE le collezioni</value>
+  </data>
+  <data name="delete_all_mod_presets" xml:space="preserve">
+    <value>Elimina TUTTI i preset di mod</value>
   </data>
   <data name="delete_all_scores" xml:space="preserve">
     <value>Elimina TUTTI i punteggi</value>
@@ -94,8 +45,47 @@
   <data name="delete_all_skins" xml:space="preserve">
     <value>Elimina TUTTE le skin</value>
   </data>
-  <data name="delete_all_collections" xml:space="preserve">
-    <value>Elimina TUTTE le collezioni</value>
+  <data name="deleted_all_collections" xml:space="preserve">
+    <value>Tutte le collezioni sono state eliminate!</value>
+  </data>
+  <data name="deleted_all_mod_presets" xml:space="preserve">
+    <value>Tutti i preset di mod sono stati eliminati!</value>
+  </data>
+  <data name="locally_modified_beatmaps_skipped" xml:space="preserve">
+    <value>{0} mappe con modifiche locali saltate</value>
+  </data>
+  <data name="maintenance_section_header" xml:space="preserve">
+    <value>Manutenzione</value>
+  </data>
+  <data name="migration_description" xml:space="preserve">
+    <value>Potrebbe richiedere qualche minuto, a seconda della velocità dei dischi</value>
+  </data>
+  <data name="migration_in_progress" xml:space="preserve">
+    <value>Migrazione in corso</value>
+  </data>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>Nessuna collezione da eliminare!</value>
+  </data>
+  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
+    <value>Nessun preset di mod da eliminare!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>Nessun preset di mod da ripristinare!</value>
+  </data>
+  <data name="no_videos_found_to_delete" xml:space="preserve">
+    <value>Nessun video da eliminare!</value>
+  </data>
+  <data name="prohibited_interact_during_migration" xml:space="preserve">
+    <value>Evita di interagire con il gioco!</value>
+  </data>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>Reimposta TUTTI gli offset delle beatmap</value>
+  </data>
+  <data name="reset_all_settings" xml:space="preserve">
+    <value>Ripristina impostazioni predefinite</value>
+  </data>
+  <data name="reset_all_settings_confirmation" xml:space="preserve">
+    <value>Ripristinare tutte le impostazioni predefinite?</value>
   </data>
   <data name="restore_all_hidden_difficulties" xml:space="preserve">
     <value>Ripristina tutte le difficoltà nascoste</value>
@@ -103,37 +93,25 @@
   <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
     <value>Ripristina tutte le beatmap eliminate di recente</value>
   </data>
-  <data name="delete_all_mod_presets" xml:space="preserve">
-    <value>Elimina TUTTI i gruppi di mod</value>
-  </data>
   <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>Ripristina tutti i gruppi di mod eliminati di recente</value>
-  </data>
-  <data name="deleted_all_collections" xml:space="preserve">
-    <value>Collezioni cancellate!</value>
-  </data>
-  <data name="no_collections_found_to_delete" xml:space="preserve">
-    <value>Nessuna collezione da eliminare!</value>
-  </data>
-  <data name="deleted_all_mod_presets" xml:space="preserve">
-    <value>Gruppi di mod cancellati!</value>
-  </data>
-  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
-    <value>Nessun gruppo di mod da eliminare!</value>
+    <value>Ripristina tutti i preset di mod eliminati di recente</value>
   </data>
   <data name="restored_all_deleted_mod_presets" xml:space="preserve">
-    <value>Ripristinati tutti i gruppi di mod!</value>
+    <value>Tutti i preset di mod eliminati sono stati ripristinati!</value>
   </data>
-  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
-    <value>Nessun gruppo di mod da ripristinare!</value>
+  <data name="select_directory" xml:space="preserve">
+    <value>Seleziona cartella</value>
   </data>
-  <data name="stable_directory_select_header" xml:space="preserve">
-    <value>Seleziona il percorso d'installazione di osu!stable</value>
+  <data name="select_new_location" xml:space="preserve">
+    <value>Seleziona una nuova posizione</value>
   </data>
-  <data name="all_offsets_reset" xml:space="preserve">
-    <value>Tutti gli offset sono stati azzerati!</value>
+  <data name="target_directory_already_installed_osu" xml:space="preserve">
+    <value>La cartella di destinazione sembra contenere già un'installazione di type!beat. Usare quei dati? type!beat si riavvierà</value>
   </data>
-  <data name="no_videos_found_to_delete" xml:space="preserve">
-    <value>Nessun video trovato da eliminare!</value>
+  <data name="update_all_beatmaps" xml:space="preserve">
+    <value>Aggiorna tutte le beatmap</value>
+  </data>
+  <data name="updating_beatmaps" xml:space="preserve">
+    <value>Aggiornamento beatmap ({0} di {1})</value>
   </data>
 </root>

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} wird bereits aktualisiert</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Deine Änderungen basieren auf v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Deine Änderungen basieren auf einer älteren Version</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Weiter</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Änderungen konnten nicht umgewandelt werden</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Lokale Änderungen in Markierungen umwandeln</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Deine Änderungen basieren auf einer älteren Version dieser Map. Beim Umwandeln wird daher auch markiert, was der Mapper seitdem geändert hat, als sollte es rückgängig gemacht werden. Trotzdem umwandeln?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Diese Art von Map kann nicht umgewandelt werden</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} Änderungen waren bereits markiert</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 Änderung war bereits markiert</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>Maximale Markierungsanzahl erreicht, {0} Änderungen ausgelassen</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Maximale Markierungsanzahl erreicht, 1 Änderung ausgelassen</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} Markierungen aus deinen Änderungen erstellt</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 Markierung aus deinen Änderungen erstellt</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Lokale Änderungen werden umgewandelt...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Meine Prüfung löschen</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Prüfung von {0} löschen?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Deine Prüfung löschen?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Löschen</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Diese Schwierigkeit gehört nicht mehr zur Map</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Nur hochgeladene Schwierigkeiten können geprüft werden</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Änderungen verwerfen</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Deine Kopie mit der Map vom Server überschreiben? Deine Änderungen gehen verloren</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} Markierungen wurden entfernt</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 Markierung wurde entfernt</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Frühere Versionen ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Map wird abgerufen...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Map wird abgerufen ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} Markierungen</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 Markierung</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Markierung aktualisiert</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Als behoben markiert</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Markierung verschoben. Reiche deine Prüfung ein, um sie erneut zu senden</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Markierung wieder geöffnet</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Markierung zurückgezogen</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Als "Wird nicht behoben" markiert</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Deine ungespeicherten Änderungen bleiben erhalten</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Ungespeicherte Änderungen wiederhergestellt</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Ungespeicherte Änderungen wiederhergestellt, aber diese Schwierigkeit hat sich seitdem geändert. Prüfe sie vor dem Speichern</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Ausgeblendet ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Ausblenden</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Prüfungen werden geladen...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Deine lokale Map weicht von der Map auf dem Server ab</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Die Map wurde während der Umwandlung aktualisiert, versuche es erneut</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Die Prüfung muss auf der Original-Map erfolgen</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Eine neuere Version dieser Map wurde hochgeladen</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Diese Prüfung oder Markierung existiert nicht mehr</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Noch keine Prüfungen</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Diese Map kann derzeit nicht geprüft werden</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Alle deine Änderungen sind bereits markiert</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nichts umzuwandeln, deine lokale Map entspricht der Map auf dem Server</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Deine Kopie ist eine ältere Version der Map</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Deine Kopie entspricht nicht mehr der Map auf dem Server</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Du kannst deine eigene Map nicht prüfen</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (du)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>prüfen</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>Prüfung läuft</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Prüfung gelöscht</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>maximale Markierungsanzahl erreicht</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Deine Prüfung ist voll ({0} Markierungen)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Prüfung ausgeblendet</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Prüfung gesendet</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Prüfung eingeblendet</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Diese Schwierigkeit ist nicht auf dem Server</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>Prüfung läuft (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Für diese Map sind keine Prüfungen verfügbar</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Nur hochgeladene Maps können geprüft werden</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Beantwortete Markierungen anzeigen</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Melde dich an, um Maps zu prüfen</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Melde dich an, um Prüfungen zu sehen und zu schreiben</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Prüfung starten</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Prüfungen werden noch geladen</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Prüfung beenden</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Einreichen</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Diese Version</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Erneut versuchen</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Einblenden</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Unbekannter Spieler</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} ungesendete Markierungen</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 ungesendete Markierung</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Deine Markierungen können gerade nicht gesendet werden</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Beim Aktualisieren wird deine Kopie überschrieben und deine ungespeicherten Änderungen an {0} gehen verloren</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Meine Kopie aktualisieren</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>{0} wird aktualisiert</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Etwas ist schiefgelaufen. Versuche es gleich noch einmal</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Deine Prüfung</value>
+  </data>
+</root>

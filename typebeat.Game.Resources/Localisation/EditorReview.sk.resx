@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} sa už aktualizuje</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Zrušiť</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Tvoje zmeny vychádzajú z v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Tvoje zmeny vychádzajú zo staršej verzie</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Pokračovať</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Zmeny sa nepodarilo previesť</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Previesť lokálne zmeny na príznaky posúdenia</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Tvoje zmeny vychádzajú zo staršej verzie tejto mapy, takže prevod označí aj to, čo mapper odvtedy zmenil, akoby sa to malo vrátiť. Previesť aj tak?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Tento druh mapy sa nedá previesť</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} zmien už bolo označených</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 zmena už bola označená</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>dosiahnutý max. limit príznakov, {0} zmien vynechaných</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>dosiahnutý max. limit príznakov, 1 zmena vynechaná</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>Z tvojich zmien bolo vytvorených {0} príznakov</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>Z tvojich zmien bol vytvorený 1 príznak</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Prevádzajú sa tvoje lokálne zmeny...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Odstrániť moje posúdenie</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Odstrániť posúdenie používateľa {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Odstrániť tvoje posúdenie?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Odstrániť</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Táto obtiažnosť už nie je súčasťou mapy</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Posúdiť sa dajú len nahrané obtiažnosti</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Zahodiť zmeny</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Prepísať tvoju kópiu mapou zo servera? Tvoje zmeny sa stratia</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Odstránených príznakov: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Odstránený bol 1 príznak</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Staršie verzie ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Načítava sa mapa...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Načítava sa mapa ({0} %)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} príznakov</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 príznak</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Príznak aktualizovaný</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Označené ako opravené</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Príznak presunutý. Ak ho chceš poslať znova, odošli svoje posúdenie</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Príznak znova otvorený</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Príznak stiahnutý</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Označené ako neopraviť</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Tvoje neuložené zmeny sú zachované</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Neuložené zmeny obnovené</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Neuložené zmeny obnovené, ale táto obtiažnosť sa odvtedy zmenila, preto ich pred uložením skontroluj</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Skryté ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Skryť</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Načítavajú sa posúdenia...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Tvoja lokálna mapa sa líši od mapy na serveri</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Mapa sa počas prevodu aktualizovala, skús to znova</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Posúdenie sa musí robiť na pôvodnej mape</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Bola nahraná novšia verzia tejto mapy</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Toto posúdenie alebo príznak už neexistuje</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Zatiaľ žiadne posúdenia</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Túto mapu sa momentálne nedá posúdiť</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Všetky tvoje zmeny sú už označené</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nie je čo previesť, tvoja lokálna mapa sa zhoduje s mapou na serveri</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Tvoja kópia je staršia verzia mapy</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Tvoja kópia už nezodpovedá mape na serveri</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Nemôžeš posudzovať vlastnú mapu</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (ty)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>posúdiť</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>posudzuje sa</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Posúdenie odstránené</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>dosiahnutý max. limit príznakov</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tvoje posúdenie je plné ({0} príznakov)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Posúdenie skryté</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Posúdenie odoslané</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Posúdenie zobrazené</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Táto obtiažnosť nie je na serveri</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>posudzuje sa (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Posúdenia nie sú pre túto mapu dostupné</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Posúdiť sa dajú len nahrané mapy</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Zobraziť zodpovedané príznaky</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Na posudzovanie máp je potrebné prihlásenie</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Na zobrazenie a písanie posúdení je potrebné prihlásenie</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Začať posúdenie</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Posúdenia sa ešte načítavajú</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Ukončiť posudzovanie</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Odoslať</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Táto verzia</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Skúsiť znova</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Zrušiť skrytie</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Neznámy hráč</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} neodoslaných príznakov</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 neodoslaný príznak</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Tvoje príznaky sa momentálne nedajú odoslať</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Aktualizácia prepíše tvoju kópiu a stratíš neuložené zmeny v: {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Aktualizovať moju kópiu</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Aktualizuje sa {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Niečo sa pokazilo, o chvíľu to skús znova</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tvoje posúdenie</value>
+  </data>
+</root>

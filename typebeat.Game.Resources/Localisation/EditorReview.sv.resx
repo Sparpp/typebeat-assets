@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} uppdateras redan</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Ändringarna utgår från v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Ändringarna utgår från en äldre version</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Fortsätt</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Kunde inte konvertera ändringarna</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Konvertera lokala ändringar till granskningsflaggor</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Ändringarna utgår från en äldre version av kartan, så konverteringen flaggar också det som mapparen ändrat sedan dess, som om det borde ångras. Konvertera ändå?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Denna typ av karta kan inte konverteras</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} ändringar var redan flaggade</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 ändring var redan flaggad</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>maxgränsen för flaggor nådd, {0} ändringar utelämnades</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>maxgränsen för flaggor nådd, 1 ändring utelämnades</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} flaggor skapades från ändringarna</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 flagga skapades från ändringarna</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Konverterar lokala ändringar...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Ta bort min granskning</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Ta bort granskningen från {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Ta bort granskningen?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Ta bort</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Denna svårighetsgrad ingår inte längre i kartan</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Bara uppladdade svårighetsgrader kan granskas</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Förkasta ändringar</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Skriva över den lokala kopian med serverns karta? Ändringarna går förlorade</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} flaggor togs bort</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 flagga togs bort</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Tidigare versioner ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Hämtar kartan...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Hämtar kartan ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} flaggor</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 flagga</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Flaggan uppdaterad</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Markerad som åtgärdad</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Flaggan flyttad. Skicka granskningen igen för att skicka den på nytt</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Flaggan öppnad igen</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Flaggan återkallad</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Markerad som åtgärdas inte</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Osparade ändringar behålls</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Osparade ändringar återställda</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Osparade ändringar återställda, men svårighetsgraden har ändrats sedan dess, så kontrollera dem före sparning</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Dolda ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Dölj</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Laddar granskningar...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Den lokala kartan skiljer sig från serverns karta</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Kartan uppdaterades under konverteringen, försök igen</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Granskning måste göras på originalkartan</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>En nyare version av kartan laddades upp</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Granskningen eller flaggan finns inte längre</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Inga granskningar än</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Kartan kan inte granskas just nu</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Alla ändringar är redan flaggade</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Inget att konvertera, den lokala kartan matchar serverns karta</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Kopian är en äldre version av kartan</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Kopian matchar inte längre serverns karta</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Egna kartor kan inte granskas</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (egen)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>granska</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>granskar</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Granskningen borttagen</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>maxgränsen för flaggor nådd</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Granskningen är full ({0} flaggor)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Granskningen dold</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Granskningen skickad</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Granskningen visas</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Denna svårighetsgrad finns inte på servern</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>granskar nu (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Granskningar är inte tillgängliga för denna karta</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Bara uppladdade kartor kan granskas</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Visa besvarade flaggor</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Logga in för att granska kartor</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Logga in för att se och skriva granskningar</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Starta en granskning</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Granskningar laddas fortfarande</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Avsluta granskning</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Skicka</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Denna version</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Försök igen</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Visa igen</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Okänd spelare</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} osända flaggor</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 osänd flagga</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Flaggorna kan inte skickas just nu</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Uppdateringen skriver över kopian och osparade ändringar på {0} går förlorade</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Uppdatera kopian</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Uppdaterar {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Något gick fel. Försök igen om en stund</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Min granskning</value>
+  </data>
+</root>

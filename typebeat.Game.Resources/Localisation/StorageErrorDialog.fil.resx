@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="location_is_empty" xml:space="preserve">
+    <value>Walang laman ang tinukoy na lokasyon ng data ng type!beat ("{0}"). Kung inilipat mo ang mga file, isara ang type!beat at ibalik ang mga ito</value>
+  </data>
+  <data name="location_is_not_accessible" xml:space="preserve">
+    <value>Hindi ma-access ang tinukoy na lokasyon ng data ng type!beat ("{0}"). Kung nasa external storage ito, ikonekta muli ang device at subukang muli</value>
+  </data>
+  <data name="reset_to_default_location" xml:space="preserve">
+    <value>I-reset sa default na lokasyon</value>
+  </data>
+  <data name="start_fresh" xml:space="preserve">
+    <value>Magsimula nang bago sa tinukoy na lokasyon</value>
+  </data>
+  <data name="storage_error" xml:space="preserve">
+    <value>Error sa storage ng type!beat</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Subukang muli</value>
+  </data>
+  <data name="use_default_location" xml:space="preserve">
+    <value>Gamitin ang default na lokasyon hanggang sa restart</value>
+  </data>
+</root>

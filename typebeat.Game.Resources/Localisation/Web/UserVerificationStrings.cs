@@ -1,6 +1,3 @@
-﻿// Copyright (c) ppy Pty Ltd <contact@ppy.sh>. Licensed under the MIT Licence.
-// See the LICENCE file in the repository root for full licence text.
-
 using osu.Framework.Localisation;
 
 namespace typebeat.Game.Resources.Localisation.Web
@@ -10,114 +7,29 @@ namespace typebeat.Game.Resources.Localisation.Web
         private const string prefix = @"typebeat.Game.Resources.Localisation.Web.UserVerification";
 
         /// <summary>
-        /// "An email has been sent to {0} with a verification code. Enter the code."
+        /// "If you can't find the email, check your spam folder."
         /// </summary>
-        public static LocalisableString BoxSent(LocalisableString mail) => new TranslatableString(getKey(@"box.sent"), @"An email has been sent to {0} with a verification code. Enter the code.", mail);
-
-        /// <summary>
-        /// "Account Verification"
-        /// </summary>
-        public static LocalisableString BoxTitle => new TranslatableString(getKey(@"box.title"), @"Account Verification");
-
-        /// <summary>
-        /// "Verifying..."
-        /// </summary>
-        public static LocalisableString BoxVerifying => new TranslatableString(getKey(@"box.verifying"), @"Verifying...");
-
-        /// <summary>
-        /// "Issuing new code..."
-        /// </summary>
-        public static LocalisableString BoxIssuing => new TranslatableString(getKey(@"box.issuing"), @"Issuing new code...");
-
-        /// <summary>
-        /// "Make sure to check your spam folder if you can&#39;t find the email."
-        /// </summary>
-        public static LocalisableString BoxInfoCheckSpam => new TranslatableString(getKey(@"box.info.check_spam"), @"Make sure to check your spam folder if you can't find the email.");
-
-        /// <summary>
-        /// "If you can&#39;t access your email or have forgotten what you used, please follow the {0}."
-        /// </summary>
-        public static LocalisableString BoxInfoRecover(LocalisableString link) => new TranslatableString(getKey(@"box.info.recover"), @"If you can't access your email or have forgotten what you used, please follow the {0}.", link);
-
-        /// <summary>
-        /// "email recovery process here"
-        /// </summary>
-        public static LocalisableString BoxInfoRecoverLink => new TranslatableString(getKey(@"box.info.recover_link"), @"email recovery process here");
-
-        /// <summary>
-        /// "You can also {0} or {1}."
-        /// </summary>
-        public static LocalisableString BoxInfoReissue(LocalisableString reissueLink, LocalisableString logoutLink) => new TranslatableString(getKey(@"box.info.reissue"), @"You can also {0} or {1}.", reissueLink, logoutLink);
-
-        /// <summary>
-        /// "request another code"
-        /// </summary>
-        public static LocalisableString BoxInfoReissueLink => new TranslatableString(getKey(@"box.info.reissue_link"), @"request another code");
+        public static LocalisableString BoxInfoCheckSpam => new TranslatableString(getKey(@"box_info_check_spam"), @"If you can't find the email, check your spam folder.");
 
         /// <summary>
         /// "sign out"
         /// </summary>
-        public static LocalisableString BoxInfoLogoutLink => new TranslatableString(getKey(@"box.info.logout_link"), @"sign out");
+        public static LocalisableString BoxInfoLogoutLink => new TranslatableString(getKey(@"box_info_logout_link"), @"sign out");
 
         /// <summary>
-        /// "Please enter the code from your authenticator app."
+        /// "account recovery steps"
         /// </summary>
-        public static LocalisableString BoxTotpHeading => new TranslatableString(getKey(@"box_totp.heading"), @"Please enter the code from your authenticator app.");
+        public static LocalisableString BoxInfoRecoverLink => new TranslatableString(getKey(@"box_info_recover_link"), @"account recovery steps");
 
         /// <summary>
-        /// "You can also {0}."
+        /// "request a new code"
         /// </summary>
-        public static LocalisableString BoxTotpInfoLogoutDefault(LocalisableString link) => new TranslatableString(getKey(@"box_totp.info.logout._"), @"You can also {0}.", link);
+        public static LocalisableString BoxInfoReissueLink => new TranslatableString(getKey(@"box_info_reissue_link"), @"request a new code");
 
         /// <summary>
-        /// "sign out"
+        /// "Type the code shown in your authenticator app"
         /// </summary>
-        public static LocalisableString BoxTotpInfoLogoutLink => new TranslatableString(getKey(@"box_totp.info.logout.link"), @"sign out");
-
-        /// <summary>
-        /// "If you can&#39;t access your app, {0}."
-        /// </summary>
-        public static LocalisableString BoxTotpInfoMailFallbackDefault(LocalisableString link) => new TranslatableString(getKey(@"box_totp.info.mail_fallback._"), @"If you can't access your app, {0}.", link);
-
-        /// <summary>
-        /// "you can verify using email instead"
-        /// </summary>
-        public static LocalisableString BoxTotpInfoMailFallbackLink => new TranslatableString(getKey(@"box_totp.info.mail_fallback.link"), @"you can verify using email instead");
-
-        /// <summary>
-        /// "Verification code expired, new verification email sent."
-        /// </summary>
-        public static LocalisableString ErrorsExpired => new TranslatableString(getKey(@"errors.expired"), @"Verification code expired, new verification email sent.");
-
-        /// <summary>
-        /// "Incorrect verification code."
-        /// </summary>
-        public static LocalisableString ErrorsIncorrectKey => new TranslatableString(getKey(@"errors.incorrect_key"), @"Incorrect verification code.");
-
-        /// <summary>
-        /// "Incorrect verification code. Retry limit exceeded, new verification email sent."
-        /// </summary>
-        public static LocalisableString ErrorsRetriesExceeded => new TranslatableString(getKey(@"errors.retries_exceeded"), @"Incorrect verification code. Retry limit exceeded, new verification email sent.");
-
-        /// <summary>
-        /// "Verification code reissued, new verification email sent."
-        /// </summary>
-        public static LocalisableString ErrorsReissued => new TranslatableString(getKey(@"errors.reissued"), @"Verification code reissued, new verification email sent.");
-
-        /// <summary>
-        /// "Verification code has already been used. Please wait and use a new one."
-        /// </summary>
-        public static LocalisableString ErrorsTotpUsedKey => new TranslatableString(getKey(@"errors.totp_used_key"), @"Verification code has already been used. Please wait and use a new one.");
-
-        /// <summary>
-        /// "Authentication token has been removed, switching to email verification. Verification email has been sent."
-        /// </summary>
-        public static LocalisableString ErrorsTotpGone => new TranslatableString(getKey(@"errors.totp_gone"), @"Authentication token has been removed, switching to email verification. Verification email has been sent.");
-
-        /// <summary>
-        /// "Unknown problem occurred, new verification email sent."
-        /// </summary>
-        public static LocalisableString ErrorsUnknown => new TranslatableString(getKey(@"errors.unknown"), @"Unknown problem occurred, new verification email sent.");
+        public static LocalisableString BoxTotpHeading => new TranslatableString(getKey(@"box_totp_heading"), @"Type the code shown in your authenticator app");
 
         private static string getKey(string key) => $@"{prefix}:{key}";
     }

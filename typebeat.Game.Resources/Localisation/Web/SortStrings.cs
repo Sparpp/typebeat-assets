@@ -1,6 +1,3 @@
-﻿// Copyright (c) ppy Pty Ltd <contact@ppy.sh>. Licensed under the MIT Licence.
-// See the LICENCE file in the repository root for full licence text.
-
 using osu.Framework.Localisation;
 
 namespace typebeat.Game.Resources.Localisation.Web
@@ -12,17 +9,7 @@ namespace typebeat.Game.Resources.Localisation.Web
         /// <summary>
         /// "Sort by"
         /// </summary>
-        public static LocalisableString Default => new TranslatableString(getKey(@"_"), @"Sort by");
-
-        /// <summary>
-        /// "All"
-        /// </summary>
-        public static LocalisableString All => new TranslatableString(getKey(@"all"), @"All");
-
-        /// <summary>
-        /// "Friends"
-        /// </summary>
-        public static LocalisableString Friends => new TranslatableString(getKey(@"friends"), @"Friends");
+        public static LocalisableString Default => new TranslatableString(getKey(@"default"), @"Sort by");
 
         /// <summary>
         /// "Recently active"
@@ -30,14 +17,14 @@ namespace typebeat.Game.Resources.Localisation.Web
         public static LocalisableString LastVisit => new TranslatableString(getKey(@"last_visit"), @"Recently active");
 
         /// <summary>
-        /// "Recent"
+        /// "Newest"
         /// </summary>
-        public static LocalisableString New => new TranslatableString(getKey(@"new"), @"Recent");
+        public static LocalisableString New => new TranslatableString(getKey(@"new"), @"Newest");
 
         /// <summary>
-        /// "Old"
+        /// "Oldest"
         /// </summary>
-        public static LocalisableString Old => new TranslatableString(getKey(@"old"), @"Old");
+        public static LocalisableString Old => new TranslatableString(getKey(@"old"), @"Oldest");
 
         /// <summary>
         /// "Rank"
@@ -53,101 +40,6 @@ namespace typebeat.Game.Resources.Localisation.Web
         /// "Username"
         /// </summary>
         public static LocalisableString Username => new TranslatableString(getKey(@"username"), @"Username");
-
-        /// <summary>
-        /// "Album"
-        /// </summary>
-        public static LocalisableString ArtistTracksAlbum => new TranslatableString(getKey(@"artist_tracks.album"), @"Album");
-
-        /// <summary>
-        /// "Artist"
-        /// </summary>
-        public static LocalisableString ArtistTracksArtist => new TranslatableString(getKey(@"artist_tracks.artist"), @"Artist");
-
-        /// <summary>
-        /// "BPM"
-        /// </summary>
-        public static LocalisableString ArtistTracksBpm => new TranslatableString(getKey(@"artist_tracks.bpm"), @"BPM");
-
-        /// <summary>
-        /// "Genre"
-        /// </summary>
-        public static LocalisableString ArtistTracksGenre => new TranslatableString(getKey(@"artist_tracks.genre"), @"Genre");
-
-        /// <summary>
-        /// "Length"
-        /// </summary>
-        public static LocalisableString ArtistTracksLength => new TranslatableString(getKey(@"artist_tracks.length"), @"Length");
-
-        /// <summary>
-        /// "Relevance"
-        /// </summary>
-        public static LocalisableString ArtistTracksRelevance => new TranslatableString(getKey(@"artist_tracks.relevance"), @"Relevance");
-
-        /// <summary>
-        /// "Title"
-        /// </summary>
-        public static LocalisableString ArtistTracksTitle => new TranslatableString(getKey(@"artist_tracks.title"), @"Title");
-
-        /// <summary>
-        /// "Update"
-        /// </summary>
-        public static LocalisableString ArtistTracksUpdate => new TranslatableString(getKey(@"artist_tracks.update"), @"Update");
-
-        /// <summary>
-        /// "Post time"
-        /// </summary>
-        public static LocalisableString ForumPostsCreated => new TranslatableString(getKey(@"forum_posts.created"), @"Post time");
-
-        /// <summary>
-        /// "Relevance"
-        /// </summary>
-        public static LocalisableString ForumPostsRelevance => new TranslatableString(getKey(@"forum_posts.relevance"), @"Relevance");
-
-        /// <summary>
-        /// "Created"
-        /// </summary>
-        public static LocalisableString ForumTopicsCreated => new TranslatableString(getKey(@"forum_topics.created"), @"Created");
-
-        /// <summary>
-        /// "Star priority"
-        /// </summary>
-        public static LocalisableString ForumTopicsFeatureVotes => new TranslatableString(getKey(@"forum_topics.feature_votes"), @"Star priority");
-
-        /// <summary>
-        /// "Last reply"
-        /// </summary>
-        public static LocalisableString ForumTopicsNew => new TranslatableString(getKey(@"forum_topics.new"), @"Last reply");
-
-        /// <summary>
-        /// "Created"
-        /// </summary>
-        public static LocalisableString TeamsCreated => new TranslatableString(getKey(@"teams.created"), @"Created");
-
-        /// <summary>
-        /// "Relevance"
-        /// </summary>
-        public static LocalisableString TeamsRelevance => new TranslatableString(getKey(@"teams.relevance"), @"Relevance");
-
-        /// <summary>
-        /// "Name"
-        /// </summary>
-        public static LocalisableString TeamsName => new TranslatableString(getKey(@"teams.name"), @"Name");
-
-        /// <summary>
-        /// "Short Name"
-        /// </summary>
-        public static LocalisableString TeamsShortName => new TranslatableString(getKey(@"teams.short-name"), @"Short Name");
-
-        /// <summary>
-        /// "Relevance"
-        /// </summary>
-        public static LocalisableString UsersRelevance => new TranslatableString(getKey(@"users.relevance"), @"Relevance");
-
-        /// <summary>
-        /// "Name"
-        /// </summary>
-        public static LocalisableString UsersUsername => new TranslatableString(getKey(@"users.username"), @"Name");
 
         private static string getKey(string key) => $@"{prefix}:{key}";
     }

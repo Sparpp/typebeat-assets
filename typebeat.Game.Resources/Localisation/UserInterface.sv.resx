@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,105 +7,84 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="user_interface_section_header" xml:space="preserve">
-    <value>Användargränssnitt</value>
+  <data name="currently_online" xml:space="preserve">
+    <value>UserInterface.CurrentlyOnline	Online nu</value>
   </data>
   <data name="cursor_rotation" xml:space="preserve">
-    <value>Rotera muspekaren vid dragning</value>
+    <value>UserInterface.CursorRotation	Rotera muspekaren vid dragning</value>
   </data>
-  <data name="menu_cursor_size" xml:space="preserve">
-    <value>Menymuspekarens storlek</value>
+  <data name="device" xml:space="preserve">
+    <value>UserInterface.Device	Enhet</value>
   </data>
-  <data name="show_menu_tips" xml:space="preserve">
-    <value>Menytips</value>
-  </data>
-  <data name="parallax" xml:space="preserve">
-    <value>Parallax</value>
+  <data name="hold_for_menu" xml:space="preserve">
+    <value>UserInterface.HoldForMenu	håll för meny</value>
   </data>
   <data name="hold_to_confirm_activation_time" xml:space="preserve">
-    <value>Håll-för-att-bekräfta aktiveringstid</value>
+    <value>UserInterface.HoldToConfirmActivationTime	Aktiveringstid för håll för att bekräfta</value>
+  </data>
+  <data name="intro_random" xml:space="preserve">
+    <value>UserInterface.IntroRandom	Slumpa</value>
   </data>
   <data name="main_menu_header" xml:space="preserve">
-    <value>Huvudmeny</value>
+    <value>UserInterface.MainMenuHeader	Huvudmeny</value>
   </data>
-  <data name="interface_voices" xml:space="preserve">
-    <value>Gränssnittsröster</value>
-  </data>
-  <data name="osu_music_theme" xml:space="preserve">
-    <value>osu!-signaturmelodi</value>
-  </data>
-  <data name="intro_sequence" xml:space="preserve">
-    <value>Introsekvens</value>
-  </data>
-  <data name="background_source" xml:space="preserve">
-    <value>Bakgrundskälla</value>
-  </data>
-  <data name="seasonal_backgrounds" xml:space="preserve">
-    <value>Säsongsbakgrunder</value>
-  </data>
-  <data name="not_supporter_note" xml:space="preserve">
-    <value>Ändringar i denna inställning fungerar endast med en aktiv osu!supporter-tagg.</value>
-  </data>
-  <data name="song_select_header" xml:space="preserve">
-    <value>Låtval</value>
-  </data>
-  <data name="right_mouse_scroll" xml:space="preserve">
-    <value>Absolut rullning med höger musknapp</value>
-  </data>
-  <data name="show_converts" xml:space="preserve">
-    <value>Visa omvandlingar</value>
-  </data>
-  <data name="show_converted_beatmaps" xml:space="preserve">
-    <value>Visa konverterade beatmaps</value>
-  </data>
-  <data name="stars_minimum" xml:space="preserve">
-    <value>Visa beatmaps från</value>
-  </data>
-  <data name="stars_maximum" xml:space="preserve">
-    <value>upp till</value>
-  </data>
-  <data name="random_selection_algorithm" xml:space="preserve">
-    <value>Slumpmässighetsalgoritm</value>
+  <data name="menu_cursor_size" xml:space="preserve">
+    <value>UserInterface.MenuCursorSize	Storlek på menymuspekare</value>
   </data>
   <data name="mod_select_hotkey_style" xml:space="preserve">
-    <value>Tangentstil för modval</value>
+    <value>UserInterface.ModSelectHotkeyStyle	Kortkommandostil för modval</value>
   </data>
   <data name="mod_select_text_search_starts_active" xml:space="preserve">
-    <value>Fokusera automatiskt söktextrutan i modval</value>
-  </data>
-  <data name="no_limit" xml:space="preserve">
-    <value>ingen gräns</value>
-  </data>
-  <data name="beatmap_with_storyboard" xml:space="preserve">
-    <value>Beatmap (med storyboard / video)</value>
-  </data>
-  <data name="always_seasonal_backgrounds" xml:space="preserve">
-    <value>Alltid</value>
-  </data>
-  <data name="never_seasonal_backgrounds" xml:space="preserve">
-    <value>Aldrig</value>
-  </data>
-  <data name="sometimes_seasonal_backgrounds" xml:space="preserve">
-    <value>Ibland</value>
-  </data>
-  <data name="mods_sequential_hotkeys" xml:space="preserve">
-    <value>Sekventiell</value>
+    <value>UserInterface.ModSelectTextSearchStartsActive	Fokusera sökfältet automatiskt i modval</value>
   </data>
   <data name="mods_classic_hotkeys" xml:space="preserve">
-    <value>Klassisk</value>
+    <value>UserInterface.ClassicHotkeyStyle	Klassisk</value>
+  </data>
+  <data name="mods_sequential_hotkeys" xml:space="preserve">
+    <value>UserInterface.SequentialHotkeyStyle	Sekventiell</value>
   </data>
   <data name="never_repeat_random" xml:space="preserve">
-    <value>Upprepa aldrig</value>
+    <value>UserInterface.NeverRepeat	Upprepa aldrig</value>
   </data>
-  <data name="true_random" xml:space="preserve">
-    <value>Sann slumpmässig</value>
+  <data name="no_limit" xml:space="preserve">
+    <value>UserInterface.NoLimit	ingen gräns</value>
+  </data>
+  <data name="parallax" xml:space="preserve">
+    <value>UserInterface.Parallax	Parallax</value>
+  </data>
+  <data name="press_for_menu" xml:space="preserve">
+    <value>UserInterface.PressForMenu	tryck för meny</value>
+  </data>
+  <data name="random_selection_algorithm" xml:space="preserve">
+    <value>UserInterface.RandomSelectionAlgorithm	Algoritm för slumpval</value>
   </data>
   <data name="selected_mods" xml:space="preserve">
-    <value>Valda Mods</value>
+    <value>UserInterface.SelectedMods	Valda mods</value>
+  </data>
+  <data name="separate_all_difficulties" xml:space="preserve">
+    <value>UserInterface.SeparateAllDifficulties	Separera alla svårighetsgrader</value>
+  </data>
+  <data name="show_hidden" xml:space="preserve">
+    <value>UserInterface.ShowHidden	Visa dolda</value>
+  </data>
+  <data name="show_menu_tips" xml:space="preserve">
+    <value>UserInterface.ShowMenuTips	Menytips</value>
+  </data>
+  <data name="song_select_header" xml:space="preserve">
+    <value>UserInterface.SongSelectHeader	Låtval</value>
+  </data>
+  <data name="true_random" xml:space="preserve">
+    <value>UserInterface.TrueRandom	Äkta slump</value>
+  </data>
+  <data name="user_interface_section_header" xml:space="preserve">
+    <value>UserInterface.UserInterfaceSectionHeader	Användargränssnitt</value>
+  </data>
+  <data name="user_search" xml:space="preserve">
+    <value>UserInterface.UserSearch	Användarsökning</value>
   </data>
 </root>

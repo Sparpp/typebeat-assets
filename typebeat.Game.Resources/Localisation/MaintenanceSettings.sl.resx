@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,75 +7,111 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="all_beatmaps_up_to_date" xml:space="preserve">
+    <value>Vsi tvoji beatmapi so posodobljeni</value>
+  </data>
+  <data name="all_offsets_reset" xml:space="preserve">
+    <value>Vsi zamiki so ponastavljeni!</value>
+  </data>
+  <data name="beatmap_update_check_unavailable" xml:space="preserve">
+    <value>Strežnik ni dosegljiv</value>
+  </data>
+  <data name="beatmaps_updated" xml:space="preserve">
+    <value>Posodobljenih beatmapov: {0} od {1}</value>
+  </data>
+  <data name="checking_beatmaps_for_updates" xml:space="preserve">
+    <value>Preverjanje posodobitev ({0} od {1})</value>
+  </data>
+  <data name="delete_all_beatmap_videos" xml:space="preserve">
+    <value>Izbriši VSE videe beatmapov</value>
+  </data>
+  <data name="delete_all_beatmaps" xml:space="preserve">
+    <value>Izbriši VSE beatmape</value>
+  </data>
+  <data name="delete_all_collections" xml:space="preserve">
+    <value>Izbriši VSE zbirke</value>
+  </data>
+  <data name="delete_all_mod_presets" xml:space="preserve">
+    <value>Izbriši VSE prednastavitve modov</value>
+  </data>
+  <data name="delete_all_scores" xml:space="preserve">
+    <value>Izbriši VSE rezultate</value>
+  </data>
+  <data name="delete_all_skins" xml:space="preserve">
+    <value>Izbriši VSE preobleke</value>
+  </data>
+  <data name="deleted_all_collections" xml:space="preserve">
+    <value>Vse zbirke so izbrisane!</value>
+  </data>
+  <data name="deleted_all_mod_presets" xml:space="preserve">
+    <value>Vse prednastavitve modov so izbrisane!</value>
+  </data>
+  <data name="locally_modified_beatmaps_skipped" xml:space="preserve">
+    <value>preskočenih {0} mapov z lokalnimi spremembami</value>
+  </data>
   <data name="maintenance_section_header" xml:space="preserve">
     <value>Vzdrževanje</value>
   </data>
-  <data name="select_directory" xml:space="preserve">
-    <value>Izberi mapo</value>
+  <data name="migration_description" xml:space="preserve">
+    <value>To lahko traja nekaj minut, odvisno od hitrosti tvojih diskov</value>
   </data>
   <data name="migration_in_progress" xml:space="preserve">
-    <value>Prenos v poteku</value>
+    <value>Selitev poteka</value>
   </data>
-  <data name="migration_description" xml:space="preserve">
-    <value>To lahko traja nekaj minut, odvisno od hitrosti tvojega diska.</value>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>Ni zbirk za izbris!</value>
+  </data>
+  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
+    <value>Ni prednastavitev modov za izbris!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>Ni prednastavitev modov za obnovitev!</value>
+  </data>
+  <data name="no_videos_found_to_delete" xml:space="preserve">
+    <value>Ni videov za izbris!</value>
   </data>
   <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>Prosimo, da se izogibaš interakciji z igro!</value>
+    <value>Ne uporabljaj igre!</value>
   </data>
-  <data name="failed_cleanup_notification" xml:space="preserve">
-    <value>Nekaterih datotek med migracijo ni bilo mogoče očistiti. S klikom na to obvestilo se bo odprla mapa, tako da lahko stvari ročno počistiš.</value>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>Ponastavi VSE zamike beatmapov</value>
   </data>
-  <data name="select_new_location" xml:space="preserve">
-    <value>Prosimo izberi novo lokacijo</value>
+  <data name="reset_all_settings" xml:space="preserve">
+    <value>Ponastavi nastavitve na privzete</value>
   </data>
-  <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>Zdi se, da je v ciljni mapi že nameščen osu! Uporabimo te podatke?</value>
-  </data>
-  <data name="restart_and_re_open_required_for_completion" xml:space="preserve">
-    <value>Za dokončanje te operacije se bo osu! zaprl. Ponovno ga odpri in uporabi novo lokacijo za podatke.</value>
-  </data>
-  <data name="delete_all_beatmaps" xml:space="preserve">
-    <value>Odstrani VSE beatmape</value>
-  </data>
-  <data name="delete_all_beatmap_videos" xml:space="preserve">
-    <value>Odstrani VSE beatmap videoposnetke</value>
-  </data>
-  <data name="delete_all_scores" xml:space="preserve">
-    <value>Odstrani VSE rezultate</value>
-  </data>
-  <data name="delete_all_skins" xml:space="preserve">
-    <value>Odstrani VSE skin-e</value>
-  </data>
-  <data name="delete_all_collections" xml:space="preserve">
-    <value>Odstrani VSE zbirke</value>
+  <data name="reset_all_settings_confirmation" xml:space="preserve">
+    <value>Ponastavim vse nastavitve na privzete?</value>
   </data>
   <data name="restore_all_hidden_difficulties" xml:space="preserve">
-    <value>Povrni vse skrite težavnosti</value>
+    <value>Obnovi vse skrite težavnosti</value>
   </data>
   <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
-    <value>Povrni vse nedavno odstranjene beatmape</value>
-  </data>
-  <data name="delete_all_mod_presets" xml:space="preserve">
-    <value>Odstrani VSE prednastavitve modifikatorjev</value>
+    <value>Obnovi vse nedavno izbrisane beatmape</value>
   </data>
   <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>Povrni vse nedavno odstranjene prednastavitve modifikatorjev</value>
-  </data>
-  <data name="deleted_all_collections" xml:space="preserve">
-    <value>Vse zbirke so bile odstranjene!</value>
-  </data>
-  <data name="deleted_all_mod_presets" xml:space="preserve">
-    <value>Vse prednastavitve modifikatorjev so bile odstranjene!</value>
+    <value>Obnovi vse nedavno izbrisane prednastavitve modov</value>
   </data>
   <data name="restored_all_deleted_mod_presets" xml:space="preserve">
-    <value>Vse odstranjene prednastavitve modifikatorjev so bile povrnjene!</value>
+    <value>Vse izbrisane prednastavitve modov so obnovljene!</value>
   </data>
-  <data name="stable_directory_select_header" xml:space="preserve">
-    <value>Prosimo izberi lokacijo namestitve osu!stable</value>
+  <data name="select_directory" xml:space="preserve">
+    <value>Izberi imenik</value>
+  </data>
+  <data name="select_new_location" xml:space="preserve">
+    <value>Izberi novo lokacijo</value>
+  </data>
+  <data name="target_directory_already_installed_osu" xml:space="preserve">
+    <value>Ciljni imenik že vsebuje namestitev type!beat. Želiš uporabiti te podatke? type!beat se bo znova zagnal</value>
+  </data>
+  <data name="update_all_beatmaps" xml:space="preserve">
+    <value>Posodobi vse beatmape</value>
+  </data>
+  <data name="updating_beatmaps" xml:space="preserve">
+    <value>Posodabljanje beatmapov ({0} od {1})</value>
   </data>
 </root>

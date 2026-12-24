@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,60 +7,75 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="input_section_header" xml:space="preserve">
-    <value>輸入</value>
+  <data name="action_has_no_key_binding" xml:space="preserve">
+    <value>（無）</value>
+  </data>
+  <data name="apply_new_binding" xml:space="preserve">
+    <value>套用新按鍵</value>
+  </data>
+  <data name="audio_section" xml:space="preserve">
+    <value>音訊</value>
+  </data>
+  <data name="clear_binding_button" xml:space="preserve">
+    <value>清除按鍵設定</value>
   </data>
   <data name="device" xml:space="preserve">
     <value>裝置：{0}</value>
   </data>
-  <data name="global_key_binding_header" xml:space="preserve">
-    <value>全域按鍵</value>
+  <data name="disable_raw_keyboard" xml:space="preserve">
+    <value>停用原始鍵盤輸入</value>
   </data>
-  <data name="overlays_section" xml:space="preserve">
-    <value>遮罩</value>
-  </data>
-  <data name="song_select_section" xml:space="preserve">
-    <value>歌曲選擇</value>
-  </data>
-  <data name="in_game_section" xml:space="preserve">
-    <value>遊戲中</value>
-  </data>
-  <data name="replay_section" xml:space="preserve">
-    <value>圖譜播放器</value>
-  </data>
-  <data name="audio_section" xml:space="preserve">
-    <value>音訊</value>
+  <data name="disable_raw_keyboard_tooltip" xml:space="preserve">
+    <value>若出現漏鍵或重複輸入，請嘗試此選項（需重新啟動）</value>
   </data>
   <data name="editor_section" xml:space="preserve">
     <value>編輯器</value>
   </data>
   <data name="editor_test_play_section" xml:space="preserve">
-    <value>編輯器：試玩</value>
+    <value>測試遊玩</value>
   </data>
-  <data name="reset_section_button" xml:space="preserve">
-    <value>重設區域中所有按鍵綁定設定</value>
+  <data name="global_key_binding_header" xml:space="preserve">
+    <value>全域</value>
+  </data>
+  <data name="input_section_header" xml:space="preserve">
+    <value>輸入</value>
+  </data>
+  <data name="keep_existing_binding" xml:space="preserve">
+    <value>保留原有設定</value>
+  </data>
+  <data name="key_binding_conflict_detected" xml:space="preserve">
+    <value>所選按鍵與現有的按鍵設定衝突</value>
+  </data>
+  <data name="key_binding_panel_description" xml:space="preserve">
+    <value>自訂按鍵！</value>
   </data>
   <data name="key_binding_panel_header" xml:space="preserve">
     <value>按鍵設定</value>
   </data>
-  <data name="key_binding_panel_description" xml:space="preserve">
-    <value>自訂按鍵設定！</value>
+  <data name="keyboard" xml:space="preserve">
+    <value>鍵盤</value>
   </data>
-  <data name="key_binding_conflict_detected" xml:space="preserve">
-    <value>欲選取的按鍵綁定與另一個已有的按鍵綁定相衝突。</value>
+  <data name="overlays_section" xml:space="preserve">
+    <value>浮動面板</value>
   </data>
-  <data name="keep_existing_binding" xml:space="preserve">
-    <value>保持舊的綁定</value>
+  <data name="press_akey_combination_to" xml:space="preserve">
+    <value>按下按鍵組合以設定新按鍵...</value>
   </data>
-  <data name="apply_new_binding" xml:space="preserve">
-    <value>套用新的修改</value>
+  <data name="replay_section" xml:space="preserve">
+    <value>重播</value>
   </data>
-  <data name="action_has_no_key_binding" xml:space="preserve">
-    <value>(無)</value>
+  <data name="reset_section_button" xml:space="preserve">
+    <value>重設此區所有按鍵設定</value>
+  </data>
+  <data name="restart_to_apply" xml:space="preserve">
+    <value>重新啟動遊戲後生效</value>
+  </data>
+  <data name="song_select_section" xml:space="preserve">
+    <value>選歌</value>
   </data>
 </root>

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} sedang diperbarui</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Perubahanmu berawal dari v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Perubahanmu berawal dari versi lama</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Lanjut</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Gagal mengonversi perubahanmu</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Konversi perubahan lokal menjadi tanda tinjauan</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Perubahanmu berawal dari versi lama map ini, jadi konversi juga akan menandai apa yang diubah mapper sejak itu, seolah-olah harus dibatalkan. Tetap konversi?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Map jenis ini tidak bisa dikonversi</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} perubahan sudah ditandai</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 perubahan sudah ditandai</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>batas maks tanda tercapai, {0} perubahan dilewati</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>batas maks tanda tercapai, 1 perubahan dilewati</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} tanda dibuat dari perubahanmu</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 tanda dibuat dari perubahanmu</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Mengonversi perubahan lokalmu...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Hapus tinjauanku</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Hapus tinjauan {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Hapus tinjauanmu?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Tingkat kesulitan ini tidak lagi menjadi bagian dari map</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Hanya tingkat kesulitan yang sudah diunggah yang bisa ditinjau</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Buang perubahan</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Timpa salinanmu dengan map dari server? Perubahanmu akan hilang</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} tanda dihapus</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 tanda dihapus</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Versi sebelumnya ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Mengambil map...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Mengambil map ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} tanda</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 tanda</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Tanda diperbarui</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Ditandai sudah diperbaiki</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Tanda dipindahkan. Kirim tinjauanmu untuk mengirimnya lagi</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Tanda dibuka kembali</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Tanda ditarik</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Ditandai tidak akan diperbaiki</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Perubahanmu yang belum disimpan dipertahankan</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Perubahan yang belum disimpan dipulihkan</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Perubahan yang belum disimpan dipulihkan, tetapi tingkat kesulitan ini sudah berubah sejak itu, jadi periksa dulu sebelum menyimpan</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Tersembunyi ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Sembunyikan</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Memuat tinjauan...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Map lokalmu berbeda dengan map di server</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Map diperbarui saat konversi, coba lagi</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Tinjauan harus dilakukan pada map asli</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Versi map yang lebih baru telah diunggah</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Tinjauan atau tanda itu sudah tidak ada</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Belum ada tinjauan</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Map ini tidak bisa ditinjau saat ini</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Semua perubahanmu sudah ditandai</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Tidak ada yang perlu dikonversi, map lokalmu sama dengan map di server</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Salinanmu adalah versi lama dari map ini</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Salinanmu tidak lagi cocok dengan map di server</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Kamu tidak bisa meninjau map sendiri</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (kamu)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>tinjau</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>meninjau</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Tinjauan dihapus</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>batas maks tanda tercapai</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tinjauanmu sudah penuh ({0} tanda)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Tinjauan disembunyikan</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Tinjauan terkirim</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Tinjauan ditampilkan</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Tingkat kesulitan ini tidak ada di server</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>sedang meninjau (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Tinjauan tidak tersedia untuk map ini</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Hanya map yang sudah diunggah yang bisa ditinjau</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Tampilkan tanda yang sudah dijawab</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Masuk untuk meninjau map</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Masuk untuk melihat dan menulis tinjauan</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Mulai tinjauan</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Tinjauan masih dimuat</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Berhenti meninjau</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Versi ini</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Coba lagi</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Tampilkan</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Pemain tak dikenal</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} tanda belum terkirim</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 tanda belum terkirim</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Tandamu tidak bisa dikirim saat ini</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Memperbarui akan menimpa salinanmu dan menghilangkan perubahanmu yang belum disimpan di {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Perbarui salinanku</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Memperbarui {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Terjadi masalah. Coba lagi sebentar lagi</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tinjauanmu</value>
+  </data>
+</root>

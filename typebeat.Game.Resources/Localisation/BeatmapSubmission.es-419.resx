@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,99 +7,69 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_submission_title" xml:space="preserve">
-    <value>Envío de mapas</value>
-  </data>
   <data name="beatmap_submission_description" xml:space="preserve">
-    <value>¡Comparte tu mapa con el mundo!</value>
-  </data>
-  <data name="content_permissions" xml:space="preserve">
-    <value>Permisos del contenido</value>
-  </data>
-  <data name="content_permissions_acknowledgement" xml:space="preserve">
-    <value>Entiendo</value>
-  </data>
-  <data name="frequently_asked_questions" xml:space="preserve">
-    <value>Preguntas frecuentes</value>
-  </data>
-  <data name="submission_settings" xml:space="preserve">
-    <value>Configuración del envío</value>
-  </data>
-  <data name="confirm_submission" xml:space="preserve">
-    <value>¡Enviar mapa!</value>
-  </data>
-  <data name="exporting" xml:space="preserve">
-    <value>Exportando mapa para compatibilidad...</value>
-  </data>
-  <data name="preparing" xml:space="preserve">
-    <value>Preparando para subir...</value>
-  </data>
-  <data name="uploading" xml:space="preserve">
-    <value>Subiendo el contenido del mapa...</value>
-  </data>
-  <data name="finishing" xml:space="preserve">
-    <value>Finalizando...</value>
-  </data>
-  <data name="content_permissions_disclaimer" xml:space="preserve">
-    <value>Antes de continuar, te pedimos que compruebes si el contenido que estás subiendo ha sido autorizado para su subida. Ten en cuenta que eres responsable del contenido que subes a la plataforma y que, en caso de duda, debes pedir permiso a los creadores antes de subirlo.</value>
-  </data>
-  <data name="check_content_usage_guidelines" xml:space="preserve">
-    <value>Consulta las pautas de uso de contenido para obtener más información</value>
-  </data>
-  <data name="beatmap_ranking_criteria" xml:space="preserve">
-    <value>Criterios de clasificación de los mapas</value>
-  </data>
-  <data name="beatmap_ranking_criteria_description" xml:space="preserve">
-    <value>¿No estás seguro de cumplir las pautas? ¡Consulta la lista y acelera el proceso de clasificación!</value>
-  </data>
-  <data name="submission_process" xml:space="preserve">
-    <value>Proceso de envío</value>
-  </data>
-  <data name="submission_process_description" xml:space="preserve">
-    <value>¿No estás seguro del proceso de envío? ¡Consulta el artículo de la wiki!</value>
-  </data>
-  <data name="mapping_help_forum" xml:space="preserve">
-    <value>Foro de ayuda sobre la creación de mapas</value>
-  </data>
-  <data name="mapping_help_forum_description" xml:space="preserve">
-    <value>¿Tienes algunas preguntas sobre el mapping y los envíos? ¡Pregúntalas en los foros!</value>
-  </data>
-  <data name="modding_queues_forum" xml:space="preserve">
-    <value>Foro de las colas de modding</value>
-  </data>
-  <data name="modding_queues_forum_description" xml:space="preserve">
-    <value>¿Tienes problemas para conseguir opiniones? ¡No dudes en pedirlas en las colas de mods!</value>
+    <value>¡Comparte tu beatmap con el mundo!</value>
   </data>
   <data name="beatmap_submission_target_caption" xml:space="preserve">
-    <value>¿Dónde te gustaría publicar tu mapa?</value>
-  </data>
-  <data name="beatmap_submission_target_wip" xml:space="preserve">
-    <value>WIP / Work In Progress (incompleto, no está listo para ser clasificado)</value>
+    <value>¿Dónde quieres publicar tu beatmap?</value>
   </data>
   <data name="beatmap_submission_target_pending" xml:space="preserve">
-    <value>Pendiente (completo, está listo para ser clasificado)</value>
+    <value>Pendiente (completo, listo para clasificar)</value>
   </data>
-  <data name="notify_for_discussion_replies" xml:space="preserve">
-    <value>Recibir notificaciones de las respuestas de las discusiones</value>
+  <data name="beatmap_submission_target_unranked" xml:space="preserve">
+    <value>No clasificado (completo, no pensado para clasificar)</value>
   </data>
-  <data name="load_in_browser_after_submission" xml:space="preserve">
-    <value>Abrir el navegador después del envío</value>
+  <data name="beatmap_submission_target_wip" xml:space="preserve">
+    <value>En progreso / Ayuda (incompleto, no listo para clasificar)</value>
   </data>
-  <data name="legacy_export_disclaimer" xml:space="preserve">
-    <value>Nota: Para que los usuarios de todas las versiones de osu! puedan disfrutar de tu mapa, se exportará en un formato compatible con versiones anteriores. Si bien hemos hecho todo lo posible para garantizar que este proceso mantenga el mapa jugable en su forma prevista, es posible que se pierdan algunos datos relacionados con funciones que las versiones anteriores de osu! no soportan.</value>
+  <data name="beatmap_submission_title" xml:space="preserve">
+    <value>Envío de beatmap</value>
+  </data>
+  <data name="check_content_usage_guidelines" xml:space="preserve">
+    <value>Consulta las pautas de uso de contenido para más información</value>
+  </data>
+  <data name="confirm_submission" xml:space="preserve">
+    <value>¡Enviar beatmap!</value>
+  </data>
+  <data name="content_permissions" xml:space="preserve">
+    <value>Permisos de contenido</value>
+  </data>
+  <data name="content_permissions_acknowledgement" xml:space="preserve">
+    <value>Entendido</value>
+  </data>
+  <data name="content_permissions_disclaimer" xml:space="preserve">
+    <value>Antes de continuar, te pedimos que verifiques si el contenido que vas a subir tiene autorización para ser subido. Ten presente que eres responsable del contenido que subes a la plataforma y, si tienes dudas, ¡debes pedir permiso a sus creadores antes de subirlo!</value>
   </data>
   <data name="empty_beatmaps_cannot_be_submitted" xml:space="preserve">
-    <value>No se pueden enviar mapas vacíos.</value>
+    <value>No se pueden enviar beatmaps vacíos</value>
   </data>
-  <data name="update_beatmap" xml:space="preserve">
-    <value>¡Actualizar mapa!</value>
+  <data name="explicit_content" xml:space="preserve">
+    <value>Este beatmap contiene contenido explícito</value>
   </data>
-  <data name="upload_new_beatmap" xml:space="preserve">
-    <value>¡Subir NUEVO mapa!</value>
+  <data name="exporting" xml:space="preserve">
+    <value>Exportando beatmap por compatibilidad...</value>
+  </data>
+  <data name="finishing" xml:space="preserve">
+    <value>Terminando...</value>
+  </data>
+  <data name="language_must_be_set_before_submission" xml:space="preserve">
+    <value>Primero define el idioma de la canción en configuración</value>
+  </data>
+  <data name="load_in_browser_after_submission" xml:space="preserve">
+    <value>Abrir en el navegador tras el envío</value>
+  </data>
+  <data name="preparing" xml:space="preserve">
+    <value>Preparando la subida...</value>
+  </data>
+  <data name="submission_settings" xml:space="preserve">
+    <value>Ajustes de envío</value>
+  </data>
+  <data name="uploading" xml:space="preserve">
+    <value>Subiendo el contenido del beatmap...</value>
   </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,121 +7,13 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_setup" xml:space="preserve">
-    <value>Configuração do Beatmap</value>
-  </data>
-  <data name="beatmap_setup_description" xml:space="preserve">
-    <value>alterar configurações gerais de seu beatmap</value>
-  </data>
-  <data name="colours_header" xml:space="preserve">
-    <value>Cores</value>
-  </data>
-  <data name="hit_circle_slider_combos" xml:space="preserve">
-    <value>Hit circle / Slider Combos</value>
-  </data>
-  <data name="design_header" xml:space="preserve">
-    <value>Aparência</value>
-  </data>
-  <data name="enable_countdown" xml:space="preserve">
-    <value>Habilitar contagem regressiva</value>
-  </data>
-  <data name="countdown_description" xml:space="preserve">
-    <value>Se ativado, um "Você está pronto? 3, 2, 1, VAI!" A contagem regressiva será inserida no início do beatmap, supondo que haja tempo suficiente para isso.</value>
-  </data>
-  <data name="countdown_speed" xml:space="preserve">
-    <value>Velocidade da contagem regressiva</value>
-  </data>
-  <data name="countdown_offset_description" xml:space="preserve">
-    <value>Se a contagem regressiva estiver fora do tempo, use isso para fazer aparecer uma ou mais batidas mais cedo.</value>
-  </data>
-  <data name="countdown_offset" xml:space="preserve">
-    <value>Offset da contagem regressiva</value>
-  </data>
-  <data name="widescreen_support" xml:space="preserve">
-    <value>Suporte a widescreen</value>
-  </data>
-  <data name="widescreen_support_description" xml:space="preserve">
-    <value>Permita que storyboards utilizem a tela cheia ao invés de uma área 4:3.</value>
-  </data>
-  <data name="epilepsy_warning" xml:space="preserve">
-    <value>Aviso de epilepsia</value>
-  </data>
-  <data name="epilepsy_warning_description" xml:space="preserve">
-    <value>Recomendado se o storyboard ou vídeo contém cenas com cores piscantes rápidas.</value>
-  </data>
-  <data name="letterbox_during_breaks" xml:space="preserve">
-    <value>Letterbox durante pausas</value>
-  </data>
-  <data name="letterbox_during_breaks_description" xml:space="preserve">
-    <value>Adiciona faixas horizontais para uma dar visão cinematográfica durante pausas.</value>
-  </data>
-  <data name="samples_match_playback_rate" xml:space="preserve">
-    <value>Amostras correspondem à taxa de reprodução</value>
-  </data>
-  <data name="samples_match_playback_rate_description" xml:space="preserve">
-    <value>Quando ativado, todas as amostras vão aumentar ou reduzir a velocidade quando mods que alteram a taxa estiverem ativados.</value>
-  </data>
-  <data name="circle_size_description" xml:space="preserve">
-    <value>O tamanho de todos os objetos acertáveis</value>
-  </data>
-  <data name="drain_rate_description" xml:space="preserve">
-    <value>A taxa de drenagem de vida passiva durante o tempo jogável</value>
-  </data>
-  <data name="approach_rate_description" xml:space="preserve">
-    <value>A velocidade em que objetos são mostrados ao jogador</value>
-  </data>
-  <data name="overall_difficulty_description" xml:space="preserve">
-    <value>A dureza da janela de acerto e a dificuldade de objetos especiais (ex: spinners)</value>
-  </data>
-  <data name="tick_rate" xml:space="preserve">
-    <value>Taxa de tick</value>
-  </data>
-  <data name="tick_rate_description" xml:space="preserve">
-    <value>Determina quantos "ticks" são gerados dentro de objetos longos. Taxa de tick de 1 gerará ticks em cada beat, 2 gerará duas vezes por beat e assim por diante.</value>
-  </data>
-  <data name="base_velocity" xml:space="preserve">
-    <value>Velocidade Base </value>
-  </data>
-  <data name="base_velocity_description" xml:space="preserve">
-    <value>A velocidade base do beatmap, afetando coisas como velocidade do slider e a velocidade de rolagem em algumas rulesets.</value>
-  </data>
-  <data name="metadata_header" xml:space="preserve">
-    <value>Metadados</value>
-  </data>
-  <data name="romanised_artist" xml:space="preserve">
-    <value>Artista Romanizado</value>
-  </data>
-  <data name="romanised_title" xml:space="preserve">
-    <value>Título Romanizado</value>
-  </data>
-  <data name="creator" xml:space="preserve">
-    <value>Criador</value>
-  </data>
-  <data name="source" xml:space="preserve">
-    <value>Source</value>
-  </data>
-  <data name="difficulty_name" xml:space="preserve">
-    <value>Nome da dificuldade</value>
-  </data>
-  <data name="resources_header" xml:space="preserve">
-    <value>Recursos</value>
-  </data>
-  <data name="audio_track" xml:space="preserve">
-    <value>Faixa de áudio</value>
-  </data>
-  <data name="custom_sample_sets" xml:space="preserve">
-    <value>Conjuntos de sons personalizados</value>
-  </data>
-  <data name="click_to_select_track" xml:space="preserve">
-    <value>Clique para selecionar uma faixa</value>
-  </data>
-  <data name="click_to_select_background" xml:space="preserve">
-    <value>Clique para selecionar uma imagem de fundo</value>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>Cores de destaque da imagem de fundo do beatmap:</value>
   </data>
   <data name="application_scope_selection_title" xml:space="preserve">
     <value>Aplicar esta mudança a todas as dificuldades?</value>
@@ -176,24 +22,147 @@
     <value>Aplicar a todas as dificuldades</value>
   </data>
   <data name="apply_to_this_difficulty" xml:space="preserve">
-    <value>Apenas aplicar para esta dificuldade</value>
+    <value>Aplicar só a esta dificuldade</value>
   </data>
-  <data name="ruleset" xml:space="preserve">
-    <value>Ruleset ({0})</value>
-  </data>
-  <data name="combo_colour_prefix" xml:space="preserve">
-    <value>Combo</value>
+  <data name="approach_rate_description" xml:space="preserve">
+    <value>A velocidade com que os objetos são apresentados ao jogador</value>
   </data>
   <data name="artist" xml:space="preserve">
     <value>Artista</value>
   </data>
-  <data name="title" xml:space="preserve">
-    <value>Título</value>
+  <data name="audio_track" xml:space="preserve">
+    <value>Faixa de áudio</value>
+  </data>
+  <data name="base_velocity" xml:space="preserve">
+    <value>Velocidade base</value>
+  </data>
+  <data name="base_velocity_description" xml:space="preserve">
+    <value>A velocidade base do beatmap, que afeta coisas como a velocidade dos sliders e a de rolagem em alguns rulesets</value>
+  </data>
+  <data name="beatmap_setup" xml:space="preserve">
+    <value>Configuração do beatmap</value>
+  </data>
+  <data name="beatmap_setup_description" xml:space="preserve">
+    <value>altere as configurações gerais do seu beatmap</value>
+  </data>
+  <data name="circle_size_description" xml:space="preserve">
+    <value>O tamanho de todos os objetos de acerto</value>
+  </data>
+  <data name="click_to_select_background" xml:space="preserve">
+    <value>Clique para selecionar uma imagem de fundo</value>
+  </data>
+  <data name="click_to_select_track" xml:space="preserve">
+    <value>Clique para selecionar uma faixa</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>Clique para selecionar um vídeo</value>
+  </data>
+  <data name="colours_header" xml:space="preserve">
+    <value>Cores</value>
+  </data>
+  <data name="countdown_description" xml:space="preserve">
+    <value>Se ativado, uma contagem "Preparado? 3, 2, 1, JÁ!" será inserida no início do beatmap, se houver tempo suficiente</value>
+  </data>
+  <data name="countdown_offset" xml:space="preserve">
+    <value>Offset da contagem</value>
+  </data>
+  <data name="countdown_offset_description" xml:space="preserve">
+    <value>Se a contagem soar fora do tempo, use isto para antecipá-la em uma ou mais batidas</value>
+  </data>
+  <data name="countdown_speed" xml:space="preserve">
+    <value>Velocidade da contagem</value>
+  </data>
+  <data name="creator" xml:space="preserve">
+    <value>Criador</value>
+  </data>
+  <data name="design_header" xml:space="preserve">
+    <value>Design</value>
   </data>
   <data name="difficulty_header" xml:space="preserve">
     <value>Dificuldade</value>
   </data>
+  <data name="difficulty_name" xml:space="preserve">
+    <value>Nome da dificuldade</value>
+  </data>
   <data name="drag_to_set_background" xml:space="preserve">
-    <value>Arraste uma imagem aqui para definir o plano de fundo do beatmap!</value>
+    <value>Arraste a imagem aqui para definir o fundo do beatmap!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>Arraste o vídeo aqui para definir o vídeo do beatmap!</value>
+  </data>
+  <data name="drain_rate_description" xml:space="preserve">
+    <value>A taxa de perda passiva de vida durante o tempo jogável</value>
+  </data>
+  <data name="enable_countdown" xml:space="preserve">
+    <value>Ativar contagem</value>
+  </data>
+  <data name="epilepsy_warning" xml:space="preserve">
+    <value>Aviso de epilepsia</value>
+  </data>
+  <data name="epilepsy_warning_description" xml:space="preserve">
+    <value>Recomendado se o storyboard ou o vídeo tiver cenas com cores piscando rapidamente</value>
+  </data>
+  <data name="hit_circle_slider_combos" xml:space="preserve">
+    <value>Combos de hit circles / sliders</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="letterbox_during_breaks" xml:space="preserve">
+    <value>Letterbox durante intervalos</value>
+  </data>
+  <data name="letterbox_during_breaks_description" xml:space="preserve">
+    <value>Adiciona barras horizontais para dar um visual de cinema durante intervalos</value>
+  </data>
+  <data name="metadata_header" xml:space="preserve">
+    <value>Metadados</value>
+  </data>
+  <data name="overall_difficulty_description" xml:space="preserve">
+    <value>O rigor das janelas de acerto e a dificuldade de objetos especiais (ex.: spinners)</value>
+  </data>
+  <data name="resources_header" xml:space="preserve">
+    <value>Recursos</value>
+  </data>
+  <data name="romanised_artist" xml:space="preserve">
+    <value>Artista romanizado</value>
+  </data>
+  <data name="romanised_title" xml:space="preserve">
+    <value>Título romanizado</value>
+  </data>
+  <data name="ruleset" xml:space="preserve">
+    <value>Ruleset ({0})</value>
+  </data>
+  <data name="samples_match_playback_rate" xml:space="preserve">
+    <value>Samples acompanham a velocidade</value>
+  </data>
+  <data name="samples_match_playback_rate_description" xml:space="preserve">
+    <value>Se ativado, todos os samples aceleram ou desaceleram quando mods que mudam a velocidade estão ativos</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>Fonte</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>Sincronizar metadados com todas as dificuldades</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>Copia artista, título, fonte e tags para todas as dificuldades</value>
+  </data>
+  <data name="tick_rate" xml:space="preserve">
+    <value>Taxa de ticks</value>
+  </data>
+  <data name="tick_rate_description" xml:space="preserve">
+    <value>Define quantos "ticks" são gerados dentro de objetos longos. Uma taxa de 1 gera ticks a cada batida, 2 geraria dois por batida, e assim por diante</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Título</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>Vídeo</value>
+  </data>
+  <data name="widescreen_support" xml:space="preserve">
+    <value>Suporte a widescreen</value>
+  </data>
+  <data name="widescreen_support_description" xml:space="preserve">
+    <value>Permite que storyboards usem a tela inteira, em vez de ficarem restritos a uma área 4:3</value>
   </data>
 </root>

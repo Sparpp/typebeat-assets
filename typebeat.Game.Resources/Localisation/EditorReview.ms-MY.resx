@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} sedang dikemas kini</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Perubahan anda bermula daripada v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Perubahan anda bermula daripada versi yang lebih lama</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Teruskan</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Tidak dapat menukar perubahan anda</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Tukar perubahan tempatan kepada bendera semakan</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Perubahan anda bermula daripada versi map ini yang lebih lama, jadi penukaran ini turut membenderakan perubahan mapper sejak itu, seolah-olah perlu dibuat asal. Tukar juga?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Map jenis ini tidak boleh ditukar</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>Perubahan yang sudah dibenderakan: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>Perubahan yang sudah ditanda: 1</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>had maks bendera dicapai, perubahan ditinggalkan: {0}</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Had bendera dicapai, perubahan yang ditinggalkan: 1</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>Bendera dicipta daripada perubahan anda: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>Bendera dibuat daripada perubahan anda: 1</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Menukar perubahan tempatan anda...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Padam semakan saya</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Padam semakan {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Padam semakan anda?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Padam</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Kesukaran ini bukan lagi sebahagian daripada map</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Hanya kesukaran yang dimuat naik boleh disemak</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Buang perubahan</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Timpa salinan anda dengan map pelayan? Perubahan anda akan hilang</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Bendera dialih keluar: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Bendera dibuang: 1</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Versi terdahulu ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Mengambil map...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Mengambil map ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>Bendera: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>Bendera: 1</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Bendera dikemas kini</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Ditandakan telah dibetulkan</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Bendera dialihkan. Hantar semakan anda untuk menghantarnya semula</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Bendera dibuka semula</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Bendera ditarik balik</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Ditandakan tidak akan dibetulkan</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Perubahan anda yang belum disimpan dikekalkan</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Perubahan yang belum disimpan dipulihkan</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Perubahan yang belum disimpan dipulihkan, tetapi kesukaran ini telah berubah sejak itu, jadi semaknya sebelum menyimpan</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Tersembunyi ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Sembunyi</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Memuatkan semakan...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Map tempatan anda berbeza daripada map pelayan</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Map dikemas kini semasa penukaran, cuba lagi</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Semakan mesti dibuat pada map asal</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Versi map ini yang lebih baharu telah dimuat naik</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Semakan atau bendera itu tidak lagi wujud</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Belum ada semakan</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Map ini tidak boleh disemak sekarang</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Semua perubahan anda sudah dibenderakan</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Tiada apa untuk ditukar, map tempatan anda sama dengan map pelayan</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Salinan anda ialah versi map yang lebih lama</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Salinan anda tidak lagi sepadan dengan map pelayan</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Anda tidak boleh menyemak map sendiri</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (anda)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>semak</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>menyemak</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Semakan dipadam</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>had maks bendera dicapai</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Semakan anda sudah penuh (bendera: {0})</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Semakan disembunyikan</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Semakan dihantar</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Semakan ditunjukkan</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Kesukaran ini tiada pada pelayan</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>sedang menyemak (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Semakan tidak tersedia untuk map ini</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Hanya map yang dimuat naik boleh disemak</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Tunjuk bendera yang telah dijawab</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Log masuk untuk menyemak map</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Log masuk untuk melihat dan menulis semakan</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Mulakan semakan</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Semakan masih dimuatkan</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Berhenti menyemak</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Hantar</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Versi ini</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Cuba lagi</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Tunjuk</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Pemain tidak dikenali</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>Bendera belum dihantar: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>Bendera belum dihantar: 1</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Bendera anda tidak dapat dihantar sekarang</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Pengemaskinian menimpa salinan anda dan menghilangkan perubahan anda yang belum disimpan pada {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Kemas kini salinan saya</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Mengemas kini {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Sesuatu telah berlaku. Cuba lagi sebentar nanti</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Semakan anda</value>
+  </data>
+</root>

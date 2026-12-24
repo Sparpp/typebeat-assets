@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,47 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Aloitetaan</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Jatka ensiasennusta milloin vain napsauttamalla tätä</value>
+    <value>Jatka ensikäynnistyksen määritystä napsauttamalla missä vaiheessa tahansa</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Ensiasennus</value>
+  <data name="demucs_description" xml:space="preserve">
+    <value>Editorissa voit siirtyä kohtaan Näytä -&gt; Laulun aaltomuoto vaihtaaksesi aaltomuodon näkymän koko äänen ja pelkän laulun välillä. Laulun erottamiseen Demucs-malli on asennettava paikallisesti</value>
   </data>
   <data name="first_run_setup_description" xml:space="preserve">
-    <value>Määritä osu! itsellesi sopivaksi</value>
+    <value>Määritä type!beat sopivaksi itsellesi</value>
+  </data>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Ensikäynnistyksen määritys</value>
+  </data>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Pelinäkymän esiasetus</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Valitse, miltä pelinäkymäsi näyttää. Kaiken voi muuttaa myöhemmin kohdassa Asetukset &gt; Pelinäkymä.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Aloita</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Asenna Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Asenna paikallinen automaattikohdistin</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Automaattikohdistin</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Kun luot mapin, type!beat voi ajoittaa kappaleen sanoituksen äänen mukaan ML-kohdistimella.
+
+Kohdistin toimii omalla koneellasi, se on noin 4-5 Gt:n lataus, ja sen asentaminen kannattaa, jos sinulla on kelvollinen näytönohjain tai nopea suoritin.
+
+Voit asentaa kohdistimen myöhemmin myös Asetuksista.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Suositellut mapit</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>type!beatin käyttöliittymän kokoa voi säätää mieleiseksesi</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>Tervetuloa ensikäynnistyksen määritysoppaaseen!
+
+type!beat on hyvin muokattavissa oleva peli, ja asetuksiin sukeltaminen suoraan voi olla ylivoimaista. Tämä opas auttaa tekemään tärkeimmät valinnat alta pois, jotta ensikokemuksesi on loistava!</value>
   </data>
   <data name="welcome_title" xml:space="preserve">
     <value>Tervetuloa</value>
-  </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Tervetuloa ensiasennusoppaaseen!
-
-osu! on hyvin omaan makuun mukautettava peli, ja suora sukellus asetuksiin voi joskus tuntua ylivoimaiselta. Tämä opas auttaa sinua tekemään tärkeimmät valinnat pois tieltä, jotta ensikokemuksesi olisi mahdollisimman hyvä!</value>
-  </data>
-  <data name="ui_scale_description" xml:space="preserve">
-    <value>osu!n käyttöliittymän voi säätää mieleisen kokoiseksi.</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Toimintatapa</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Pelin oletustoimintatapaan on tehty eräitä muutoksia, joiden tarkoituksena on parantaa pelikokemusta ja tehdä pelaamisesta saavutettavampaa kaikille.
-
-Suosittelemme, että kokeilet uusia oletusasetuksia, mutta jos haluaisit saada asiat tuntumaan enemmän kuten klassisilta osu!n versioilta, voit helposti valita järkeviä oletusarvoja alta.</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Uudet oletusarvot
-</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Klassiset oletusarvot</value>
   </data>
 </root>

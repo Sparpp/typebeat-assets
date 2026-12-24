@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>การเปลี่ยนแปลงของคุณเริ่มจาก v{0}</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>ยกเลิก</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>การเปลี่ยนแปลงของคุณเริ่มจาก v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>แปลงการเปลี่ยนแปลงของคุณไม่สำเร็จ</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>แปลงการเปลี่ยนแปลงในเครื่องเป็นธงแจ้งปัญหา</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>แปลงการเปลี่ยนแปลงไม่สำเร็จ</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>แมปประเภทนี้แปลงไม่ได้</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>การเปลี่ยนแปลงเริ่มจากแมปเวอร์ชันเก่า การแปลงจึงทำเครื่องหมายสิ่งที่แมปเปอร์แก้ไขหลังจากนั้นด้วย เสมือนว่าควรย้อนกลับ แปลงต่อไปหรือไม่?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>มีการติดธงการเปลี่ยนแปลงไว้แล้ว 1 รายการ</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>ถึงขีดจำกัดธงสูงสุดแล้ว ไม่รวมการเปลี่ยนแปลง: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>ถึงขีดจำกัดธงสูงสุดแล้ว ไม่รวมการเปลี่ยนแปลง 1 รายการ</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>สร้างธงแจ้งปัญหาจากการเปลี่ยนแปลงของคุณ: {0}</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>สร้างธงแจ้งปัญหาจากการเปลี่ยนแปลงของคุณ 1 รายการ</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>สร้างธงแจ้งปัญหาจากการเปลี่ยนแปลงแล้ว: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>ลบรีวิวของฉัน</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>กำลังแปลงการเปลี่ยนแปลงในเครื่อง...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>ลบรีวิวของคุณหรือไม่</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>ลบรีวิวของ {0} หรือไม่?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>ระดับความยากนี้ไม่ได้เป็นส่วนหนึ่งของแมปอีกต่อไป</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>ลบ</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>ทิ้งการเปลี่ยนแปลง</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>เขียนทับสำเนาของคุณด้วยแมปจากเซิร์ฟเวอร์หรือไม่ การเปลี่ยนแปลงของคุณจะหายไป</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>ทิ้งการเปลี่ยนแปลง</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>ลบธงแจ้งปัญหาแล้ว 1 รายการ</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>เวอร์ชันก่อนหน้า ({0})</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>กำลังดึงแมป...</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>กำลังดึงแมป ({0}%)...</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>กำลังดึงแมป...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>กำลังดึงแมป ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>ธงแจ้งปัญหา: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>ทำเครื่องหมายว่าแก้แล้ว</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>ย้ายธงแจ้งปัญหาแล้ว ส่งการตรวจสอบอีกครั้งเพื่อส่งอีกรอบ</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>เปิดธงแจ้งปัญหาอีกครั้งแล้ว</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>ถอนธงแจ้งปัญหาแล้ว</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>ทำเครื่องหมายว่าจะไม่แก้</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>เก็บการเปลี่ยนแปลงที่ยังไม่ได้บันทึกของคุณไว้แล้ว</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>กู้คืนการเปลี่ยนแปลงที่ยังไม่ได้บันทึกแล้ว</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>กู้คืนการเปลี่ยนแปลงที่ยังไม่ได้บันทึกแล้ว แต่ระดับความยากนี้เปลี่ยนไปแล้ว โปรดตรวจสอบก่อนบันทึก</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>กู้คืนการเปลี่ยนแปลงที่ยังไม่บันทึกแล้ว</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>ซ่อน</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>ซ่อนอยู่ ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>ซ่อน</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>แมปมีการอัปเดตระหว่างแปลง โปรดลองอีกครั้ง</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>ต้องตรวจสอบบนแมปต้นฉบับ</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>มีการอัปโหลดแมปเวอร์ชันใหม่กว่า</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>ไม่มีการตรวจสอบหรือธงแจ้งปัญหานั้นอีกแล้ว</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>ยังไม่มีการตรวจสอบ</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>ขณะนี้ตรวจสอบแมปนี้ไม่ได้</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>การเปลี่ยนแปลงทั้งหมดของคุณติดธงไว้แล้ว</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>ไม่มีอะไรให้แปลง แมปในเครื่องตรงกับแมปบนเซิร์ฟเวอร์</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>สำเนาของคุณเป็นแมปเวอร์ชันเก่า</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>สำเนาของคุณไม่ตรงกับแมปบนเซิร์ฟเวอร์แล้ว</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>ตรวจสอบแมปของตัวเองไม่ได้</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>สำเนาของคุณไม่ตรงกับแมปบนเซิร์ฟเวอร์แล้ว</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>ตรวจสอบแมป</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (คุณ)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>ลบการตรวจสอบแล้ว</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>ถึงขีดจำกัดธงสูงสุดแล้ว</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>ลบรีวิวแล้ว</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>ซ่อนการตรวจสอบแล้ว</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>รีวิวของคุณเต็มแล้ว (ธงแจ้งปัญหา {0} รายการ)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>แสดงการตรวจสอบแล้ว</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>ระดับความยากนี้ไม่อยู่บนเซิร์ฟเวอร์</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>แสดงรีวิวแล้ว</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>ไม่มีการตรวจสอบสำหรับแมปนี้</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>กำลังตรวจสอบแมป (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>แสดงธงแจ้งปัญหาที่ตอบแล้ว</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>เข้าสู่ระบบเพื่อตรวจสอบแมป</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>เข้าสู่ระบบเพื่อดูและเขียนการตรวจสอบ</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>เริ่มตรวจสอบแมป</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>การตรวจสอบยังโหลดอยู่</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>หยุดตรวจสอบแมป</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>ส่ง</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>เวอร์ชันนี้</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>ลองอีกครั้ง</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>เลิกซ่อน</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>ผู้เล่นที่ไม่รู้จัก</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>เลิกซ่อน</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>ธงแจ้งปัญหาที่ยังไม่ส่ง 1 รายการ</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>ธงแจ้งปัญหาที่ยังไม่ส่ง: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>ธงแจ้งปัญหาที่ยังไม่ส่ง: 1</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>อัปเดตสำเนาของฉัน</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>กำลังอัปเดต {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>อัปเดตสำเนาของฉัน</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>กำลังอัปเดต {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>สีเน้นจากภาพพื้นหลังบีตแมป:</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>ใช้การเปลี่ยนแปลงนี้กับทุกระดับความยากหรือไม่</value>
+  </data>
+</root>

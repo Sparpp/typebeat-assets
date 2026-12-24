@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>Το {0} ενημερώνεται ήδη</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Ακύρωση</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Οι αλλαγές σου ξεκίνησαν από την v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Οι αλλαγές σου ξεκίνησαν από παλαιότερη έκδοση</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η μετατροπή των αλλαγών σου</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Μετατροπή τοπικών αλλαγών σε επισημάνσεις αξιολόγησης</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Οι αλλαγές σου ξεκίνησαν από παλαιότερη έκδοση αυτού του χάρτη, οπότε η μετατροπή επισημαίνει και όσα άλλαξε ο mapper έκτοτε, σαν να πρέπει να αναιρεθούν. Μετατροπή παρ' όλα αυτά;</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Αυτό το είδος χάρτη δεν μπορεί να μετατραπεί</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} αλλαγές είχαν ήδη επισημανθεί</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 αλλαγή είχε ήδη επισημανθεί</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>Επιτεύχθηκε το μέγιστο όριο επισημάνσεων, {0} αλλαγές παραλείφθηκαν</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Επιτεύχθηκε το μέγιστο όριο επισημάνσεων, 1 αλλαγή παραλείφθηκε</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>Δημιουργήθηκαν {0} επισημάνσεις από τις αλλαγές σου</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>Δημιουργήθηκε 1 επισήμανση από τις αλλαγές σου</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Μετατροπή των τοπικών αλλαγών σου...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Διαγραφή της αξιολόγησής μου</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Διαγραφή της αξιολόγησης του χρήστη {0};</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Διαγραφή της αξιολόγησής σου;</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Διαγραφή</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Αυτή η δυσκολία δεν ανήκει πια στον χάρτη</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Αξιολογούνται μόνο οι δυσκολίες που έχουν ανέβει</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Απόρριψη αλλαγών</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Αντικατάσταση του αντιγράφου σου με τον χάρτη του διακομιστή; Οι αλλαγές σου θα χαθούν</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Αφαιρέθηκαν {0} επισημάνσεις</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Αφαιρέθηκε 1 επισήμανση</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Παλαιότερες εκδόσεις ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Λήψη του χάρτη...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Λήψη του χάρτη ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} επισημάνσεις</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 επισήμανση</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Η επισήμανση ενημερώθηκε</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Σημειώθηκε ως διορθωμένο</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Η επισήμανση μετακινήθηκε. Υπόβαλε την αξιολόγησή σου για να σταλεί ξανά</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Η επισήμανση άνοιξε ξανά</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Η επισήμανση αποσύρθηκε</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Σημειώθηκε ως δεν θα διορθωθεί</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Οι μη αποθηκευμένες αλλαγές σου διατηρήθηκαν</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Οι μη αποθηκευμένες αλλαγές επαναφέρθηκαν</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Οι μη αποθηκευμένες αλλαγές επαναφέρθηκαν, αλλά αυτή η δυσκολία άλλαξε από τότε, οπότε έλεγξέ τες πριν αποθηκεύσεις</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Κρυφές ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Απόκρυψη</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Φόρτωση αξιολογήσεων...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Ο τοπικός σου χάρτης διαφέρει από τον χάρτη του διακομιστή</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Ο χάρτης ενημερώθηκε κατά τη μετατροπή, δοκίμασε ξανά</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Η αξιολόγηση πρέπει να γίνει στον αρχικό χάρτη</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Ανέβηκε νεότερη έκδοση αυτού του χάρτη</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Αυτή η αξιολόγηση ή επισήμανση δεν υπάρχει πια</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Καμία αξιολόγηση ακόμα</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Αυτός ο χάρτης δεν μπορεί να αξιολογηθεί αυτή τη στιγμή</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Όλες οι αλλαγές σου έχουν ήδη επισημανθεί</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Δεν υπάρχει τίποτα για μετατροπή, ο τοπικός σου χάρτης ταιριάζει με τον χάρτη του διακομιστή</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Το αντίγραφό σου είναι παλαιότερη έκδοση του χάρτη</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Το αντίγραφό σου δεν ταιριάζει πια με τον χάρτη του διακομιστή</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Δεν μπορείς να αξιολογήσεις τον δικό σου χάρτη</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (εσύ)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>αξιολόγηση</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>αξιολογείς</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Η αξιολόγηση διαγράφηκε</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>επιτεύχθηκε το μέγιστο όριο επισημάνσεων</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Η αξιολόγησή σου είναι πλήρης ({0} επισημάνσεις)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Η αξιολόγηση αποκρύφθηκε</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Η αξιολόγηση στάλθηκε</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Η αξιολόγηση εμφανίστηκε</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Αυτή η δυσκολία δεν υπάρχει στον διακομιστή</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>τώρα αξιολογείς (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Δεν υπάρχουν αξιολογήσεις για αυτόν τον χάρτη</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Αξιολογούνται μόνο οι χάρτες που έχουν ανέβει</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Εμφάνιση απαντημένων επισημάνσεων</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Συνδέσου για να αξιολογήσεις χάρτες</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Συνδέσου για να δεις και να γράψεις αξιολογήσεις</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Έναρξη αξιολόγησης</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Οι αξιολογήσεις φορτώνουν ακόμα</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Τέλος αξιολόγησης</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Υποβολή</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Αυτή η έκδοση</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Δοκίμασε ξανά</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Άγνωστος παίκτης</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} επισημάνσεις που δεν στάλθηκαν</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 επισήμανση που δεν στάλθηκε</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Οι επισημάνσεις σου δεν μπορούν να σταλούν αυτή τη στιγμή</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Η ενημέρωση αντικαθιστά το αντίγραφό σου και χάνεις τις μη αποθηκευμένες αλλαγές σου στις δυσκολίες: {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Ενημέρωση του αντιγράφου μου</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Ενημέρωση του {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Κάτι πήγε στραβά. Δοκίμασε ξανά σε λίγο</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Η αξιολόγησή σου</value>
+  </data>
+</root>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Pridėta: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Diagrama jau tokia pati kaip v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>garsas</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>v{0} garsas nėra dabartinis šio mapo garsas, todėl laikas gali nesutapti</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>fonas</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Pakeitimų: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 pakeitimas</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Palyginti</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>pridėtas</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} neturi šio sudėtingumo</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>pašalintas</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Tavo pakeitimai įtraukti, bet mapo internetinių ID išsaugoti nepavyko. Prieš pateikdamas grįžk į tą versiją dar kartą ir pakartok pakeitimus.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>pirmas įkėlimas</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>šriftas</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Šis sudėtingumas: įkelia v{0} diagramą į redaktorių kaip vieną pakeitimą, kurį gali atšaukti. Dainos informacija ir failai lieka kaip buvę.
+Visas rinkinys: pakeičia tavo vietinę kopiją į v{0}.
+Internete niekas nesikeičia, kol nepateiki.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Nepavyko įkelti v{0}, todėl niekas nepakeista</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Šio mapo dabar negalima grąžinti, todėl niekas nepakeista</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Grįžti į v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Nepavyko įkelti versijų istorijos</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Ieškoma šio sudėtingumo v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Versijų istorija...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Mapas nepakeistas</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Ankstesnės versijos palyginimui nėra</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Grįžta į v{0}, bet jos internetinių ID išsaugoti nepavyko. Prieš pateikdamas grįžk į ją dar kartą.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>kita</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Pašalinta: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Tai pakeičia tavo vietinę kopiją į v{0}. Niekada nepateikti pakeitimai bus prarasti. Internete niekas nesikeičia, kol nepateiki.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Šis sudėtingumas</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Vis tiek šis sudėtingumas</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Versijų istorija</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Šiam mapui versijų istorijos nėra</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>vaizdo įrašas</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>vokalas</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Visas rinkinys</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+</root>

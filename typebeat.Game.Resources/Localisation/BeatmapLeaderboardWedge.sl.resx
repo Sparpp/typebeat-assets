@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="accuracy" xml:space="preserve">
+    <value>Natančnost</value>
+  </data>
+  <data name="country" xml:space="preserve">
+    <value>Država</value>
+  </data>
+  <data name="date" xml:space="preserve">
+    <value>Datum</value>
+  </data>
+  <data name="friend" xml:space="preserve">
+    <value>Prijatelj</value>
+  </data>
+  <data name="global" xml:space="preserve">
+    <value>Globalno</value>
+  </data>
+  <data name="local" xml:space="preserve">
+    <value>Lokalno</value>
+  </data>
+  <data name="max_combo" xml:space="preserve">
+    <value>Najvišji combo</value>
+  </data>
+  <data name="misses" xml:space="preserve">
+    <value>Zgrešitve</value>
+  </data>
+  <data name="personal_best" xml:space="preserve">
+    <value>Osebni rekord</value>
+  </data>
+  <data name="personal_best_with_position" xml:space="preserve">
+    <value>Osebni rekord (#{0:N0} od {1:N0})</value>
+  </data>
+  <data name="scope" xml:space="preserve">
+    <value>Obseg</value>
+  </data>
+  <data name="score" xml:space="preserve">
+    <value>Rezultat</value>
+  </data>
+  <data name="showing" xml:space="preserve">
+    <value>Prikaz</value>
+  </data>
+  <data name="sort" xml:space="preserve">
+    <value>Razvrsti</value>
+  </data>
+  <data name="team" xml:space="preserve">
+    <value>Ekipa</value>
+  </data>
+  <data name="unranked_board" xml:space="preserve">
+    <value>Neuvrščena map, ti rezultati se ne štejejo</value>
+  </data>
+</root>

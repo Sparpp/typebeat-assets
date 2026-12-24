@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} đang được cập nhật</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Thay đổi của bạn bắt đầu từ v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Thay đổi của bạn bắt đầu từ một phiên bản cũ hơn</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Không thể chuyển đổi thay đổi của bạn</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Chuyển thay đổi cục bộ thành cờ đánh dấu thẩm định</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Thay đổi của bạn bắt đầu từ phiên bản cũ hơn của map này, nên khi chuyển đổi, những gì mapper đã sửa từ đó cũng bị đánh dấu như thể cần hoàn tác. Vẫn chuyển đổi?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Không thể chuyển đổi loại map này</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>Số thay đổi đã được đánh dấu trước đó: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>Cờ đánh dấu đã có sẵn: 1 thay đổi</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>Đã đạt giới hạn cờ đánh dấu, bỏ qua {0} thay đổi</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Đã đạt giới hạn cờ đánh dấu, bỏ qua thay đổi: 1</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>Số cờ đánh dấu tạo từ thay đổi của bạn: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>Cờ đánh dấu đã tạo từ thay đổi của bạn: 1</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Đang chuyển đổi thay đổi cục bộ của bạn...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Xóa thẩm định của tôi</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Xóa thẩm định của {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Xóa thẩm định của bạn?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Độ khó này không còn thuộc map nữa</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Chỉ có thể thẩm định các độ khó đã đăng</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Bỏ thay đổi</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Ghi đè bản của bạn bằng map trên máy chủ? Các thay đổi của bạn sẽ mất</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Số cờ đánh dấu đã bị gỡ: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Cờ đánh dấu đã bị xóa: 1</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Phiên bản cũ hơn: {0}</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Đang tải map...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Đang tải map ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>Cờ đánh dấu: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>Cờ đánh dấu: 1</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Đã cập nhật cờ đánh dấu</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Đã đánh dấu là đã sửa</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Đã di chuyển cờ đánh dấu. Hãy gửi thẩm định để gửi lại</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Đã mở lại cờ đánh dấu</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Đã rút cờ đánh dấu</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Đã đánh dấu là không sửa</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Các thay đổi chưa lưu của bạn được giữ lại</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Đã khôi phục các thay đổi chưa lưu</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Đã khôi phục các thay đổi chưa lưu, nhưng độ khó này đã thay đổi từ đó, nên hãy kiểm tra lại trước khi lưu</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Đã ẩn: {0}</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Ẩn</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Đang tải các thẩm định...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Map cục bộ của bạn khác với map trên máy chủ</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Map đã được cập nhật trong lúc chuyển đổi, hãy thử lại</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Phải thẩm định trên map gốc</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Một phiên bản mới hơn của map này đã được đăng</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Thẩm định hoặc cờ đánh dấu đó không còn tồn tại</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Chưa có thẩm định nào</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Hiện chưa thể thẩm định map này</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Mọi thay đổi của bạn đã được đánh dấu</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Không có gì để chuyển đổi, map cục bộ của bạn khớp với map trên máy chủ</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Bản của bạn là phiên bản cũ hơn của map</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Bản của bạn không còn khớp với map trên máy chủ</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Bạn không thể thẩm định map của chính mình</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (bạn)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>thẩm định</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>đang thẩm định</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Đã xóa thẩm định</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>đã đạt giới hạn cờ đánh dấu</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Thẩm định của bạn đã đầy (số cờ đánh dấu: {0})</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Đã ẩn thẩm định</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Đã gửi thẩm định</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Đã hiện thẩm định</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Độ khó này không có trên máy chủ</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>đang thẩm định (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Không có thẩm định cho map này</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Chỉ có thể thẩm định các map đã đăng</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Hiện cờ đánh dấu đã trả lời</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Đăng nhập để thẩm định map</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Đăng nhập để xem và viết thẩm định</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Bắt đầu thẩm định</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Các thẩm định vẫn đang tải</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Dừng thẩm định</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Phiên bản này</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Bỏ ẩn</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Người chơi không rõ</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>Cờ đánh dấu chưa gửi: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>Cờ đánh dấu chưa gửi: 1</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Hiện chưa thể gửi các cờ đánh dấu của bạn</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Cập nhật sẽ ghi đè bản của bạn và làm mất các thay đổi chưa lưu trên {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Cập nhật bản của tôi</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Đang cập nhật {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Đã xảy ra lỗi. Hãy thử lại sau giây lát</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Thẩm định của bạn</value>
+  </data>
+</root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,126 +7,147 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="back" xml:space="preserve">
-    <value>Geri</value>
-  </data>
-  <data name="next" xml:space="preserve">
-    <value>Sonraki</value>
-  </data>
-  <data name="finish" xml:space="preserve">
-    <value>Bitti</value>
-  </data>
-  <data name="enabled" xml:space="preserve">
-    <value>Etkin</value>
-  </data>
-  <data name="disabled" xml:space="preserve">
-    <value>Devre Dışı</value>
-  </data>
-  <data name="default" xml:space="preserve">
-    <value>Varsayılan</value>
-  </data>
-  <data name="rename" xml:space="preserve">
-    <value>Yeniden adlandır</value>
-  </data>
-  <data name="export" xml:space="preserve">
-    <value>Dışa aktar</value>
-  </data>
-  <data name="width" xml:space="preserve">
-    <value>Genişlik</value>
-  </data>
-  <data name="height" xml:space="preserve">
-    <value>Yükseklik</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>İndiriliyor...</value>
-  </data>
-  <data name="importing" xml:space="preserve">
-    <value>İçe aktarılıyor...</value>
-  </data>
-  <data name="deselect_all" xml:space="preserve">
-    <value>Tüm Seçimleri Kaldır</value>
-  </data>
-  <data name="select_all" xml:space="preserve">
-    <value>Hepsini Seç</value>
+    <value>Common.Back	Geri</value>
   </data>
   <data name="beatmaps" xml:space="preserve">
-    <value>Beatmapler</value>
+    <value>Common.Beatmaps	Beatmapler</value>
   </data>
-  <data name="scores" xml:space="preserve">
-    <value>Skorlar</value>
+  <data name="beatmaps_count" xml:space="preserve">
+    <value>Common.BeatmapsCount (int quantity) PLURAL	Beatmap: {0}</value>
   </data>
-  <data name="skins" xml:space="preserve">
-    <value>Skinler</value>
-  </data>
-  <data name="collections" xml:space="preserve">
-    <value>Koleksiyonlar</value>
-  </data>
-  <data name="mod_presets" xml:space="preserve">
-    <value>Mod ön ayarları</value>
-  </data>
-  <data name="name" xml:space="preserve">
-    <value>İsim</value>
-  </data>
-  <data name="description" xml:space="preserve">
-    <value>Açıklama</value>
-  </data>
-  <data name="menu_bar_file" xml:space="preserve">
-    <value>Dosya</value>
-  </data>
-  <data name="menu_bar_edit" xml:space="preserve">
-    <value>Düzenle</value>
-  </data>
-  <data name="menu_bar_view" xml:space="preserve">
-    <value>Görünüm</value>
-  </data>
-  <data name="undo" xml:space="preserve">
-    <value>Geri al</value>
-  </data>
-  <data name="redo" xml:space="preserve">
-    <value>Yinele</value>
-  </data>
-  <data name="cut" xml:space="preserve">
-    <value>Kes</value>
-  </data>
-  <data name="copy" xml:space="preserve">
-    <value>Kopyala</value>
-  </data>
-  <data name="paste" xml:space="preserve">
-    <value>Yapıştır</value>
-  </data>
-  <data name="clone" xml:space="preserve">
-    <value>Klonla</value>
-  </data>
-  <data name="exit" xml:space="preserve">
-    <value>Çık</value>
+  <data name="caps_lock" xml:space="preserve">
+    <value>Common.CapsLock	Caps Lock</value>
   </data>
   <data name="caps_lock_is_active" xml:space="preserve">
-    <value>Caps lock açık</value>
+    <value>Common.CapsLockIsActive	Caps Lock açık</value>
   </data>
-  <data name="revert_to_default" xml:space="preserve">
-    <value>Varsayılana döndür</value>
+  <data name="clone" xml:space="preserve">
+    <value>Common.Clone	Kopyala</value>
   </data>
-  <data name="general" xml:space="preserve">
-    <value>Genel</value>
+  <data name="collections" xml:space="preserve">
+    <value>Common.Collections	Koleksiyonlar</value>
+  </data>
+  <data name="copy" xml:space="preserve">
+    <value>Common.Copy	Kopyala</value>
   </data>
   <data name="copy_link" xml:space="preserve">
-    <value>Bağlantıyı kopyala</value>
+    <value>Common.CopyLink	Bağlantıyı kopyala</value>
   </data>
-  <data name="manage" xml:space="preserve">
-    <value>Yönet...</value>
+  <data name="cut" xml:space="preserve">
+    <value>Common.Cut	Kes</value>
   </data>
-  <data name="details" xml:space="preserve">
-    <value>Detaylar...</value>
-  </data>
-  <data name="mapper" xml:space="preserve">
-    <value>Mapper</value>
+  <data name="default" xml:space="preserve">
+    <value>Common.Default	Varsayılan</value>
   </data>
   <data name="delete_with_confrmation" xml:space="preserve">
-    <value>Sil...</value>
+    <value>Common.DeleteWithConfirmation	Sil...</value>
+  </data>
+  <data name="description" xml:space="preserve">
+    <value>Common.Description	Açıklama</value>
+  </data>
+  <data name="deselect_all" xml:space="preserve">
+    <value>Common.DeselectAll	Seçimi kaldır</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>Common.Details	Ayrıntılar...</value>
+  </data>
+  <data name="disabled" xml:space="preserve">
+    <value>Common.Disabled	Kapalı</value>
+  </data>
+  <data name="download" xml:space="preserve">
+    <value>Common.Download	İndir</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Common.Downloading	İndiriliyor...</value>
+  </data>
+  <data name="enabled" xml:space="preserve">
+    <value>Common.Enabled	Açık</value>
+  </data>
+  <data name="exit" xml:space="preserve">
+    <value>Common.Exit	Çık</value>
+  </data>
+  <data name="export" xml:space="preserve">
+    <value>Common.Export	Dışa aktar</value>
+  </data>
+  <data name="finish" xml:space="preserve">
+    <value>Common.Finish	Bitir</value>
+  </data>
+  <data name="general" xml:space="preserve">
+    <value>Common.General	Genel</value>
+  </data>
+  <data name="go_to_beatmap" xml:space="preserve">
+    <value>Common.GoToBeatmap	Beatmap'e git</value>
+  </data>
+  <data name="height" xml:space="preserve">
+    <value>Common.Height	Yükseklik</value>
+  </data>
+  <data name="importing" xml:space="preserve">
+    <value>Common.Importing	İçe aktarılıyor...</value>
+  </data>
+  <data name="items_count" xml:space="preserve">
+    <value>Common.ItemsCount (int quantity) PLURAL	Öğe: {0}</value>
+  </data>
+  <data name="manage" xml:space="preserve">
+    <value>Common.Manage	Yönet...</value>
+  </data>
+  <data name="mapper" xml:space="preserve">
+    <value>Common.Mapper	Mapper</value>
+  </data>
+  <data name="menu_bar_edit" xml:space="preserve">
+    <value>Common.MenuBarEdit	Düzenle</value>
+  </data>
+  <data name="menu_bar_file" xml:space="preserve">
+    <value>Common.MenuBarFile	Dosya</value>
+  </data>
+  <data name="menu_bar_view" xml:space="preserve">
+    <value>Common.MenuBarView	Görünüm</value>
+  </data>
+  <data name="mod_presets" xml:space="preserve">
+    <value>Common.ModPresets	Mod ön ayarları</value>
+  </data>
+  <data name="name" xml:space="preserve">
+    <value>Common.Name	Ad</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>Common.Next	İleri</value>
+  </data>
+  <data name="open_link" xml:space="preserve">
+    <value>Common.OpenLink	Aç</value>
+  </data>
+  <data name="paste" xml:space="preserve">
+    <value>Common.Paste	Yapıştır</value>
+  </data>
+  <data name="redo" xml:space="preserve">
+    <value>Common.Redo	Yinele</value>
+  </data>
+  <data name="rename" xml:space="preserve">
+    <value>Common.Rename	Yeniden adlandır</value>
+  </data>
+  <data name="revert_to_default" xml:space="preserve">
+    <value>Common.RevertToDefault	Varsayılana döndür</value>
+  </data>
+  <data name="scores" xml:space="preserve">
+    <value>Common.Scores	Skorlar</value>
+  </data>
+  <data name="select_all" xml:space="preserve">
+    <value>Common.SelectAll	Tümünü seç</value>
+  </data>
+  <data name="skins" xml:space="preserve">
+    <value>Common.Skins	Skinler</value>
+  </data>
+  <data name="undo" xml:space="preserve">
+    <value>Common.Undo	Geri al</value>
+  </data>
+  <data name="view_in_browser" xml:space="preserve">
+    <value>Common.ViewInBrowser	Tarayıcıda görüntüle</value>
+  </data>
+  <data name="width" xml:space="preserve">
+    <value>Common.Width	Genişlik</value>
   </data>
 </root>

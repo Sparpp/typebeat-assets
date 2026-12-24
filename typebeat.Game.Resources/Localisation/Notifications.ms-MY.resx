@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,84 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>Notifikasi</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Anda telah dilog keluar kerana perubahan pada akaun. Sila log masuk semula</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>sedang menunggumu</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Satu tindakan terganggu kerana dialog dipaparkan</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Menjalankan Tugas</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Anda telah dilog keluar pada peranti ini kerana akaun dilog masuk di peranti lain</value>
   </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Kosongkan Semua</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Tahap bateri anda rendah! Cas peranti anda untuk elak gangguan semasa bermain.</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Kelantangan mainan anda terlalu perlahan! Klik di sini untuk pulihkan.</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Cara main semasa tidak mempunyai penyesuai automain yang tersedia!</value>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Sambungan ke perkhidmatan dalam talian terganggu. type!beat akan beroperasi dengan fungsi terhad</value>
   </data>
   <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! nampaknya tidak boleh memutarkan audio dengan betul.
+    <value>type!beat nampaknya tidak dapat memainkan audio dengan betul.
 
-Sila cuba ubah peranti audio anda ke tetapan yang berguna.</value>
+Sila cuba tukar peranti audio kepada tetapan yang berfungsi.</value>
   </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Tindanan markah kini dilumpuhkan. Anda boleh togol tindanan dengan menekan {0}.</value>
+  <data name="battery_low" xml:space="preserve">
+    <value>Bateri hampir habis! Cas peranti untuk elak gangguan semasa permainan</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL {0} mempunyai protokol yang tidak disokong atau berbahaya dan tidak akan dibuka.</value>
+  <data name="clear_all" xml:space="preserve">
+    <value>Kosongkan semua</value>
   </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Pesanan-pesanan berikut telah dilog. Klik untuk melihat fail log.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Import koleksi sedang dimulakan...</value>
   </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Sokongan tablet dilumpuhkan ekoran ralat: "{0}"</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>{0} koleksi diimport</value>
   </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Amaran tablet dihadapi. Tablet anda mungkin tidak berfungsi dengan betul. Klik di sini untuk senarai semua tablet yang disokong.</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>{0} daripada {1} koleksi diimport</value>
   </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Jenis pautan tersebut belum disokong!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} menjemput anda ke perlawanan pemain ramai "{1}"! Klik untuk menyertai.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Anda tidak mempunyai peta rentak untuk ulangan ini.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Memuat turun {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Memuat turun peta rentak untuk ulangan ini...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Salinan setempat peta rentak anda untuk ulangan ini nampaknya berbeza dari jangkaan. Anda mungkin perlu mengemas kini atau memuat turun semula peta rentak ini.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Anda kini menjalankan osu! {0}.
-Klik untuk melihat pembaharuan!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Pengemaskinian sedia untuk dipasang. Klik untuk mula semula!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Binaan mainan ini tidak rasmi. Markah tidak akan diserah dan tatanan dalam talian lain mungkin tidak berguna sepatutnya.</value>
+    <value>Memuat turun beatmap yang tiada untuk ulang tayang ini...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
-    <value>Sedang memuat turun kemas kini...</value>
+    <value>Memuat turun kemas kini...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Bilik pemain ramai ini telah tamat. Klik untuk paparkan hasil bilik.</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Menjalankan type!beat sebagai {0} tidak meningkatkan prestasi, boleh merosakkan integrasi dan berisiko keselamatan. Sila jalankan permainan sebagai pengguna biasa</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Amaran tablet ditemui, tablet anda mungkin tidak berfungsi dengan betul. Klik di sini untuk senarai semua tablet yang disokong</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Ralat ini telah dilaporkan secara automatik kepada pasukan pembangun</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>{0} dieksport! Klik untuk lihat</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Mengeksport {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Luar talian: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Dalam talian: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Kelantangan permainan terlalu rendah untuk mendengar apa-apa! Klik di sini untuk memulihkannya</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>menunggu anda</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>pemberitahuan</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} menjemput anda ke perlawanan berbilang pemain "{1}"! Klik untuk sertai</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Log dieksport! Klik untuk lihat</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Mengeksport log...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>Pada macOS, memasang type!beat ke direktori selain /Applications atau {0}/Applications boleh menyebabkan masalah semasa mengemas kini permainan. Sila alihkan pemasangan ke salah satu lokasi ini</value>
   </data>
   <data name="mention" xml:space="preserve">
-    <value>Sebut</value>
+    <value>Sebutan</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} dalam {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Salinan beatmap setempat untuk ulang tayang ini nampaknya berbeza daripada jangkaan. Anda mungkin perlu mengemas kini atau memuat turunnya semula</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Anda tiada beatmap untuk ulang tayang ini</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Pelayan berbilang pemain akan kembali sebentar lagi...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Pelayan berbilang pemain dimulakan semula dalam {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Set peraturan semasa tiada mod autoplay!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Membaca koleksi...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Tugasan berjalan</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Tindihan skor kini dilumpuhkan. Togolkannya dengan menekan {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Tangkapan skrin disimpan! Klik untuk lihat.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Anda memuat naik tangkapan skrin terlalu laju!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Gagal memuat naik tangkapan skrin</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Tangkapan skrin dimuat naik! Pautan telah disalin ke papan keratan</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Mesej seterusnya telah dilog. Klik untuk lihat fail log</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Sokongan tablet dilumpuhkan kerana ralat: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Jenis pautan ini belum disokong!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0} mempunyai protokol yang tidak disokong atau berbahaya dan tidak akan dibuka</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>Keluaran type!beat yang lebih baharu ditemui ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Klik di sini untuk memuat turun versi baharu, yang boleh dipasang di atas pemasangan sedia ada</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Semak dengan pengurus pakej / penyedia anda untuk mengemas kini type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Kemas kini sedia dipasang. Klik untuk mulakan semula!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Memuat naik tangkapan skrin...</value>
   </data>
 </root>

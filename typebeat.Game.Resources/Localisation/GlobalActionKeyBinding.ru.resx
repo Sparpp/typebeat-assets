@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,297 +7,318 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="toggle_chat" xml:space="preserve">
-    <value>Открыть чат</value>
+  <data name="absolute_scroll_song_list" xml:space="preserve">
+    <value>Абсолютная прокрутка списка песен</value>
   </data>
-  <data name="toggle_social" xml:space="preserve">
-    <value>Открыть список друзей</value>
+  <data name="activate_next_set" xml:space="preserve">
+    <value>Включить следующий набор</value>
   </data>
-  <data name="reset_input_settings" xml:space="preserve">
-    <value>Сбросить настройки ввода</value>
-  </data>
-  <data name="toggle_toolbar" xml:space="preserve">
-    <value>Показать/скрыть панель инструментов</value>
-  </data>
-  <data name="toggle_settings" xml:space="preserve">
-    <value>Открыть настройки</value>
-  </data>
-  <data name="toggle_beatmap_listing" xml:space="preserve">
-    <value>Открыть библиотеку карт</value>
-  </data>
-  <data name="increase_volume" xml:space="preserve">
-    <value>Увеличить громкость</value>
-  </data>
-  <data name="decrease_volume" xml:space="preserve">
-    <value>Уменьшить громкость</value>
-  </data>
-  <data name="toggle_mute" xml:space="preserve">
-    <value>Вкл/откл звук</value>
-  </data>
-  <data name="skip_cutscene" xml:space="preserve">
-    <value>Пропустить кат-сцену</value>
-  </data>
-  <data name="quick_retry" xml:space="preserve">
-    <value>Быстрый перезапуск (удерживать)</value>
-  </data>
-  <data name="take_screenshot" xml:space="preserve">
-    <value>Сделать скриншот</value>
-  </data>
-  <data name="toggle_gameplay_mouse_buttons" xml:space="preserve">
-    <value>Вкл/откл кнопки мыши во время игры</value>
+  <data name="activate_previous_set" xml:space="preserve">
+    <value>Включить предыдущий набор</value>
   </data>
   <data name="back" xml:space="preserve">
     <value>Назад</value>
   </data>
-  <data name="increase_scroll_speed" xml:space="preserve">
-    <value>Увеличить скорость прокрутки</value>
+  <data name="decrease_mod_speed" xml:space="preserve">
+    <value>Уменьшить скорость мода</value>
+  </data>
+  <data name="decrease_offset" xml:space="preserve">
+    <value>Уменьшить смещение</value>
   </data>
   <data name="decrease_scroll_speed" xml:space="preserve">
     <value>Уменьшить скорость прокрутки</value>
   </data>
-  <data name="select" xml:space="preserve">
-    <value>Выбрать</value>
-  </data>
-  <data name="quick_exit" xml:space="preserve">
-    <value>Быстрый выход (удерживать)</value>
-  </data>
-  <data name="music_next" xml:space="preserve">
-    <value>Следующий трек</value>
-  </data>
-  <data name="music_prev" xml:space="preserve">
-    <value>Предыдущий трек</value>
-  </data>
-  <data name="music_play" xml:space="preserve">
-    <value>Воспроизведение/пауза</value>
-  </data>
-  <data name="toggle_now_playing" xml:space="preserve">
-    <value>Открыть панель воспроизведения</value>
-  </data>
-  <data name="select_previous" xml:space="preserve">
-    <value>Предыдущая карта</value>
-  </data>
-  <data name="select_next" xml:space="preserve">
-    <value>Следующая карта</value>
-  </data>
-  <data name="activate_previous_set" xml:space="preserve">
-    <value>Выбрать предыдущую карту</value>
-  </data>
-  <data name="activate_next_set" xml:space="preserve">
-    <value>Выбрать следующую карту</value>
-  </data>
-  <data name="expand_previous_group" xml:space="preserve">
-    <value>Развернуть предыдущую группу</value>
-  </data>
-  <data name="expand_next_group" xml:space="preserve">
-    <value>Развернуть следующую группу</value>
-  </data>
-  <data name="toggle_current_group" xml:space="preserve">
-    <value>Свернуть/развернуть текущую группу</value>
-  </data>
-  <data name="home" xml:space="preserve">
-    <value>Главная страница</value>
-  </data>
-  <data name="toggle_notifications" xml:space="preserve">
-    <value>Открыть уведомления</value>
-  </data>
-  <data name="toggle_profile" xml:space="preserve">
-    <value>Открыть профиль</value>
-  </data>
-  <data name="pause_gameplay" xml:space="preserve">
-    <value>Пауза/продолжить</value>
-  </data>
-  <data name="editor_setup_mode" xml:space="preserve">
-    <value>Открыть панель настроек</value>
-  </data>
-  <data name="editor_compose_mode" xml:space="preserve">
-    <value>Открыть панель редактора</value>
-  </data>
-  <data name="editor_design_mode" xml:space="preserve">
-    <value>Открыть панель дизайна</value>
-  </data>
-  <data name="editor_timing_mode" xml:space="preserve">
-    <value>Открыть панель тайминга</value>
-  </data>
-  <data name="editor_tap_for_bpm" xml:space="preserve">
-    <value>Задать ритм (BPM)</value>
-  </data>
-  <data name="editor_clone_selection" xml:space="preserve">
-    <value>Вставить текущее выделение</value>
-  </data>
-  <data name="editor_cycle_grid_spacing" xml:space="preserve">
-    <value>Изменить шаг сетки</value>
-  </data>
-  <data name="editor_cycle_grid_type" xml:space="preserve">
-    <value>Изменить тип сетки</value>
-  </data>
-  <data name="editor_test_gameplay" xml:space="preserve">
-    <value>Протестировать карту</value>
-  </data>
-  <data name="hold_for_hud" xml:space="preserve">
-    <value>Показать скрытый интерфейс (удерживать)</value>
-  </data>
-  <data name="random_skin" xml:space="preserve">
-    <value>Случайный скин</value>
-  </data>
-  <data name="previous_skin" xml:space="preserve">
-    <value>Предыдущий скин</value>
-  </data>
-  <data name="next_skin" xml:space="preserve">
-    <value>Следующий скин</value>
-  </data>
-  <data name="toggle_pause_replay" xml:space="preserve">
-    <value>Приостановить/возобновить запись</value>
-  </data>
-  <data name="toggle_in_game_interface" xml:space="preserve">
-    <value>Режимы внутриигрового интерфейса</value>
-  </data>
-  <data name="toggle_in_game_leaderboard" xml:space="preserve">
-    <value>Вкл/откл таблицу рекордов</value>
-  </data>
-  <data name="toggle_mod_selection" xml:space="preserve">
-    <value>Открыть выбор модов</value>
+  <data name="decrease_volume" xml:space="preserve">
+    <value>Уменьшить громкость</value>
   </data>
   <data name="deselect_all_mods" xml:space="preserve">
-    <value>Отменить выбор модов</value>
-  </data>
-  <data name="select_next_random" xml:space="preserve">
-    <value>Случайная карта</value>
-  </data>
-  <data name="select_previous_random" xml:space="preserve">
-    <value>Предыдущая случайная карта</value>
-  </data>
-  <data name="toggle_beatmap_options" xml:space="preserve">
-    <value>Управление картой</value>
-  </data>
-  <data name="editor_verify_mode" xml:space="preserve">
-    <value>Открыть панель проверки</value>
-  </data>
-  <data name="editor_nudge_left" xml:space="preserve">
-    <value>Сдвинуть объект влево</value>
-  </data>
-  <data name="editor_nudge_right" xml:space="preserve">
-    <value>Сдвинуть объект вправо</value>
-  </data>
-  <data name="editor_flip_horizontally" xml:space="preserve">
-    <value>Отразить объект по горизонтали</value>
-  </data>
-  <data name="editor_flip_vertically" xml:space="preserve">
-    <value>Отразить объект по вертикали</value>
-  </data>
-  <data name="editor_increase_distance_spacing" xml:space="preserve">
-    <value>Увеличить множитель интервальной расстановки</value>
-  </data>
-  <data name="editor_decrease_distance_spacing" xml:space="preserve">
-    <value>Уменьшить множитель интервальной расстановки</value>
-  </data>
-  <data name="editor_cycle_previous_beat_snap_divisor" xml:space="preserve">
-    <value>Уменьшить музыкальный размер</value>
-  </data>
-  <data name="editor_cycle_next_snap_divisor" xml:space="preserve">
-    <value>Увеличить музыкальный размер</value>
-  </data>
-  <data name="toggle_skin_editor" xml:space="preserve">
-    <value>Открыть редактор скина</value>
-  </data>
-  <data name="toggle_fps_counter" xml:space="preserve">
-    <value>Вкл/откл счётчик кадров</value>
-  </data>
-  <data name="previous_volume_meter" xml:space="preserve">
-    <value>Предыдущий параметр громкости</value>
-  </data>
-  <data name="next_volume_meter" xml:space="preserve">
-    <value>Следующий параметр громкости</value>
-  </data>
-  <data name="seek_replay_forward" xml:space="preserve">
-    <value>Перемотать запись вперёд</value>
-  </data>
-  <data name="seek_replay_backward" xml:space="preserve">
-    <value>Перемотать запись назад</value>
-  </data>
-  <data name="step_replay_forward" xml:space="preserve">
-    <value>Следующий кадр записи игры</value>
-  </data>
-  <data name="step_replay_backward" xml:space="preserve">
-    <value>Предыдущий кадр записи игры</value>
-  </data>
-  <data name="toggle_chat_focus" xml:space="preserve">
-    <value>Переключиться на чат</value>
-  </data>
-  <data name="toggle_replay_settings" xml:space="preserve">
-    <value>Показать/скрыть настройки записи</value>
-  </data>
-  <data name="save_replay" xml:space="preserve">
-    <value>Сохранить запись игры</value>
-  </data>
-  <data name="export_replay" xml:space="preserve">
-    <value>Экспортировать запись игры</value>
-  </data>
-  <data name="increase_offset" xml:space="preserve">
-    <value>Увеличить сдвиг звука</value>
-  </data>
-  <data name="decrease_offset" xml:space="preserve">
-    <value>Уменьшить сдвиг звука</value>
-  </data>
-  <data name="editor_toggle_rotate_control" xml:space="preserve">
-    <value>Открыть настройки вращения</value>
-  </data>
-  <data name="editor_toggle_scale_control" xml:space="preserve">
-    <value>Открыть настройки масштабирования</value>
-  </data>
-  <data name="editor_test_play_toggle_autoplay" xml:space="preserve">
-    <value>Включить мод Autoplay</value>
-  </data>
-  <data name="editor_test_play_toggle_quick_pause" xml:space="preserve">
-    <value>Моментальная пауза</value>
-  </data>
-  <data name="editor_test_play_quick_exit_to_initial_time" xml:space="preserve">
-    <value>Вернуться в редактор к тайм-коду до запуска теста</value>
-  </data>
-  <data name="editor_test_play_quick_exit_to_current_time" xml:space="preserve">
-    <value>Вернуться в редактор к текущему тайм-коду теста</value>
-  </data>
-  <data name="increase_mod_speed" xml:space="preserve">
-    <value>Увеличить скорость мода</value>
-  </data>
-  <data name="decrease_mod_speed" xml:space="preserve">
-    <value>Уменьшить скорость мода</value>
-  </data>
-  <data name="editor_seek_to_previous_hit_object" xml:space="preserve">
-    <value>Перейти к предыдущему объекту</value>
-  </data>
-  <data name="editor_seek_to_next_hit_object" xml:space="preserve">
-    <value>Перейти к следующему объекту</value>
-  </data>
-  <data name="editor_seek_to_previous_sample_point" xml:space="preserve">
-    <value>Перейти к предыдущему сэмплу</value>
-  </data>
-  <data name="editor_seek_to_next_sample_point" xml:space="preserve">
-    <value>Перейти к следующему сэмплу</value>
+    <value>Снять все моды</value>
   </data>
   <data name="editor_add_bookmark" xml:space="preserve">
     <value>Добавить закладку</value>
   </data>
+  <data name="editor_clone_selection" xml:space="preserve">
+    <value>Клонировать выделенное</value>
+  </data>
+  <data name="editor_compose_mode" xml:space="preserve">
+    <value>Режим композиции</value>
+  </data>
+  <data name="editor_cycle_grid_spacing" xml:space="preserve">
+    <value>Сменить шаг сетки</value>
+  </data>
+  <data name="editor_cycle_grid_type" xml:space="preserve">
+    <value>Сменить тип сетки</value>
+  </data>
+  <data name="editor_cycle_next_snap_divisor" xml:space="preserve">
+    <value>Следующий делитель бита</value>
+  </data>
+  <data name="editor_cycle_previous_beat_snap_divisor" xml:space="preserve">
+    <value>Предыдущий делитель бита</value>
+  </data>
+  <data name="editor_decrease_distance_spacing" xml:space="preserve">
+    <value>Уменьшить интервал расстояния</value>
+  </data>
+  <data name="editor_design_mode" xml:space="preserve">
+    <value>Режим дизайна</value>
+  </data>
+  <data name="editor_discard_unsaved_changes" xml:space="preserve">
+    <value>Отменить несохранённые изменения...</value>
+  </data>
+  <data name="editor_find" xml:space="preserve">
+    <value>Найти</value>
+  </data>
+  <data name="editor_flip_horizontally" xml:space="preserve">
+    <value>Отразить выделенное по горизонтали</value>
+  </data>
+  <data name="editor_flip_vertically" xml:space="preserve">
+    <value>Отразить выделенное по вертикали</value>
+  </data>
+  <data name="editor_increase_distance_spacing" xml:space="preserve">
+    <value>Увеличить интервал расстояния</value>
+  </data>
+  <data name="editor_nudge_left" xml:space="preserve">
+    <value>Сдвинуть выделенное влево</value>
+  </data>
+  <data name="editor_nudge_right" xml:space="preserve">
+    <value>Сдвинуть выделенное вправо</value>
+  </data>
+  <data name="editor_paste" xml:space="preserve">
+    <value>Вставить</value>
+  </data>
+  <data name="editor_paste_timings" xml:space="preserve">
+    <value>Вставить тайминги</value>
+  </data>
   <data name="editor_remove_closest_bookmark" xml:space="preserve">
     <value>Удалить ближайшую закладку</value>
   </data>
-  <data name="editor_seek_to_previous_bookmark" xml:space="preserve">
-    <value>Перейти к предыдущей закладке</value>
+  <data name="editor_scroll_left" xml:space="preserve">
+    <value>Прокрутка влево</value>
+  </data>
+  <data name="editor_scroll_right" xml:space="preserve">
+    <value>Прокрутка вправо</value>
   </data>
   <data name="editor_seek_to_next_bookmark" xml:space="preserve">
-    <value>Перейти к следующей закладке</value>
+    <value>К следующей закладке</value>
   </data>
-  <data name="absolute_scroll_song_list" xml:space="preserve">
-    <value>Абсолютная прокрутка списка карт</value>
+  <data name="editor_seek_to_next_hit_object" xml:space="preserve">
+    <value>К следующему объекту попадания</value>
+  </data>
+  <data name="editor_seek_to_next_sample_point" xml:space="preserve">
+    <value>К следующей точке сэмпла</value>
+  </data>
+  <data name="editor_seek_to_previous_bookmark" xml:space="preserve">
+    <value>К предыдущей закладке</value>
+  </data>
+  <data name="editor_seek_to_previous_hit_object" xml:space="preserve">
+    <value>К предыдущему объекту попадания</value>
+  </data>
+  <data name="editor_seek_to_previous_sample_point" xml:space="preserve">
+    <value>К предыдущей точке сэмпла</value>
+  </data>
+  <data name="editor_setup_mode" xml:space="preserve">
+    <value>Режим настройки</value>
+  </data>
+  <data name="editor_tap_for_bpm" xml:space="preserve">
+    <value>Определить BPM по тапам</value>
+  </data>
+  <data name="editor_test_gameplay" xml:space="preserve">
+    <value>Тест игрового процесса</value>
+  </data>
+  <data name="editor_test_play_quick_exit_to_current_time" xml:space="preserve">
+    <value>Быстрый выход на текущее время</value>
+  </data>
+  <data name="editor_test_play_quick_exit_to_initial_time" xml:space="preserve">
+    <value>Быстрый выход на начальное время</value>
+  </data>
+  <data name="editor_test_play_toggle_autoplay" xml:space="preserve">
+    <value>Переключить автоплей</value>
+  </data>
+  <data name="editor_test_play_toggle_quick_pause" xml:space="preserve">
+    <value>Переключить быструю паузу</value>
+  </data>
+  <data name="editor_timing_mode" xml:space="preserve">
+    <value>Режим таймингов</value>
   </data>
   <data name="editor_toggle_move_control" xml:space="preserve">
-    <value>Открыть настройки перемещения</value>
+    <value>Переключить управление перемещением</value>
   </data>
-  <data name="editor_discard_unsaved_changes" xml:space="preserve">
-    <value>Отменить несохранённые изменения</value>
+  <data name="editor_toggle_rotate_control" xml:space="preserve">
+    <value>Переключить управление вращением</value>
+  </data>
+  <data name="editor_toggle_scale_control" xml:space="preserve">
+    <value>Переключить управление масштабом</value>
+  </data>
+  <data name="editor_verify_mode" xml:space="preserve">
+    <value>Режим проверки</value>
+  </data>
+  <data name="expand_next_group" xml:space="preserve">
+    <value>Развернуть следующую группу</value>
+  </data>
+  <data name="expand_previous_group" xml:space="preserve">
+    <value>Развернуть предыдущую группу</value>
+  </data>
+  <data name="export_replay" xml:space="preserve">
+    <value>Экспорт реплея</value>
+  </data>
+  <data name="fast_forward_replay" xml:space="preserve">
+    <value>Ускоренная перемотка реплея</value>
+  </data>
+  <data name="hold_for_hud" xml:space="preserve">
+    <value>Удерживать для HUD</value>
+  </data>
+  <data name="home" xml:space="preserve">
+    <value>Главная</value>
+  </data>
+  <data name="increase_mod_speed" xml:space="preserve">
+    <value>Увеличить скорость мода</value>
+  </data>
+  <data name="increase_offset" xml:space="preserve">
+    <value>Увеличить смещение</value>
+  </data>
+  <data name="increase_scroll_speed" xml:space="preserve">
+    <value>Увеличить скорость прокрутки</value>
+  </data>
+  <data name="increase_volume" xml:space="preserve">
+    <value>Увеличить громкость</value>
+  </data>
+  <data name="music_next" xml:space="preserve">
+    <value>Следующий трек</value>
+  </data>
+  <data name="music_play" xml:space="preserve">
+    <value>Играть / пауза</value>
+  </data>
+  <data name="music_prev" xml:space="preserve">
+    <value>Предыдущий трек</value>
+  </data>
+  <data name="next_skin" xml:space="preserve">
+    <value>Следующий скин</value>
+  </data>
+  <data name="next_volume_meter" xml:space="preserve">
+    <value>Следующий индикатор громкости</value>
+  </data>
+  <data name="pause_gameplay" xml:space="preserve">
+    <value>Пауза / продолжение игры</value>
+  </data>
+  <data name="previous_skin" xml:space="preserve">
+    <value>Предыдущий скин</value>
+  </data>
+  <data name="previous_volume_meter" xml:space="preserve">
+    <value>Предыдущий индикатор громкости</value>
+  </data>
+  <data name="quick_exit" xml:space="preserve">
+    <value>Быстрый выход (удерживать)</value>
+  </data>
+  <data name="quick_retry" xml:space="preserve">
+    <value>Быстрый перезапуск (удерживать)</value>
+  </data>
+  <data name="random_skin" xml:space="preserve">
+    <value>Случайный скин</value>
+  </data>
+  <data name="reset_input_settings" xml:space="preserve">
+    <value>Сбросить настройки ввода</value>
+  </data>
+  <data name="save_replay" xml:space="preserve">
+    <value>Сохранить реплей</value>
+  </data>
+  <data name="seek_replay_backward" xml:space="preserve">
+    <value>Перемотать реплей назад</value>
+  </data>
+  <data name="seek_replay_forward" xml:space="preserve">
+    <value>Перемотать реплей вперёд</value>
+  </data>
+  <data name="select" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="select_next" xml:space="preserve">
+    <value>Следующий выбор</value>
+  </data>
+  <data name="select_next_random" xml:space="preserve">
+    <value>Случайно</value>
+  </data>
+  <data name="select_previous" xml:space="preserve">
+    <value>Предыдущий выбор</value>
+  </data>
+  <data name="select_previous_random" xml:space="preserve">
+    <value>Отмотать</value>
+  </data>
+  <data name="skip_cutscene" xml:space="preserve">
+    <value>Пропустить катсцену</value>
+  </data>
+  <data name="step_replay_backward" xml:space="preserve">
+    <value>Шаг реплея назад на один кадр</value>
+  </data>
+  <data name="step_replay_forward" xml:space="preserve">
+    <value>Шаг реплея вперёд на один кадр</value>
+  </data>
+  <data name="take_and_upload_screenshot" xml:space="preserve">
+    <value>Сделать и загрузить скриншот</value>
+  </data>
+  <data name="take_screenshot" xml:space="preserve">
+    <value>Сделать скриншот</value>
+  </data>
+  <data name="toggle_beatmap_listing" xml:space="preserve">
+    <value>Переключить список бит-мап</value>
+  </data>
+  <data name="toggle_beatmap_options" xml:space="preserve">
+    <value>Параметры бит-мапы</value>
+  </data>
+  <data name="toggle_chat" xml:space="preserve">
+    <value>Переключить оверлей чата</value>
+  </data>
+  <data name="toggle_chat_focus" xml:space="preserve">
+    <value>Переключить фокус чата</value>
+  </data>
+  <data name="toggle_current_group" xml:space="preserve">
+    <value>Свернуть или развернуть текущую группу</value>
+  </data>
+  <data name="toggle_fps_counter" xml:space="preserve">
+    <value>Переключить счётчик FPS</value>
+  </data>
+  <data name="toggle_gameplay_mouse_buttons" xml:space="preserve">
+    <value>Переключить кнопки мыши в игре</value>
+  </data>
+  <data name="toggle_in_game_interface" xml:space="preserve">
+    <value>Переключить интерфейс в игре</value>
+  </data>
+  <data name="toggle_in_game_leaderboard" xml:space="preserve">
+    <value>Переключить таблицу лидеров в игре</value>
+  </data>
+  <data name="toggle_mod_selection" xml:space="preserve">
+    <value>Переключить выбор модов</value>
+  </data>
+  <data name="toggle_mute" xml:space="preserve">
+    <value>Переключить звук</value>
+  </data>
+  <data name="toggle_notifications" xml:space="preserve">
+    <value>Переключить уведомления</value>
+  </data>
+  <data name="toggle_now_playing" xml:space="preserve">
+    <value>Переключить оверлей «сейчас играет»</value>
+  </data>
+  <data name="toggle_pause_replay" xml:space="preserve">
+    <value>Пауза / продолжение реплея</value>
+  </data>
+  <data name="toggle_profile" xml:space="preserve">
+    <value>Переключить профиль</value>
+  </data>
+  <data name="toggle_replay_settings" xml:space="preserve">
+    <value>Переключить настройки реплея</value>
+  </data>
+  <data name="toggle_settings" xml:space="preserve">
+    <value>Переключить настройки</value>
+  </data>
+  <data name="toggle_skin_editor" xml:space="preserve">
+    <value>Переключить редактор скинов</value>
+  </data>
+  <data name="toggle_social" xml:space="preserve">
+    <value>Переключить социальный оверлей</value>
+  </data>
+  <data name="toggle_toolbar" xml:space="preserve">
+    <value>Переключить панель инструментов</value>
   </data>
 </root>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>{0} ha afegit {2} marques a la seva revisió de {1}</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>{0} ha afegit {2} marques a la seva revisió de {1} (d'abans de les notificacions)</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>{0} ha afegit 1 marca a la seva revisió de {1} (d'abans de les notificacions)</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>{0} ha afegit 1 marca a la seva revisió de {1}</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>{0} ha respost la teva revisió de {1} ({2})</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>{0} ha respost la teva revisió de {1} ({2}, d'abans de les notificacions)</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>Els mappers han respost {0} de les teves revisions</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>Els mappers han respost {0} de les teves revisions (d'abans de les notificacions)</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>{0} corregides</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>{0} revisions noves als teus mapes</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>{0} reobertes</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>{0} ha revisat {1} ({2} marques)</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>{0} ha revisat {1} ({2} marques, d'abans de les notificacions)</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>{0} ha revisat {1} (1 marca, d'abans de les notificacions)</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>{0} ha revisat {1} (1 marca)</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>{0} revisions als teus mapes</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>{0} revisions als teus mapes tenen marques noves</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>{0} no es corregiran</value>
+  </data>
+</root>

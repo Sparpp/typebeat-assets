@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
+    <value>클릭하면 언제든 첫 실행 설정을 이어서 진행합니다</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>에디터에서 보기 -&gt; 보컬 파형으로 이동하면 전체 오디오와 노래만 남긴 오디오 사이에서 파형 보기를 전환할 수 있습니다. 트랙을 추출하려면 Demucs 모델이 로컬에 설치되어 있어야 합니다</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>type!beat를 취향에 맞게 설정</value>
+  </data>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>첫 실행 설정</value>
+  </data>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>게임플레이 프리셋</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>게임플레이 모양을 선택합니다. 모든 항목은 나중에 설정 &gt; 게임플레이에서 바꿀 수 있습니다.</value>
+  </data>
   <data name="get_started" xml:space="preserve">
     <value>시작하기</value>
   </data>
-  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>언제든지 여기를 눌러 초기 설정을 계속할 수 있어요.</value>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Demucs 설치</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>초기 설정</value>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>로컬 자동 정렬기 설치</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>나에게 맞는 osu! 맞춤 설정</value>
+  <data name="local_aligner" xml:space="preserve">
+    <value>자동 정렬기</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>반가워요!</value>
-  </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>초기 설정 가이드입니다!
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>맵을 만들 때 type!beat는 ML 정렬기로 곡의 가사를 오디오에 맞춰 타이밍을 잡을 수 있습니다.
 
-osu!는 다양한 설정 사항들이 있는 게임이니, 곧바로 설정 창으로 뛰어들기엔 가끔은 버거울 수 있겠네요. 이 가이드가 여러분의 만족스러운 게임 플레이 경험을 위해 중요한 설정을 신속하고 간편하게 하실 수 있도록 도와드릴게요!</value>
+정렬기는 사용자의 컴퓨터에서 실행되며 용량은 약 4-5 GB입니다. 그래픽 카드가 괜찮거나 CPU가 빠르다면 설치할 만합니다.
+
+정렬기는 나중에 설정에서 언제든 설치할 수 있습니다.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>추천 맵</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>여러분이 원하시는 대로 osu!의 사용자 인터페이스 크기를 조정해 보세요.</value>
+    <value>type!beat 사용자 인터페이스의 크기를 원하는 대로 조절할 수 있습니다</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>동작</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>게임 경험을 향상시키고 더 많은 분들께서 접근하기 어렵지 않도록 하는 것을 목표로, 게임 동작에 있어서 몇 가지의 새로운 기본값을 적용했답니다.
+  <data name="welcome_description" xml:space="preserve">
+    <value>첫 실행 설정 가이드에 오신 것을 환영합니다!
 
-새로운 기본값 적용을 추천드리긴 하지만, 만약 이전의 osu!와 비슷한 느낌을 받아보고 싶으시다면, 클래식 기본값도 손쉽게 적용해보실 수 있어요.</value>
+type!beat는 설정 항목이 매우 많아서, 바로 설정부터 들여다보면 막막할 수 있습니다. 이 가이드로 중요한 선택을 먼저 끝내고 멋진 첫 경험을 시작해 보세요!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>새로운 기본값</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>클래식 기본값</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>환영합니다</value>
   </data>
 </root>

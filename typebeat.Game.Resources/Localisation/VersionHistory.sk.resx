@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Pridané: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Graf je už rovnaký ako vo v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>zvuk</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Zvuk vo v{0} nie je zvuk, ktorý má táto mapa teraz, takže časovanie nemusí sedieť</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>pozadie</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Zmeny: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 zmena</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Porovnať</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>pridané</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>Verzia v{0} nemá túto obtiažnosť</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>odstránené</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Tvoje zmeny sú zapísané, ale online ID mapy sa nepodarilo zachovať. Pred odoslaním sa na tú verziu vráť znova a zmeny zopakuj.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>prvé nahratie</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>písmo</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Táto obtiažnosť: vloží graf z v{0} do editora ako jednu zmenu, ktorú môžeš vrátiť späť. Detaily skladby a súbory zostanú.
+Celá sada: nahradí tvoju lokálnu kópiu verziou v{0}.
+Online sa nič nezmení, kým neodošleš.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Verziu v{0} sa nepodarilo načítať, nič sa nezmenilo</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Táto mapa sa teraz nemôže vrátiť späť, nič sa nezmenilo</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Vrátiť sa na v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Históriu verzií sa nepodarilo načítať</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Hľadá sa táto obtiažnosť vo v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>História verzií...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Žiadne zmeny v mape</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Neexistuje staršia verzia na porovnanie</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Návrat na v{0} prebehol, ale jej online ID sa nepodarilo zachovať. Pred odoslaním sa na ňu vráť znova.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>iné</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Odstránené: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Týmto nahradíš svoju lokálnu kópiu verziou v{0}. Neodoslané zmeny sa stratia. Online sa nič nezmení, kým neodošleš.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Táto obtiažnosť</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Táto obtiažnosť aj tak</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>História verzií</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Pre túto mapu nie je dostupná história verzií</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>vokály</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Celá sada</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ty</value>
+  </data>
+</root>

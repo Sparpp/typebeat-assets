@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} aggiunta</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Il grafico è già uguale a quello della v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>L'audio della v{0} non è quello attuale di questa mappa, quindi il timing potrebbe non combaciare</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>sfondo</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} modifiche</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 modifica</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Confronta</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>aggiunta</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>La v{0} non ha questa difficoltà</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>rimossa</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Le tue modifiche sono state applicate, ma non è stato possibile mantenere gli ID online della mappa. Prima di inviare, torna di nuovo a quella versione e rifai le modifiche.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>primo caricamento</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>font</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Questa difficoltà: porta il grafico della v{0} nell'editor, come una modifica annullabile. Dettagli del brano e file restano invariati.
+Intero set: sostituisce la tua copia locale con la v{0}.
+Online non cambia nulla finché non invii.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Impossibile caricare la v{0}, quindi non è cambiato nulla</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Al momento questa mappa non può tornare indietro, quindi non è cambiato nulla</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Torna alla v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Impossibile caricare la cronologia delle versioni</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Cerco questa difficoltà nella v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Cronologia versioni...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Nessuna modifica alla mappa</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Non esiste una versione precedente da confrontare</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Sei tornato alla v{0}, ma non è stato possibile mantenere i suoi ID online. Torna di nuovo a quella versione prima di inviare.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>altro</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} rimossa</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Questo sostituisce la tua copia locale con la v{0}. Le modifiche mai inviate andranno perse. Online non cambia nulla finché non invii.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Questa difficoltà</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Questa difficoltà comunque</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Cronologia versioni</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Nessuna cronologia delle versioni disponibile per questa mappa</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>voce</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Intero set</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+</root>

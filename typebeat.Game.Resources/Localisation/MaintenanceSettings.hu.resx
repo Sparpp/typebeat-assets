@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,87 +7,111 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="maintenance_section_header" xml:space="preserve">
-    <value>Karbantartás</value>
+  <data name="all_beatmaps_up_to_date" xml:space="preserve">
+    <value>Minden beatmap naprakész</value>
   </data>
-  <data name="select_directory" xml:space="preserve">
-    <value>Könyvtár kiválasztása</value>
+  <data name="all_offsets_reset" xml:space="preserve">
+    <value>Minden eltolás visszaállítva!</value>
   </data>
-  <data name="migration_in_progress" xml:space="preserve">
-    <value>Áttelepítés folyamatban</value>
+  <data name="beatmap_update_check_unavailable" xml:space="preserve">
+    <value>A szerver nem érhető el</value>
   </data>
-  <data name="migration_description" xml:space="preserve">
-    <value>Ez néhány percet igénybe vehet a lemeze(i)d sebességétől függően.</value>
+  <data name="beatmaps_updated" xml:space="preserve">
+    <value>Frissítve: {0} / {1} beatmap</value>
   </data>
-  <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>Kérlek ne nyúlj a játékhoz!</value>
+  <data name="checking_beatmaps_for_updates" xml:space="preserve">
+    <value>Frissítések keresése ({0} / {1})</value>
   </data>
-  <data name="select_new_location" xml:space="preserve">
-    <value>Kérünk, válassz egy új helyet</value>
-  </data>
-  <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>A célmappa már tartalmaz egy osu! telepítést. Használjam azt az adatot inkább?</value>
+  <data name="delete_all_beatmap_videos" xml:space="preserve">
+    <value>ÖSSZES beatmapvideó törlése</value>
   </data>
   <data name="delete_all_beatmaps" xml:space="preserve">
     <value>ÖSSZES beatmap törlése</value>
   </data>
-  <data name="delete_all_beatmap_videos" xml:space="preserve">
-    <value>ÖSSZES beatmap videójának törlése</value>
+  <data name="delete_all_collections" xml:space="preserve">
+    <value>ÖSSZES gyűjtemény törlése</value>
   </data>
-  <data name="reset_all_offsets" xml:space="preserve">
-    <value>Minden beatmap időeltolás alaphelyzetbe állítása</value>
+  <data name="delete_all_mod_presets" xml:space="preserve">
+    <value>ÖSSZES modelőbeállítás törlése</value>
   </data>
   <data name="delete_all_scores" xml:space="preserve">
     <value>ÖSSZES pontszám törlése</value>
   </data>
   <data name="delete_all_skins" xml:space="preserve">
-    <value>ÖSSZES kinézet törlése</value>
+    <value>ÖSSZES skin törlése</value>
   </data>
-  <data name="delete_all_collections" xml:space="preserve">
-    <value>ÖSSZES gyűjtemény törlése</value>
+  <data name="deleted_all_collections" xml:space="preserve">
+    <value>Minden gyűjtemény törölve!</value>
+  </data>
+  <data name="deleted_all_mod_presets" xml:space="preserve">
+    <value>Minden modelőbeállítás törölve!</value>
+  </data>
+  <data name="locally_modified_beatmaps_skipped" xml:space="preserve">
+    <value>{0} helyi módosítást tartalmazó pálya kihagyva</value>
+  </data>
+  <data name="maintenance_section_header" xml:space="preserve">
+    <value>Karbantartás</value>
+  </data>
+  <data name="migration_description" xml:space="preserve">
+    <value>A lemez(ek) sebességétől függően eltarthat néhány percig</value>
+  </data>
+  <data name="migration_in_progress" xml:space="preserve">
+    <value>Áthelyezés folyamatban</value>
+  </data>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>Nincs törölhető gyűjtemény!</value>
+  </data>
+  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
+    <value>Nincs törölhető modelőbeállítás!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>Nincs visszaállítható modelőbeállítás!</value>
+  </data>
+  <data name="no_videos_found_to_delete" xml:space="preserve">
+    <value>Nincs törölhető videó!</value>
+  </data>
+  <data name="prohibited_interact_during_migration" xml:space="preserve">
+    <value>A játékot közben ne használd!</value>
+  </data>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>ÖSSZES beatmap-eltolás visszaállítása</value>
+  </data>
+  <data name="reset_all_settings" xml:space="preserve">
+    <value>Beállítások visszaállítása alapértékre</value>
+  </data>
+  <data name="reset_all_settings_confirmation" xml:space="preserve">
+    <value>Minden beállítás visszaáll az alapértékre?</value>
   </data>
   <data name="restore_all_hidden_difficulties" xml:space="preserve">
     <value>Összes rejtett nehézség visszaállítása</value>
   </data>
   <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
-    <value>Összes nemrég törölt beatmaps visszaállítása</value>
-  </data>
-  <data name="delete_all_mod_presets" xml:space="preserve">
-    <value>ÖSSZES mod beállítás törlése</value>
+    <value>Nemrég törölt beatmapek visszaállítása</value>
   </data>
   <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>Nem rég törölt mod beállítások visszaállítása</value>
-  </data>
-  <data name="deleted_all_collections" xml:space="preserve">
-    <value>Összes gyűjtemény törölve!</value>
-  </data>
-  <data name="no_collections_found_to_delete" xml:space="preserve">
-    <value>Nincs gyűjtemény amit lehetne törölni!</value>
-  </data>
-  <data name="deleted_all_mod_presets" xml:space="preserve">
-    <value>Összes mod beállítás törölve!</value>
-  </data>
-  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
-    <value>Nincs mod beállítás amit lehetne törölni!</value>
+    <value>Nemrég törölt modelőbeállítások visszaállítása</value>
   </data>
   <data name="restored_all_deleted_mod_presets" xml:space="preserve">
-    <value>Nem rég törölt mod beállítások visszaállítva!</value>
+    <value>Minden törölt modelőbeállítás visszaállítva!</value>
   </data>
-  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
-    <value>Nincs mod beállítás amit vissza lehetne állítani!</value>
+  <data name="select_directory" xml:space="preserve">
+    <value>Könyvtár kiválasztása</value>
   </data>
-  <data name="stable_directory_select_header" xml:space="preserve">
-    <value>Kérlek válaszd ki az osu!stable telepítésed helyét</value>
+  <data name="select_new_location" xml:space="preserve">
+    <value>Válassz új helyet</value>
   </data>
-  <data name="all_offsets_reset" xml:space="preserve">
-    <value>Minden eltolás visszaállításra került!</value>
+  <data name="target_directory_already_installed_osu" xml:space="preserve">
+    <value>A célmappában már van type!beat telepítés. Az ottani adatok használata? A type!beat újraindul</value>
   </data>
-  <data name="no_videos_found_to_delete" xml:space="preserve">
-    <value>Nem találtak törölhető videókat!</value>
+  <data name="update_all_beatmaps" xml:space="preserve">
+    <value>Összes beatmap frissítése</value>
+  </data>
+  <data name="updating_beatmaps" xml:space="preserve">
+    <value>Beatmapek frissítése ({0} / {1})</value>
   </data>
 </root>

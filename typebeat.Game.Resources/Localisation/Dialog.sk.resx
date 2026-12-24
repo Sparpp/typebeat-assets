@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="beatmap_clear_scores_body_text" xml:space="preserve">
+    <value>Všetky lokálne skóre na {0}</value>
+  </data>
+  <data name="cancel" xml:space="preserve">
+    <value>Nie! Zrušiť misiu</value>
+  </data>
+  <data name="confirm" xml:space="preserve">
+    <value>Áno. Poďme na to</value>
+  </data>
+  <data name="confirm_abort_match_header_text" xml:space="preserve">
+    <value>Naozaj chceš prerušiť zápas?</value>
+  </data>
+  <data name="confirm_discard_changes_body_text" xml:space="preserve">
+    <value>Tým sa zahodia všetky neuložené zmeny</value>
+  </data>
+  <data name="confirm_discard_changes_cancel_button" xml:space="preserve">
+    <value>Nie, omyl</value>
+  </data>
+  <data name="confirm_discard_changes_header_text" xml:space="preserve">
+    <value>Naozaj sa chceš vrátiť?</value>
+  </data>
+  <data name="confirm_exit_body_text" xml:space="preserve">
+    <value>Posledná šanca vrátiť sa</value>
+  </data>
+  <data name="confirm_exit_body_text_ongoing_operations" xml:space="preserve">
+    <value>Momentálne beží niekoľko operácií na pozadí, ktoré sa pri pokračovaní prerušia:
+
+{0}</value>
+  </data>
+  <data name="confirm_exit_body_text_other_ongoing_operations" xml:space="preserve">
+    <value>Momentálne beží niekoľko operácií na pozadí, ktoré sa pri pokračovaní prerušia:
+
+{0}
+
+a {1} ďalších operácií.</value>
+  </data>
+  <data name="confirm_exit_cancel_button" xml:space="preserve">
+    <value>Ešte chvíľu...</value>
+  </data>
+  <data name="confirm_exit_header_text" xml:space="preserve">
+    <value>Naozaj chceš ukončiť type!beat?</value>
+  </data>
+  <data name="confirm_exit_multiplayer_match_body_text" xml:space="preserve">
+    <value>Naozaj chceš opustiť tento multiplayerový zápas?</value>
+  </data>
+  <data name="confirm_exit_ok_button" xml:space="preserve">
+    <value>Pustite ma von!</value>
+  </data>
+  <data name="delete_comment_body_text" xml:space="preserve">
+    <value>Naozaj chceš odstrániť svoj komentár?</value>
+  </data>
+  <data name="deletion_header_text" xml:space="preserve">
+    <value>Naozaj chceš odstrániť nasledovné:</value>
+  </data>
+  <data name="external_link_body_text" xml:space="preserve">
+    <value>Naozaj chceš otvoriť nasledujúci odkaz vo webovom prehliadači?
+
+{0}</value>
+  </data>
+  <data name="external_link_ok_button" xml:space="preserve">
+    <value>Otvoriť v prehliadači</value>
+  </data>
+  <data name="header_text" xml:space="preserve">
+    <value>Pozor</value>
+  </data>
+</root>

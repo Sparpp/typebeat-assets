@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0}: jau notiek atjaunināšana</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Atcelt</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Tavas izmaiņas sāktas no v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Tavas izmaiņas sāktas no vecākas versijas</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Turpināt</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Neizdevās pārvērst tavas izmaiņas</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Pārvērst vietējās izmaiņas par recenzijas atzīmējumiem</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Tavas izmaiņas sāktas no vecākas šīs kartes versijas, tāpēc pārvēršana atzīmē arī to, ko karšu veidotājs ir mainījis kopš tā laika, it kā tas būtu jāatsauc. Tomēr pārvērst?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Šāda veida karti nevar pārvērst</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>Jau atzīmētas izmaiņas: {0}</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 izmaiņa jau bija atzīmēta</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>Sasniegts atzīmējumu limits, izlaistas izmaiņas: {0}</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Sasniegts atzīmējumu limits, 1 izmaiņa izlaista</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>No tavām izmaiņām izveidoti atzīmējumi: {0}</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>No tavām izmaiņām izveidots 1 atzīmējums</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Pārvērš tavas vietējās izmaiņas...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Dzēst manu recenziju</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Dzēst lietotāja {0} recenziju?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Dzēst savu recenziju?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Dzēst</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Šī grūtības pakāpe vairs nav daļa no kartes</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Recenzēt var tikai augšupielādētas grūtības pakāpes</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Atmest izmaiņas</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Pārrakstīt tavu kopiju ar servera karti? Tavas izmaiņas tiks zaudētas</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Noņemti atzīmējumi: {0}</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Noņemts 1 atzīmējums</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Iepriekšējās versijas: {0}</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Ielādē karti...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Ielādē karti ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>Atzīmējumi: {0}</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 atzīmējums</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Atzīmējums atjaunināts</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Atzīmēts kā labots</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Atzīmējums pārvietots. Iesniedz recenziju, lai to nosūtītu vēlreiz</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Atzīmējums atkārtoti atvērts</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Atzīmējums atsaukts</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Atzīmēts kā netiks labots</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Tavas nesaglabātās izmaiņas ir saglabātas</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Nesaglabātās izmaiņas atjaunotas</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Nesaglabātās izmaiņas atjaunotas, bet šī grūtības pakāpe kopš tā laika ir mainījusies, tāpēc pārbaudi tās pirms saglabāšanas</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Paslēptās: {0}</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Paslēpt</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Ielādē recenzijas...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Tava vietējā karte atšķiras no servera kartes</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Karte tika atjaunināta pārvēršanas laikā, mēģini vēlreiz</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Recenzija jāveic oriģinālajai kartei</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Augšupielādēta jaunāka šīs kartes versija</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Šīs recenzijas vai atzīmējuma vairs nav</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Recenziju vēl nav</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Šo karti pašlaik nevar recenzēt</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Visas tavas izmaiņas jau ir atzīmētas</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nav ko pārvērst, tava vietējā karte atbilst servera kartei</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Tava kopija ir vecāka kartes versija</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Tava kopija vairs neatbilst servera kartei</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Savu karti recenzēt nevar</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (tu)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>recenzēt</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>recenzē</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Recenzija dzēsta</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>sasniegts atzīmējumu limits</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tava recenzija ir pilna (atzīmējumi: {0})</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Recenzija paslēpta</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Recenzija nosūtīta</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Recenzija parādīta</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Šīs grūtības pakāpes nav serverī</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>recenzē (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Šai kartei recenzijas nav pieejamas</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Recenzēt var tikai augšupielādētas kartes</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Rādīt atbildētos atzīmējumus</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Pieraksties, lai recenzētu kartes</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Pieraksties, lai redzētu un rakstītu recenzijas</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Sākt recenziju</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Recenzijas vēl ielādējas</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Beigt recenzēšanu</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Iesniegt</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Šī versija</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Mēģināt vēlreiz</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Parādīt</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Nezināms spēlētājs</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>Nenosūtīti atzīmējumi: {0}</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 nenosūtīts atzīmējums</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Tavus atzīmējumus pašlaik nevar nosūtīt</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Atjaunināšana pārraksta tavu kopiju un zaudē nesaglabātās izmaiņas: {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Atjaunināt manu kopiju</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Atjaunina {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Kaut kas nogāja greizi. Mēģini vēlreiz pēc brīža</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tava recenzija</value>
+  </data>
+</root>

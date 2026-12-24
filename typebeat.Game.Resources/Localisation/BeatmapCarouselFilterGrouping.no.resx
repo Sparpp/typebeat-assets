@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.AndOverWpm	{0} WPM og over</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.BelowStars	Under {0} stjerne|Under {0} stjerner</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.EnabledOnIntro	Aktivert på intro</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Favoritter</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Forrige måned</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Forrige uke</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.MinutesOrLess	{0} minutt eller mindre|{0} minutter eller mindre</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.MonthsAgo	{0} måned siden|{0} måneder siden</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Mine maps</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Aldri</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Ingen intro valgt</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.NoLanguageSet	Ingen språk valgt</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.NotInCollection	Ikke i samling</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.NotOnIntro	Ikke på intro</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Andre</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverBPM	Over {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverMinutes	Over {0} minutt|Over {0} minutter</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverMonthsAgo	Over {0} måned siden|Over {0} måneder siden</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.OverStars	Over {0} stjerne|Over {0} stjerner</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.RangeBPM	{0}-{1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.RangeWpm	{0} til {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.Stars	{0} stjerne|{0} stjerner</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>I dag</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.UnderBPM	Under {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.UnderWpm	Under {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Ukjent</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Uspilt</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Unranked</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Uten kilde</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>BeatmapCarouselFilterGrouping.Yesterday	I går</value>
+  </data>
+</root>

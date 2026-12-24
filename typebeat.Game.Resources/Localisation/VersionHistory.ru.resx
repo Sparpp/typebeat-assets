@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Добавлено: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Карта уже совпадает с v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>аудио</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Аудио v{0} отличается от текущего аудио этой карты, тайминг может не совпасть</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>фон</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Изменений: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 изменение</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Сравнить</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>добавлена</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>В v{0} нет этой сложности</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>удалена</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Изменения внесены, но онлайн-ID карты сохранить не удалось. Перед отправкой снова вернитесь к этой версии и повторите изменения.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>первая загрузка</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>шрифт</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Эта сложность: переносит карту из v{0} в редактор как одно изменение, которое можно отменить. Данные песни и файлы не меняются.
+Весь набор: заменяет локальную копию версией v{0}.
+Онлайн ничего не меняется до отправки.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Не удалось загрузить v{0}, ничего не изменено</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Сейчас эту карту нельзя откатить, ничего не изменено</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Вернуться к v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Не удалось загрузить историю версий</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Поиск этой сложности в v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>История версий...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>В карте нет изменений</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Нет более ранней версии для сравнения</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Выполнен возврат к v{0}, но её онлайн-ID сохранить не удалось. Перед отправкой вернитесь к ней ещё раз.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>другое</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Удалено: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Локальная копия будет заменена версией v{0}. Неотправленные изменения будут потеряны. Онлайн ничего не меняется до отправки.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Эта сложность</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Всё равно эта сложность</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>История версий</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Для этой карты нет истории версий</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>видео</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>вокал</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Весь набор</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Вы</value>
+  </data>
+</root>

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} is already updating</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Your changes started from v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Your changes started from an older version</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Couldn't convert your changes</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Convert local changes to review flags</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Your changes started from an older version of this map, so converting them also flags what the mapper has changed since, as if it should be undone. Convert anyway?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>This kind of map can't be converted</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} changes were already flagged</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 change was already flagged</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>max flag limit reached, {0} changes left out</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>max flag limit reached, 1 change left out</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} flags created from your changes</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 flag created from your changes</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Converting your local changes...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Delete my review</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Delete {0}'s review?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Delete your review?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>This difficulty is no longer part of the map</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Only uploaded difficulties can be reviewed</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Discard changes</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Overwrite your copy with the server's map? Your changes are lost</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} flags were removed</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 flag was removed</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Earlier versions ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Fetching the map...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Fetching the map ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} flags</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 flag</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Flag updated</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Marked fixed</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Flag moved. Submit your review to send it again</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Flag reopened</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Flag withdrawn</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Marked won't fix</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Your unsaved changes are kept</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Restored unsaved changes</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Restored unsaved changes, but this difficulty changed since then, so check them before saving</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Hidden ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Loading reviews...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Your local map differs from the server's map</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>The map was updated while converting, try again</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Review must be done on the original map</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>A newer version of this map was uploaded</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>That review or flag no longer exists</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>No reviews yet</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>This map can't be reviewed right now</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>All your changes are already flagged</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nothing to convert, your local map matches the server's map</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Your copy is an older version of the map</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Your copy no longer matches the server's map</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>You can't review your own map</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (you)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>review</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>reviewing</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Review deleted</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>max flag limit reached</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Your review is full ({0} flags)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Review hidden</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Review sent</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Review shown</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>This difficulty isn't on the server</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>now reviewing (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Reviews aren't available for this map</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Only uploaded maps can be reviewed</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Show answered flags</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Sign in to review maps</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Sign in to see and write reviews</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Start a review</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Reviews are still loading</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Stop reviewing</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>This version</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Unhide</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Unknown player</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} unsent flags</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 unsent flag</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Your flags can't be sent right now</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Updating overwrites your copy and loses your unsaved changes on {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Update my copy</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Updating {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Something went wrong. Try again in a moment</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Your review</value>
+  </data>
+</root>

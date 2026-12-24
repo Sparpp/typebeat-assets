@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,38 +7,96 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <data name="change_renderer_configuration" xml:space="preserve">
+    <value>Za promjenu renderera igra će se zatvoriti. Otvori je ponovno</value>
+  </data>
+  <data name="combo_colour_normalisation" xml:space="preserve">
+    <value>Normalizacija boja comba</value>
+  </data>
+  <data name="display" xml:space="preserve">
+    <value>Zaslon</value>
+  </data>
+  <data name="frame_limiter" xml:space="preserve">
+    <value>Ograničenje broja sličica</value>
+  </data>
+  <data name="graphics_section_header" xml:space="preserve">
+    <value>Grafika</value>
+  </data>
+  <data name="horizontal_position" xml:space="preserve">
+    <value>Vodoravni položaj</value>
+  </data>
+  <data name="horizontal_scale" xml:space="preserve">
+    <value>Vodoravno skaliranje</value>
+  </data>
+  <data name="jpg_web_friendly" xml:space="preserve">
+    <value>JPG (za web)</value>
+  </data>
+  <data name="layout_header" xml:space="preserve">
+    <value>Raspored</value>
+  </data>
+  <data name="minimise_on_focus_loss" xml:space="preserve">
+    <value>Minimiziraj type!beat pri prelasku na drugu aplikaciju</value>
+  </data>
+  <data name="not_fullscreen_note" xml:space="preserve">
+    <value>Rad bez cjelozaslonskog načina povećat će kašnjenje unosa!</value>
+  </data>
+  <data name="png_lossless" xml:space="preserve">
+    <value>PNG (bez gubitaka)</value>
+  </data>
+  <data name="renderer" xml:space="preserve">
+    <value>Renderer</value>
+  </data>
+  <data name="renderer_header" xml:space="preserve">
+    <value>Renderer</value>
+  </data>
+  <data name="resolution" xml:space="preserve">
+    <value>Razlučivost</value>
+  </data>
+  <data name="screen_mode" xml:space="preserve">
+    <value>Način zaslona</value>
+  </data>
+  <data name="screen_scaling" xml:space="preserve">
+    <value>Skaliranje zaslona</value>
+  </data>
+  <data name="screenshot_format" xml:space="preserve">
+    <value>Format snimke zaslona</value>
+  </data>
+  <data name="screenshots" xml:space="preserve">
+    <value>Snimke zaslona</value>
+  </data>
+  <data name="show_cursor_in_screenshots" xml:space="preserve">
+    <value>Prikaži kursor izbornika na snimkama zaslona</value>
+  </data>
+  <data name="show_fps" xml:space="preserve">
+    <value>Prikaži FPS</value>
+  </data>
+  <data name="shrink_game_to_safe_area" xml:space="preserve">
+    <value>Smanji igru da izbjegne kamere i izreze</value>
+  </data>
+  <data name="storyboard_video" xml:space="preserve">
+    <value>Storyboard / video</value>
+  </data>
+  <data name="threading_mode" xml:space="preserve">
+    <value>Način višedretvenosti</value>
+  </data>
+  <data name="ui_scaling" xml:space="preserve">
+    <value>Skaliranje sučelja</value>
+  </data>
+  <data name="use_hardware_acceleration" xml:space="preserve">
+    <value>Koristi hardversko ubrzanje</value>
+  </data>
+  <data name="vertical_position" xml:space="preserve">
+    <value>Okomiti položaj</value>
+  </data>
+  <data name="vertical_scale" xml:space="preserve">
+    <value>Okomito skaliranje</value>
+  </data>
+  <data name="video_header" xml:space="preserve">
+    <value>Reprodukcija videa</value>
+  </data>
 </root>

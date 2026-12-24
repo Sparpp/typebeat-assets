@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Додано {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Мапа вже така сама, як у v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>аудіо</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Аудіо з v{0} відрізняється від аудіо цієї мапи, тож тайминг може не збігатися</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>фон</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Змін: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 зміна</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Порівняти</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>додано</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>У v{0} немає цієї складності</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>видалено</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Твої зміни збережено, але онлайн-ID мапи зберегти не вдалося. Перед надсиланням знову поверни ту версію і повтори свої зміни.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>перше завантаження</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>шрифт</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Ця складність: переносить мапу з v{0} у редактор як одну зміну, яку можна скасувати. Відомості про пісню й файли лишаються без змін.
+Увесь набір: замінює твою локальну копію на v{0}.
+Онлайн нічого не зміниться, доки ти не надішлеш.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Не вдалося завантажити v{0}, тож нічого не змінено</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Ця мапа зараз не може повернутися назад, тож нічого не змінено</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Повернутися до v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Не вдалося завантажити історію версій</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Пошук цієї складності у v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Історія версій...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Мапа не змінювалась</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Немає ранішої версії для порівняння</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Повернуто до v{0}, але її онлайн-ID зберегти не вдалося. Поверни її ще раз перед надсиланням.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>інше</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Видалено {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Це замінить твою локальну копію на v{0}. Ненадіслані зміни буде втрачено. Онлайн нічого не зміниться, доки ти не надішлеш.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Ця складність</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Усе одно ця складність</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Історія версій</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Для цієї мапи немає історії версій</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>відео</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>вокал</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Увесь набір</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ти</value>
+  </data>
+</root>

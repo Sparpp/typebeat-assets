@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} ja s'està actualitzant</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Cancel·lar</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Els teus canvis parteixen de la v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Els teus canvis parteixen d'una versió anterior</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>No s'han pogut convertir els teus canvis</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Convertir els canvis locals en marques de revisió</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Els teus canvis parteixen d'una versió anterior d'aquest mapa, per això en convertir-los també es marca el que el mapper ha canviat des de llavors, com si s'hagués de desfer. Convertir igualment?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Aquest tipus de mapa no es pot convertir</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} canvis ja estaven marcats</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 canvi ja estava marcat</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>s'ha assolit el límit màxim de marques, {0} canvis exclosos</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>s'ha assolit el límit màxim de marques, 1 canvi exclòs</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} marques creades a partir dels teus canvis</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 marca creada a partir dels teus canvis</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Convertint els teus canvis locals...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Eliminar la meva revisió</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Eliminar la revisió de {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Eliminar la teva revisió?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Aquesta dificultat ja no forma part del mapa</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Només es poden revisar les dificultats pujades</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Descartar els canvis</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Sobreescriure la teva còpia amb el mapa del servidor? Perdràs els teus canvis</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>S'han eliminat {0} marques</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>S'ha eliminat 1 marca</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Versions anteriors ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Obtenint el mapa...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Obtenint el mapa ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} marques</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 marca</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Marca actualitzada</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Marcat com a corregit</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Marca moguda. Envia la revisió per tornar-la a enviar</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Marca reoberta</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Marca retirada</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Marcat com a no es corregirà</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Els teus canvis no desats es conserven</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>S'han restaurat els canvis no desats</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>S'han restaurat els canvis no desats, però aquesta dificultat ha canviat des de llavors, així que revisa'ls abans de desar</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Ocultes ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Ocultar</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Carregant revisions...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>El teu mapa local difereix del mapa del servidor</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>El mapa s'ha actualitzat durant la conversió, torna-ho a provar</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>La revisió s'ha de fer sobre el mapa original</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>S'ha pujat una versió més recent d'aquest mapa</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Aquesta revisió o marca ja no existeix</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Encara no hi ha revisions</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Aquest mapa no es pot revisar ara mateix</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Tots els teus canvis ja estan marcats</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>No hi ha res a convertir, el teu mapa local coincideix amb el del servidor</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>La teva còpia és una versió anterior del mapa</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>La teva còpia ja no coincideix amb el mapa del servidor</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>No pots revisar el teu propi mapa</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (tu)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>revisió</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>revisant</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Revisió eliminada</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>s'ha assolit el límit màxim de marques</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>La teva revisió és plena ({0} marques)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Revisió oculta</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Revisió enviada</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Revisió visible</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Aquesta dificultat no és al servidor</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>revisant ara (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>No hi ha revisions disponibles per a aquest mapa</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Només es poden revisar els mapes pujats</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Mostrar les marques respostes</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Inicia la sessió per revisar mapes</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Inicia la sessió per veure i escriure revisions</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Començar una revisió</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Les revisions encara s'estan carregant</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Deixar de revisar</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Enviar</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Aquesta versió</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Tornar-ho a provar</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Mostrar</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Jugador desconegut</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} marques sense enviar</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 marca sense enviar</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Ara mateix no es poden enviar les teves marques</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>L'actualització sobreescriu la teva còpia i perds els canvis no desats a {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Actualitzar la meva còpia</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Actualitzant {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Alguna cosa ha anat malament. Torna-ho a provar d'aquí a un moment</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>La teva revisió</value>
+  </data>
+</root>

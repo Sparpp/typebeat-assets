@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Προστέθηκε: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Το chart είναι ήδη ίδιο με το της v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>ήχος</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Ο ήχος της v{0} δεν είναι ο ήχος που έχει τώρα αυτός ο χάρτης, οπότε ο χρονισμός μπορεί να μην ταιριάζει</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>φόντο</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} αλλαγές</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 αλλαγή</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Σύγκριση</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>προστέθηκε</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>Η v{0} δεν έχει αυτή τη δυσκολία</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>αφαιρέθηκε</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Οι αλλαγές σου έχουν εφαρμοστεί, αλλά τα online ID του χάρτη δεν διατηρήθηκαν. Πριν την υποβολή, γύρνα ξανά σε εκείνη την έκδοση και ξανακάνε τις αλλαγές σου.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>πρώτη ανάρτηση</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>γραμματοσειρά</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Αυτή η δυσκολία: φορτώνει το chart της v{0} στον επεξεργαστή, ως μία αλλαγή που μπορείς να αναιρέσεις. Τα στοιχεία και τα αρχεία του τραγουδιού μένουν όπως είναι.
+Ολόκληρο το σετ: αντικαθιστά το τοπικό σου αντίγραφο με την v{0}.
+Τίποτα δεν αλλάζει στο διαδίκτυο μέχρι να κάνεις υποβολή.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Δεν φορτώθηκε η v{0}, οπότε δεν άλλαξε τίποτα</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Αυτός ο χάρτης δεν μπορεί να γυρίσει πίσω αυτή τη στιγμή, οπότε δεν άλλαξε τίποτα</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Επιστροφή στην v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Δεν φορτώθηκε το ιστορικό εκδόσεων</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Αναζήτηση αυτής της δυσκολίας στην v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Ιστορικό εκδόσεων...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Καμία αλλαγή στον χάρτη</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Δεν υπάρχει προηγούμενη έκδοση για σύγκριση</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Έγινε επιστροφή στην v{0}, αλλά τα online ID της δεν διατηρήθηκαν. Γύρνα ξανά σε αυτήν πριν την υποβολή.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>άλλο</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Αφαιρέθηκε: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Αυτό αντικαθιστά το τοπικό σου αντίγραφο με την v{0}. Οι αλλαγές που δεν έχεις υποβάλει χάνονται. Τίποτα δεν αλλάζει στο διαδίκτυο μέχρι να κάνεις υποβολή.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Αυτή η δυσκολία</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Αυτή η δυσκολία παρ' όλα αυτά</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Ιστορικό εκδόσεων</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Δεν υπάρχει ιστορικό εκδόσεων για αυτόν τον χάρτη</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>βίντεο</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>φωνητικά</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Ολόκληρο το σετ</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Εσύ</value>
+  </data>
+</root>

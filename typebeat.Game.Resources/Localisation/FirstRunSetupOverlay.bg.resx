@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Да започнем</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Кликнете за довършване на първоначалната настройка</value>
+    <value>Кликни, за да продължиш първоначалната настройка по всяко време</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>В редактора можеш да отидеш на Изглед -&gt; Вокална звукова форма, за да превключиш изгледа между пълното аудио и аудиото само с пеенето. За да се извлече музиката, моделът Demucs трябва да е инсталиран локално</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>Настрой type!beat по свой вкус</value>
   </data>
   <data name="first_run_setup_title" xml:space="preserve">
     <value>Първоначална настройка</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Настройте osu! по ваш вкус</value>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Предварителна настройка на играта</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Избери как изглежда играта ти. Всичко може да се промени по-късно в Настройки &gt; Игра.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Започни</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Инсталирай Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Инсталирай локалния автоматичен подравнител</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Автоподравняване</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Когато създаваш карта, type!beat може да използва ML подравнител, който съгласува времето на текста на песента с аудиото.
+
+Подравнителят работи на твоя компютър, изтеглянето е около 4-5 GB и си струва да го инсталираш, ако имаш добра видеокарта или бърз процесор.
+
+Можеш да инсталираш подравнителя и по-късно от Настройки.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Препоръчани карти</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>Размерът на интерфейса на type!beat може да се нагласи по твой вкус</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>Добре дошъл в ръководството за първоначална настройка!
+
+type!beat е много настройваема игра и да се впуснеш направо в настройките понякога може да е тромаво. Това ръководство ще те преведе през важните избори, за да започнеш отлично!</value>
   </data>
   <data name="welcome_title" xml:space="preserve">
     <value>Добре дошли</value>
-  </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Приветстваме ви в съветника за първоначална настройка!
-
-osu! е игра с големи възможности за настройка, и впускането директно в настройките може да бъде претоварващо. Този съветник ще помогне да направите важните избори сега, за да подсигури страхотно първо изживяване!</value>
-  </data>
-  <data name="ui_scale_description" xml:space="preserve">
-    <value>Големината на интерфейса в osu! може да бъде настроена по ваше предпочитание.</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Поведение</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Въведени са някои нови настройки за поведение на играта, с цел да се подобри изживяването и удобството за всички.
-
-Препоръчваме да опитате новите настройки, но ако предпочитате нещата да се усещат като класическия osu!, лесно може да изберете класическите настройки отдолу.</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Нови настройки</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Класически настройки</value>
   </data>
 </root>

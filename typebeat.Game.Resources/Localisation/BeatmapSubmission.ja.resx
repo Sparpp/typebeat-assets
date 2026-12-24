@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="beatmap_submission_description" xml:space="preserve">
+    <value>ビートマップを世界に公開しましょう!</value>
+  </data>
+  <data name="beatmap_submission_target_caption" xml:space="preserve">
+    <value>ビートマップの投稿先を選んでください</value>
+  </data>
+  <data name="beatmap_submission_target_pending" xml:space="preserve">
+    <value>保留中(完成済み、ランク申請可)</value>
+  </data>
+  <data name="beatmap_submission_target_unranked" xml:space="preserve">
+    <value>未承認(完成済み、ランク申請なし)</value>
+  </data>
+  <data name="beatmap_submission_target_wip" xml:space="preserve">
+    <value>制作中 / 助力求む(未完成、ランク申請不可)</value>
+  </data>
+  <data name="beatmap_submission_title" xml:space="preserve">
+    <value>ビートマップの投稿</value>
+  </data>
+  <data name="check_content_usage_guidelines" xml:space="preserve">
+    <value>詳しくはコンテンツ使用ガイドラインをご確認ください</value>
+  </data>
+  <data name="confirm_submission" xml:space="preserve">
+    <value>ビートマップを投稿!</value>
+  </data>
+  <data name="content_permissions" xml:space="preserve">
+    <value>コンテンツの権限</value>
+  </data>
+  <data name="content_permissions_acknowledgement" xml:space="preserve">
+    <value>了解しました</value>
+  </data>
+  <data name="content_permissions_disclaimer" xml:space="preserve">
+    <value>続行する前に、アップロードするコンテンツがアップロードを許可されているかをご確認ください。プラットフォームにアップロードするコンテンツの責任はご自身にあります。判断に迷う場合は、アップロード前に制作者へ許可を求めてください。</value>
+  </data>
+  <data name="empty_beatmaps_cannot_be_submitted" xml:space="preserve">
+    <value>空のビートマップは投稿できません</value>
+  </data>
+  <data name="explicit_content" xml:space="preserve">
+    <value>このビートマップには露骨な表現が含まれています</value>
+  </data>
+  <data name="exporting" xml:space="preserve">
+    <value>互換性のためビートマップをエクスポート中...</value>
+  </data>
+  <data name="finishing" xml:space="preserve">
+    <value>仕上げ中...</value>
+  </data>
+  <data name="language_must_be_set_before_submission" xml:space="preserve">
+    <value>先にセットアップで曲の言語を設定してください</value>
+  </data>
+  <data name="load_in_browser_after_submission" xml:space="preserve">
+    <value>投稿後にブラウザーで開く</value>
+  </data>
+  <data name="preparing" xml:space="preserve">
+    <value>アップロードの準備中...</value>
+  </data>
+  <data name="submission_settings" xml:space="preserve">
+    <value>投稿設定</value>
+  </data>
+  <data name="uploading" xml:space="preserve">
+    <value>ビートマップの内容をアップロード中...</value>
+  </data>
+</root>

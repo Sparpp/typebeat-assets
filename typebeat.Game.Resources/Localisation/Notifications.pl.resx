@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,164 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>powiadomienia</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Wylogowano cię z powodu zmiany na koncie. Zaloguj się ponownie</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>bądź na bieżąco</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Akcja została przerwana przez wyświetlone okno dialogowe</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Uruchomione zadania</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Wylogowano cię na tym urządzeniu z powodu logowania na twoje konto na innym urządzeniu</value>
   </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Wyczyść</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Niski poziom energii baterii! Podłącz urządzenie do ładowania, by zapobiec nieoczekiwanym zdarzeniom podczas rozgrywki.</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Głośność gry jest ustawiona zbyt nisko, by cokolwiek usłyszeć! Kliknij tutaj, by przywrócić dźwięk.</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Automatyczne przejście nie jest dostępne dla bieżącego trybu gry!</value>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Połączenie z usługami online zostało przerwane. type!beat będzie działać z ograniczoną funkcjonalnością</value>
   </data>
   <data name="audio_playback_issue" xml:space="preserve">
-    <value>Wygląda na to, że osu! nie odtwarza dźwięku poprawnie.\n\nSpróbuj wybrać prawidłowe urządzenie wyjścia w ustawieniach.</value>
+    <value>type!beat nie potrafi poprawnie odtwarzać dźwięku.
+
+Spróbuj zmienić urządzenie audio na działające.</value>
   </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Wyświetlanie HUD-u jest aktualnie wyłączone. Możesz to zmienić poprzez naciśnięcie {0}.</value>
+  <data name="battery_low" xml:space="preserve">
+    <value>Niski poziom baterii! Naładuj urządzenie, aby uniknąć przerw w rozgrywce</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>Adres URL {0} korzysta z niewspieranego lub niebezpiecznego protokołu i nie zostanie otwarty.</value>
+  <data name="clear_all" xml:space="preserve">
+    <value>Wyczyść wszystko</value>
   </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Kolejne wiadomości zostały zarejestrowane. Kliknij tutaj, aby wyświetlić pliki z logami.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Trwa przygotowanie importu kolekcji...</value>
   </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Obsługiwanie tabletów zostało wyłączone z powodu wystąpienia następującego błędu: „{0}”</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Zaimportowano kolekcje: {0}</value>
   </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Wykryto problem z tabletem - twoje urządzenie może nie działać prawidłowo. Kliknij tutaj, aby wyświetlić listę wszystkich obsługiwanych tabletów.</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Zaimportowano kolekcje: {0} z {1}</value>
   </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Ten typ linków nie jest jeszcze obsługiwany!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} zaprasza Cię do meczu wieloosobowego „{1}”! Kliknij tutaj, aby dołączyć.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Nie posiadasz beatmapy do tej powtórki.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Pobieranie: {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Pobieranie brakującej beatmapy do powtórki...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Twoja lokalna kopia beatmapy jest niekompatybilna z tą powtórką. Spróbuj zaktualizować lub pobrać ponownie beatmapę.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Korzystasz teraz z wersji {0}. 
-Sprawdź, co się zmieniło!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Aktualizacja jest gotowa do zainstalowania. Kliknij tutaj, aby uruchomić grę ponownie!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Nie korzystasz z oficjalnej wersji gry. Twoje wyniki nie zostaną przesłane a inne funkcje online mogą nie działać prawidłowo.</value>
+    <value>Pobieranie brakującej beatmapy dla tej powtórki...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
     <value>Pobieranie aktualizacji...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Ta gra wieloosobowa zakończyła się. Kliknij tutaj, aby wyświetlić wyniki.</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Uruchamianie type!beat jako {0} nie poprawia wydajności, może zepsuć integracje i stanowi zagrożenie dla bezpieczeństwa. Uruchom grę jako zwykły użytkownik</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Wykryto ostrzeżenie dotyczące tabletu, który może nie działać poprawnie. Kliknij tutaj, aby zobaczyć listę obsługiwanych tabletów</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Ten błąd został automatycznie zgłoszony zespołowi programistów</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Wyeksportowano {0}! Kliknij, aby zobaczyć</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Eksportowanie {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Głośność gry jest zbyt niska, by cokolwiek usłyszeć! Kliknij tutaj, aby ją przywrócić</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>czekamy na ciebie</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>powiadomienia</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} zaprasza cię na mecz wieloosobowy „{1}"! Kliknij, aby dołączyć</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Wyeksportowano logi! Kliknij, aby zobaczyć</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Eksportowanie logów...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>W macOS instalacja type!beat w katalogu innym niż /Applications lub {0}/Applications może powodować problemy z aktualizacją gry. Przenieś instalację do jednej z tych lokalizacji</value>
   </data>
   <data name="mention" xml:space="preserve">
     <value>Wzmianka</value>
   </data>
   <data name="mention_details" xml:space="preserve">
-    <value>{0} na kanale {1}</value>
+    <value>{0} w {1}</value>
   </data>
-  <data name="friend_online" xml:space="preserve">
-    <value>Online: {0}</value>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Twoja lokalna kopia beatmapy dla tej powtórki wygląda inaczej, niż powinna. Być może musisz ją zaktualizować lub pobrać ponownie</value>
   </data>
-  <data name="friend_offline" xml:space="preserve">
-    <value>Offline: {0}</value>
-  </data>
-  <data name="api_connection_interrupted" xml:space="preserve">
-    <value>Połączenie z usługami online zostało przerwane. osu! będzie działać z ograniczoną funkcjonalnością.</value>
-  </data>
-  <data name="another_device_disconnect" xml:space="preserve">
-    <value>Nastąpiło wylogowanie z powodu zalogowania się na innym urządzeniu.</value>
-  </data>
-  <data name="account_change_disconnect" xml:space="preserve">
-    <value>Nastąpiło wylogowanie z powodu zmian na Twoim koncie. Zaloguj się ponownie.</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>Pobieranie {0}</value>
-  </data>
-  <data name="collections_import_initialising" xml:space="preserve">
-    <value>Inicjalizowanie importu kolekcji...</value>
-  </data>
-  <data name="reading_collections" xml:space="preserve">
-    <value>Odczytywanie informacji o kolekcjach...</value>
-  </data>
-  <data name="collections_import_progress" xml:space="preserve">
-    <value>Zaimportowano {0} kolekcji</value>
-  </data>
-  <data name="collections_import_progress_total" xml:space="preserve">
-    <value>Zaimportowano {0} / {1} kolekcji</value>
-  </data>
-  <data name="error_automatically_reported" xml:space="preserve">
-    <value>Ten błąd został automatycznie zgłoszony do zespołu deweloperskiego.</value>
-  </data>
-  <data name="update_available" xml:space="preserve">
-    <value>Znaleziono nowszą wersję osu! ({0} → {1}).</value>
-  </data>
-  <data name="update_available_manual_install" xml:space="preserve">
-    <value>Kliknij tutaj, aby pobrać nową wersję, która może być zainstalowana na twojej istniejącej instalacji.</value>
-  </data>
-  <data name="update_available_package_managed" xml:space="preserve">
-    <value>Sprawdź swój menedżer pakietów / dostawcę pakietów, aby zaktualizować osu!</value>
-  </data>
-  <data name="action_interrupted_by_dialog" xml:space="preserve">
-    <value>Akcja została przerwana przez przeszkadzające okno dialogowe.</value>
-  </data>
-  <data name="file_export_ongoing" xml:space="preserve">
-    <value>Eksportowanie {0}...</value>
-  </data>
-  <data name="file_export_finished" xml:space="preserve">
-    <value>Wyeksportowano {0}! Kliknij, aby wyświetlić.</value>
-  </data>
-  <data name="logs_export_ongoing" xml:space="preserve">
-    <value>Eksportowanie logów...</value>
-  </data>
-  <data name="logs_export_finished" xml:space="preserve">
-    <value>Wyeksportowano logi! Kliknij, aby je wyświetlić.</value>
-  </data>
-  <data name="elevated_privileges" xml:space="preserve">
-    <value>Uruchamianie osu! jako {0} nie poprawia wydajności, może sprawić, że niektóre integracje przestaną działać oraz stwarza ono zagrożenie bezpieczeństwa. Uruchom grę jako zwykły użytkownik.</value>
-  </data>
-  <data name="macos_app_location" xml:space="preserve">
-    <value>Na macOS, instalacja osu! do katalogu innego niż /Applications lub {0}/Applications może powodować problemy z aktualizacją gry. Prosimy o przeniesienie instalacji gry do jednego z podanych katalogów.</value>
-  </data>
-  <data name="screenshot_saved" xml:space="preserve">
-    <value>Zapisano zrzut ekranu! Kliknij, aby wyświetlić.
-{0}</value>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Nie masz beatmapy dla tej powtórki</value>
   </data>
   <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
-    <value>Serwer multiplayer niedługo wróci...</value>
+    <value>Serwer gry wieloosobowej zaraz wróci...</value>
   </data>
   <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
-    <value>Serwer multiplayer zrestartuje się za {0}.</value>
+    <value>Serwer gry wieloosobowej uruchomi się ponownie za {0}</value>
   </data>
-  <data name="collection_created" xml:space="preserve">
-    <value>Utworzono nową kolekcję „{0}” z {1} beatmapami.</value>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Obecny zestaw zasad nie ma dostępnego moda autoplay!</value>
   </data>
-  <data name="collection_beatmaps_added" xml:space="preserve">
-    <value>Dodano {0} beatmapów do kolekcji "{1}".</value>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Wczytywanie kolekcji...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Uruchomione zadania</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Nakładka wyniku jest obecnie wyłączona. Możesz ją przełączyć klawiszem {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Zapisano zrzut ekranu! Kliknij, aby zobaczyć.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Wysyłasz zrzuty ekranu zbyt szybko!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Nie udało się wysłać zrzutu ekranu</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Wysłano zrzut ekranu! Link został skopiowany do schowka</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Kolejne komunikaty zostały zapisane w logach. Kliknij, aby zobaczyć pliki logów</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Wyłączanie obsługi tabletu z powodu błędu: „{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Ten typ linku nie jest jeszcze obsługiwany!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>Adres URL {0} ma nieobsługiwany lub niebezpieczny protokół i nie zostanie otwarty</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>Znaleziono nowszą wersję type!beat ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Kliknij tutaj, aby pobrać nową wersję, którą można zainstalować na istniejącej instalacji</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Zaktualizuj type!beat za pomocą menedżera pakietów lub dostawcy!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Aktualizacja gotowa do instalacji. Kliknij, aby uruchomić ponownie!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Wysyłanie zrzutu ekranu...</value>
   </data>
 </root>

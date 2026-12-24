@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM ir daugiau</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Žemiau {0} žvaigždutės|Žemiau {0} žvaigždučių|Žemiau {0} žvaigždučių</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Įjungta įžangoje</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Mėgstami</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Pastarąjį mėnesį</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Pastarąją savaitę</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} minutė ar mažiau|{0} minutės ar mažiau|{0} minučių ar mažiau</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>Prieš {0} mėnesį|Prieš {0} mėnesius|Prieš {0} mėnesių</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Mano mapai</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Niekada</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Įžanga nenustatyta</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Kalba nenustatyta</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Ne kolekcijoje</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Ne įžangoje</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Kita</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Virš {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Virš {0} minutės|Virš {0} minučių|Virš {0} minučių</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Daugiau nei prieš {0} mėnesį|Daugiau nei prieš {0} mėnesius|Daugiau nei prieš {0} mėnesių</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Virš {0} žvaigždutės|Virš {0} žvaigždučių|Virš {0} žvaigždučių</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>Nuo {0} iki {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} žvaigždutė|{0} žvaigždutės|{0} žvaigždučių</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Šiandien</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Žemiau {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>Žemiau {0} WPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Nežinoma</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Nežaista</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Nereitinguota</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Be šaltinio</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Vakar</value>
+  </data>
+</root>

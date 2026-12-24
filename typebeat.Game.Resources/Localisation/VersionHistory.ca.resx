@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} afegida</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>El gràfic ja és igual que a la v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>àudio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>L'àudio de la v{0} no és l'àudio que té ara aquest mapa, per tant el ritme potser no encaixa</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>fons</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} canvis</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 canvi</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Comparar</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>afegida</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>La v{0} no té aquesta dificultat</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>eliminada</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Els teus canvis s'han aplicat, però no s'han pogut conservar els ID en línia del mapa. Abans d'enviar, torna a aquesta versió una altra vegada i refés els canvis.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>primera pujada</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>tipus de lletra</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Aquesta dificultat: posa el gràfic de la v{0} a l'editor, com un únic canvi que pots desfer. Els detalls de la cançó i els fitxers no canvien.
+Tot el conjunt: substitueix la teva còpia local per la v{0}.
+Res no canvia en línia fins que ho enviïs.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>No s'ha pogut carregar la v{0}, així que no s'ha canviat res</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Aquest mapa no pot tornar enrere ara mateix, així que no s'ha canviat res</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Tornar a la v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>No s'ha pogut carregar l'historial de versions</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Cercant aquesta dificultat a la v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Historial de versions...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Cap canvi al mapa</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>No hi ha cap versió anterior amb què comparar</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>S'ha tornat a la v{0}, però no s'han pogut conservar els seus ID en línia. Torna-hi una altra vegada abans d'enviar.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>altres</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} eliminada</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Això substitueix la teva còpia local per la v{0}. Es perdran els canvis que no hagis enviat. Res no canvia en línia fins que ho enviïs.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Aquesta dificultat</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Aquesta dificultat igualment</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Historial de versions</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>No hi ha cap historial de versions disponible per a aquest mapa</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>vídeo</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>veu</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Tot el conjunt</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+</root>

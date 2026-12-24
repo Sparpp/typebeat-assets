@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,47 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>はじめる</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>クリックして初回セットアップをいつでも再開します。</value>
+    <value>クリックすると、初回セットアップをいつでも再開できます</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>エディターで「表示 -&gt; ボーカル波形」を選ぶと、波形表示を全体の音声とボーカルのみの音声で切り替えられます。トラックを抽出するには、Demucsモデルをローカルにインストールする必要があります</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>type!beatを自分好みに設定しましょう</value>
   </data>
   <data name="first_run_setup_title" xml:space="preserve">
     <value>初回セットアップ</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>osu! を自分好みにカスタマイズしてください</value>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>ゲームプレイプリセット</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>ようこそ！</value>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>ゲームプレイの見た目を選んでください。すべて後から「設定 &gt; ゲームプレイ」で変更できます。</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>初回セットアップガイドへようこそ！
+  <data name="get_started" xml:space="preserve">
+    <value>始める</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Demucsをインストール</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>ローカル自動アライナーをインストール</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>自動アライナー</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>マップの作成時、type!beatはMLアライナーを使って、曲の歌詞を音声に合わせてタイミング調整できます。
 
-osu! はカスタマイズできる項目がたくさんあるので、慣れていない方が設定画面を見ると「？？？」となってしまうかもしれません。
-このガイドでは重要な項目をセットアップして、素晴らしいゲーム体験をしていただくお手伝いをします。</value>
+アライナーはお使いのマシン上で動作し、ダウンロードサイズは約4~5 GBです。性能の高いグラフィックスカードや高速なCPUをお使いの場合は、インストールをおすすめします。
+
+アライナーは、後から設定でインストールすることもできます。</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>おすすめのマップ</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>osu! のユーザー インターフェイスはサイズをお好きなように調整できます。</value>
+    <value>type!beatのユーザーインターフェースの大きさは、お好みで調整できます</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>動作設定</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>ゲーム体験を向上させ、誰もがプレイしやすくすることを目的として、いくつかの新しいデフォルトが実装されました。
+  <data name="welcome_description" xml:space="preserve">
+    <value>初回セットアップガイドへようこそ!
 
-新しいデフォルトでのプレイを試すことをおすすめしますが、osu! のクラシックな体験を求めている場合は、こちらで簡単に変更できます。</value>
+type!beatは設定の自由度が高く、いきなり設定を開くと戸惑うこともあります。このガイドで重要な項目を先に選んでおけば、快適に始められます!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>新しいデフォルト</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>クラシックなデフォルト</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>ようこそ</value>
   </data>
 </root>

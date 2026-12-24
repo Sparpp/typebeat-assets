@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} ajoutée</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Le chart est déjà identique à celui de la v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>L'audio de la v{0} n'est pas celui de cette map actuellement, donc le timing peut ne pas correspondre</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>arrière-plan</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} changements</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 changement</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Comparer</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>ajoutée</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>La v{0} n'a pas cette difficulté</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>retirée</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Tes changements sont pris en compte, mais les ID en ligne de la map n'ont pas pu être conservés. Avant de soumettre, reviens à cette version et refais tes changements.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>premier envoi</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>police</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Cette difficulté : place le chart de la v{0} dans l'éditeur, en un seul changement annulable. Les infos de la musique et les fichiers restent inchangés.
+Set entier : remplace ta copie locale par la v{0}.
+Rien ne change en ligne tant que tu ne soumets pas.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Impossible de charger la v{0}, rien n'a été modifié</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Cette map ne peut pas revenir en arrière pour l'instant, rien n'a été modifié</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Revenir à la v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Impossible de charger l'historique des versions</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Recherche de cette difficulté dans la v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Historique des versions...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Aucun changement dans la map</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Il n'y a pas de version antérieure à comparer</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Retour à la v{0} effectué, mais ses ID en ligne n'ont pas pu être conservés. Reviens-y avant de soumettre.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>autre</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} retirée</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Ceci remplace ta copie locale par la v{0}. Les changements non soumis sont perdus. Rien ne change en ligne tant que tu ne soumets pas.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Cette difficulté</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Cette difficulté quand même</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Historique des versions</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Aucun historique des versions n'est disponible pour cette map</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>vidéo</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>voix</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Set entier</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Toi</value>
+  </data>
+</root>

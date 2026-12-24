@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,51 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>Vols crear una dificultat en blanc?</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>Tots els marcadors</value>
+  </data>
+  <data name="continue_editing" xml:space="preserve">
+    <value>Ostres, continuar editant</value>
+  </data>
+  <data name="create_copy" xml:space="preserve">
+    <value>No, crear una còpia exacta d'aquesta dificultat</value>
   </data>
   <data name="create_new" xml:space="preserve">
     <value>Sí, comencem de zero!</value>
   </data>
-  <data name="create_copy" xml:space="preserve">
-    <value>No, crea una còpia exacta d'aquesta dificultat</value>
-  </data>
-  <data name="keep_editing" xml:space="preserve">
-    <value>He canviat d'opinió, vull seguir editant aquesta dificultat</value>
-  </data>
-  <data name="save_dialog_header" xml:space="preserve">
-    <value>Vols desar els canvis?</value>
-  </data>
-  <data name="save" xml:space="preserve">
-    <value>Desa la meva obra mestra!</value>
-  </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>Oblida tots els canvis</value>
-  </data>
-  <data name="continue_editing" xml:space="preserve">
-    <value>Ups, segueix editant</value>
-  </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>Per a aplicar aquest canvi, s'ha de recarregar l'editor. Es desarà el mapa.</value>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>Dificultat "{0}" amb {1} objectes</value>
   </data>
   <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>Descartar tots els canvis no guardats? No es podran recuperar.</value>
+    <value>Descartar tots els canvis no desats? Aquesta acció no es pot desfer</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>Cal tornar a carregar l'editor per aplicar aquest canvi. El beatmap es desarà</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>Oblidar tots els canvis</value>
+  </data>
+  <data name="keep_editing" xml:space="preserve">
+    <value>He canviat d'idea, vull continuar editant aquesta dificultat</value>
+  </data>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>Vols crear una dificultat en blanc?</value>
+  </data>
+  <data name="save" xml:space="preserve">
+    <value>Desar la meva obra mestra!</value>
+  </data>
+  <data name="save_dialog_header" xml:space="preserve">
+    <value>Volies desar els canvis?</value>
   </data>
   <data name="save_required_dialog_header" xml:space="preserve">
-    <value>El mapa es desarà per a continuar amb aquesta operació.</value>
+    <value>El beatmap es desarà per continuar amb aquesta operació</value>
   </data>
   <data name="sounds_good" xml:space="preserve">
-    <value>Sona bé. Endavant!</value>
+    <value>Sona bé, anem-hi!</value>
   </data>
-  <data name="delete_difficulty_details" xml:space="preserve">
-    <value>Dificultat «{0}» amb {1} objectes</value>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>Això sobreescriu l'artista, el títol, la font i les etiquetes de totes les altres dificultats. Aquesta acció no es pot desfer</value>
   </data>
-  <data name="all_bookmarks" xml:space="preserve">
-    <value>Totes les marques</value>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>Selecciona els atributs de ritme que vols sincronitzar d'aquesta dificultat a totes les altres. Aquesta acció no es pot desfer</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>Sincronitzar els atributs de ritme?</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>Marcadors</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>Punt de previsualització</value>
   </data>
 </root>

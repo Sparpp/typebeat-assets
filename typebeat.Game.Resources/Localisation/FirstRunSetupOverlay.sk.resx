@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,27 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
+    <value>Kliknutím môžeš kedykoľvek pokračovať v úvodnom nastavení</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>V editore môžeš cez Zobrazenie -&gt; Vlnová forma vokálov prepínať zobrazenie medzi celým zvukom a zvukom len so spevom. Na extrakciu skladby je potrebné mať lokálne nainštalovaný model Demucs</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>type!beat podľa tvojich predstáv</value>
+  </data>
+  <data name="first_run_setup_title" xml:space="preserve">
+    <value>Úvodné nastavenie</value>
+  </data>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Predvoľba hry</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Výber vzhľadu hry. Všetko sa dá neskôr zmeniť v Nastavenia &gt; Hra.</value>
+  </data>
   <data name="get_started" xml:space="preserve">
     <value>Začať</value>
   </data>
-  <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Kliknite pre pokračovanie nastavení</value>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Nainštalovať Demucs</value>
   </data>
-  <data name="first_run_setup_title" xml:space="preserve">
-    <value>Začiatočné nastavenia</value>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Nainštalovať lokálne automatické zarovnanie</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Nastavte osu! podľa vás</value>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Automatické zarovnanie</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Pri tvorbe mapy môže type!beat použiť ML zarovnávač na načasovanie textu piesne k zvuku.
+
+Zarovnávač beží na tvojom počítači, sťahuje sa približne 4-5 GB a oplatí sa ho nainštalovať, ak máš slušnú grafickú kartu alebo rýchly procesor.
+
+Zarovnávač môžeš kedykoľvek nainštalovať neskôr v nastaveniach.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Odporúčané mapy</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>Veľkosť používateľského rozhrania type!beat si môžeš upraviť podľa seba</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>Vitaj v sprievodcovi úvodným nastavením!
+
+type!beat sa dá veľmi dobre prispôsobiť a skok rovno do nastavení môže byť niekedy ohromujúci. Tento sprievodca ti pomôže vybaviť dôležité voľby, aby tvoj prvý zážitok bol skvelý!</value>
   </data>
   <data name="welcome_title" xml:space="preserve">
-    <value>Vitajte</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Správanie</value>
+    <value>Vitaj</value>
   </data>
 </root>

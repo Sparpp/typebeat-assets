@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,39 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>Tất cả dấu trang</value>
+  </data>
+  <data name="continue_editing" xml:space="preserve">
+    <value>Ối, tiếp tục chỉnh sửa</value>
+  </data>
+  <data name="create_copy" xml:space="preserve">
+    <value>Không, tạo bản sao y hệt độ khó này</value>
+  </data>
+  <data name="create_new" xml:space="preserve">
+    <value>Ừ, bắt đầu lại từ đầu!</value>
+  </data>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>Độ khó "{0}" với {1} đối tượng</value>
+  </data>
+  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
+    <value>Bỏ mọi thay đổi chưa lưu? Không thể hoàn tác</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>Cần tải lại trình chỉnh sửa để áp dụng thay đổi này. Beatmap sẽ được lưu</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>Bỏ mọi thay đổi</value>
+  </data>
+  <data name="keep_editing" xml:space="preserve">
+    <value>Tôi đổi ý rồi, muốn tiếp tục chỉnh sửa độ khó này</value>
+  </data>
   <data name="new_difficulty_dialog_header" xml:space="preserve">
     <value>Bạn có muốn tạo một độ khó trống không?</value>
   </data>
-  <data name="create_new" xml:space="preserve">
-    <value>Có, hãy bắt đầu từ đầu!</value>
-  </data>
-  <data name="create_copy" xml:space="preserve">
-    <value>Không, tạo một bản sao của độ khó này</value>
-  </data>
-  <data name="keep_editing" xml:space="preserve">
-    <value>Tôi muôn tiếp tục chỉnh sửa độ khó này</value>
+  <data name="save" xml:space="preserve">
+    <value>Lưu kiệt tác của tôi!</value>
   </data>
   <data name="save_dialog_header" xml:space="preserve">
-    <value>Bạn có muốn lưu thay đổi của mình?</value>
+    <value>Bạn có muốn lưu các thay đổi không?</value>
   </data>
-  <data name="save" xml:space="preserve">
-    <value>Lưu tuyệt tác của tôi!</value>
+  <data name="save_required_dialog_header" xml:space="preserve">
+    <value>Beatmap sẽ được lưu để tiếp tục thao tác này</value>
   </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>Hủy bỏ tất cả thay đổi</value>
+  <data name="sounds_good" xml:space="preserve">
+    <value>Nghe ổn đấy, đi thôi!</value>
   </data>
-  <data name="continue_editing" xml:space="preserve">
-    <value>Oops, tiếp tục chỉnh sửa</value>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>Thao tác này ghi đè nghệ sĩ, tiêu đề, nguồn và thẻ trên tất cả độ khó khác. Không thể hoàn tác</value>
   </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>Trình chỉnh sửa phải được tải lại để áp dụng thay đổi này. Beatmap sẽ được lưu lại.</value>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>Chọn các thuộc tính timing để đồng bộ từ độ khó này sang tất cả độ khó khác. Không thể hoàn tác</value>
   </data>
-  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>Bỏ qua tất cả thay đổi chưa lưu? Hành động này không thể hoàn tác.</value>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>Đồng bộ thuộc tính timing?</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>Dấu trang</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>Điểm xem trước</value>
   </data>
 </root>

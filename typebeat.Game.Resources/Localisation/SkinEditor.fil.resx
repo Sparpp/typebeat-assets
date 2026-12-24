@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,33 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="skin_editor" xml:space="preserve">
-    <value>Skin Editor</value>
+  <data name="anchor" xml:space="preserve">
+    <value>Anchor</value>
+  </data>
+  <data name="bring_to_front" xml:space="preserve">
+    <value>Ilagay sa harap</value>
+  </data>
+  <data name="closest" xml:space="preserve">
+    <value>Pinakamalapit</value>
   </data>
   <data name="components" xml:space="preserve">
-    <value>Mga Komponent</value>
+    <value>Mga component</value>
   </data>
-  <data name="scene_library" xml:space="preserve">
-    <value>Librarya ng eksena</value>
+  <data name="current_working_layer" xml:space="preserve">
+    <value>Kasalukuyang working layer</value>
   </data>
-  <data name="song_select" xml:space="preserve">
-    <value>Pagpili ng Kanta</value>
+  <data name="currently_editing" xml:space="preserve">
+    <value>Kasalukuyang ine-edit</value>
   </data>
   <data name="gameplay" xml:space="preserve">
     <value>Gameplay</value>
   </data>
+  <data name="navigate_to_skinnable_screen" xml:space="preserve">
+    <value>Pumunta sa skinnable na screen gamit ang scene library</value>
+  </data>
+  <data name="origin" xml:space="preserve">
+    <value>Origin</value>
+  </data>
+  <data name="reset_position" xml:space="preserve">
+    <value>I-reset ang posisyon</value>
+  </data>
+  <data name="reset_rotation" xml:space="preserve">
+    <value>I-reset ang rotation</value>
+  </data>
+  <data name="reset_scale" xml:space="preserve">
+    <value>I-reset ang scale</value>
+  </data>
+  <data name="return_to_game" xml:space="preserve">
+    <value>Bumalik sa laro</value>
+  </data>
+  <data name="revert_to_default_description" xml:space="preserve">
+    <value>Magre-reset sa default ang lahat ng layout element ng mga layer sa kasalukuyang screen</value>
+  </data>
+  <data name="scene_library" xml:space="preserve">
+    <value>Scene library</value>
+  </data>
+  <data name="send_to_back" xml:space="preserve">
+    <value>Ilagay sa likod</value>
+  </data>
   <data name="settings" xml:space="preserve">
     <value>Mga setting ({0})</value>
   </data>
-  <data name="currently_editing" xml:space="preserve">
-    <value>Nag-eedit ngayon</value>
+  <data name="skin_editor" xml:space="preserve">
+    <value>Skin editor</value>
   </data>
-  <data name="revert_to_default_description" xml:space="preserve">
-    <value>Lahat ng pang-layout na mga elemento para sa mga layer sa kasalukuyang screen ay ire-reset sa mga default.</value>
+  <data name="song_select" xml:space="preserve">
+    <value>Pagpili ng kanta</value>
   </data>
 </root>

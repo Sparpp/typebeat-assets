@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,158 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>notifikationer</value>
-  </data>
-  <data name="header_description" xml:space="preserve">
-    <value>venter på dig</value>
-  </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Kører Opgaver</value>
-  </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Ryd Alle</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Dit batteriniveau er lavt! Oplad din enhed for at forhindre afbrydelser under spil.</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Din spilvolumen er for lav til at høre noget. Klik her for at gendanne den.</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Det nuværende regelsæt har ikke en automatisk afspilning modifikation tilgængelig!</value>
-  </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! ser ikke ud til at afspille lyd korrekt.
-Prøv at ændre din lydenhed til en, der virker.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Scoreoverlejringen er i øjeblikket deaktiveret. Du kan slå denne til/fra ved at trykke på {0}.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL {0} har en ikke-understøttet eller farlig protokol og vil ikke blive åbnet.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Efterfølgende beskeder er blevet logget. Klik her for at se logfiler.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Deaktivering af tablet-understøttelse på grund af fejl: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Advarsel om tablet opstod, din tablet fungerer muligvis ikke korret. Klik her for at se en lister over alle understøttede tablets.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Denne linktype er endnu ikke understøttet!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} har inviteret dig til multiplayer kampen "{1}"! Klik her for at deltage.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Du har ikke beatmappet til denne genafspilning.</value>
-  </data>
-  <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Henter manglende beatmap til genne genafspilning...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Din lokale kopi af beatmappet for genafspilningen ser ud til at være anderledes end forventet. You skal måske opdatere eller hente det igen.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Du kører nu osu! {0}.
-Klik her, for at se hvad der er nyt!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Opdatering klar til installation. Klik her for at genstarte!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Dette er ikke en officiel udgivelse af spillet. Scores vil ikke blive indsendt og øvrig online systemer fungerer muligvis ikke som forventet.</value>
-  </data>
-  <data name="downloading_update" xml:space="preserve">
-    <value>Henter opdatering...</value>
-  </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Denne multiplayerrum er afsluttet. Klik her for at se resultaterne for rummet.</value>
-  </data>
-  <data name="mention" xml:space="preserve">
-    <value>Omtal</value>
-  </data>
-  <data name="friend_online" xml:space="preserve">
-    <value>Online: {0}</value>
-  </data>
-  <data name="friend_offline" xml:space="preserve">
-    <value>Offline: {0}</value>
-  </data>
-  <data name="api_connection_interrupted" xml:space="preserve">
-    <value>Forbindelse til onlinetjenester blev afbrudt. osu! vil fungere med begrænset funktionalitet.</value>
-  </data>
-  <data name="another_device_disconnect" xml:space="preserve">
-    <value>Du er blevet logget ud af denne enhed fordi der blev logget ind på din konto på en anden enhed.</value>
-  </data>
   <data name="account_change_disconnect" xml:space="preserve">
-    <value>Du er blevet logget ud grundet en ændring på din konto. Log venligst ind igen.</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>Henter {0}</value>
-  </data>
-  <data name="collections_import_initialising" xml:space="preserve">
-    <value>Import af kollektioner initialiserer...</value>
-  </data>
-  <data name="reading_collections" xml:space="preserve">
-    <value>Læser kollektioner...</value>
-  </data>
-  <data name="collections_import_progress" xml:space="preserve">
-    <value>Importerede {0} kollektioner</value>
-  </data>
-  <data name="collections_import_progress_total" xml:space="preserve">
-    <value>Importerede {0} af {1} kollektioner</value>
-  </data>
-  <data name="error_automatically_reported" xml:space="preserve">
-    <value>Denne fejl er automatisk blevet rapporteret til udvikler-holdet.</value>
-  </data>
-  <data name="update_available" xml:space="preserve">
-    <value>A nyere udgivelse af osu! blev fundet ({0} → {1}).</value>
-  </data>
-  <data name="update_available_manual_install" xml:space="preserve">
-    <value>Klik her for at hente den nye version, som kan installeres oven på din eksisterende installation.</value>
-  </data>
-  <data name="update_available_package_managed" xml:space="preserve">
-    <value>Tjek med din pakke-manager / udbyder for at holde osu! opdateret!</value>
+    <value>Logget ud på grund af en ændring af kontoen. Log ind igen</value>
   </data>
   <data name="action_interrupted_by_dialog" xml:space="preserve">
-    <value>En handling blev afbrudt på grund af dialog der blev vises.</value>
+    <value>En handling blev afbrudt, fordi en dialog blev vist</value>
+  </data>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Logget ud på denne enhed, fordi kontoen er logget ind på en anden enhed</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Forbindelsen til onlinetjenester blev afbrudt. type!beat kører med begrænset funktionalitet</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat ser ikke ud til at kunne afspille lyd korrekt.
+
+Prøv at skifte lydenhed til en indstilling, der virker.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Lavt batteriniveau! Oplad enheden for at undgå afbrydelser under gameplay</value>
+  </data>
+  <data name="clear_all" xml:space="preserve">
+    <value>Ryd alle</value>
+  </data>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Import af samlinger starter...</value>
+  </data>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Importerede {0} samlinger</value>
+  </data>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Importerede {0} af {1} samlinger</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Downloader {0}</value>
+  </data>
+  <data name="downloading_beatmap_for_replay" xml:space="preserve">
+    <value>Downloader manglende beatmap til denne replay...</value>
+  </data>
+  <data name="downloading_update" xml:space="preserve">
+    <value>Downloader opdatering...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Kørsel af type!beat som {0} forbedrer ikke ydeevnen, kan ødelægge integrationer og er en sikkerhedsrisiko. Kør spillet som almindelig bruger</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Der opstod en tabletadvarsel, og tabletten fungerer måske ikke korrekt. Klik her for en liste over understøttede tablets</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Fejlen er automatisk rapporteret til udviklerholdet</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Eksporterede {0}! Klik for at se</value>
   </data>
   <data name="file_export_ongoing" xml:space="preserve">
     <value>Eksporterer {0}...</value>
   </data>
-  <data name="file_export_finished" xml:space="preserve">
-    <value>Eksporterede {0}!. Klik her for at se.</value>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Offline: {0}</value>
   </data>
-  <data name="logs_export_ongoing" xml:space="preserve">
-    <value>Eksporterer logfiler...</value>
+  <data name="friend_online" xml:space="preserve">
+    <value>Online: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Spillets lydstyrke er for lav til at høre noget! Klik her for at gendanne den</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>noget nyt venter</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>notifikationer</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} har inviteret til multiplayer-matchen "{1}"! Klik for at deltage</value>
   </data>
   <data name="logs_export_finished" xml:space="preserve">
-    <value>Logfiler blev eksporteret! Klik her for at se.</value>
+    <value>Eksporterede logs! Klik for at se</value>
   </data>
-  <data name="elevated_privileges" xml:space="preserve">
-    <value>At køre osu! som {0} forbedrer ikke ydeevnen, som kan bryde integrationer og udgør en sikkerhedsrisiko. Være flink at køre spillet som en normal bruger.</value>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Eksporterer logs...</value>
   </data>
-  <data name="screenshot_saved" xml:space="preserve">
-    <value>Skærmbillede {0} blev gemt!</value>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>På macOS kan installation af type!beat i en anden mappe end /Applications eller {0}/Applications give problemer med opdatering. Flyt installationen til et af disse steder</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Omtale</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} i {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Den lokale kopi af beatmappet til denne replay ser ud til at afvige fra det forventede. Det kan være nødvendigt at opdatere eller downloade det igen</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Beatmappet til denne replay mangler</value>
   </data>
   <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
-    <value>Multiplayer serveren vender tilbage...</value>
+    <value>Multiplayer-serveren er straks tilbage...</value>
   </data>
   <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
-    <value>Multiplayer serveren genstarter om {0}.</value>
+    <value>Multiplayer-serveren genstarter om {0}</value>
   </data>
-  <data name="collection_created" xml:space="preserve">
-    <value>Oprettede ny kollektion "{0}" med {1} beatmaps.</value>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Det nuværende regelsæt har ingen autoplay-mod!</value>
   </data>
-  <data name="collection_beatmaps_added" xml:space="preserve">
-    <value>Tilføjede {0} beatmaps til kollektion "{1}".</value>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Læser samlinger...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Kørende opgaver</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Score-overlayet er slået fra. Tryk {0} for at slå det til/fra</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Skærmbillede gemt! Klik for at se.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Der uploades skærmbilleder for hurtigt!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Kunne ikke uploade skærmbillede</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Skærmbillede uploadet! Linket er kopieret til udklipsholderen</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Efterfølgende beskeder er logført. Klik for at se logfilerne</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Slår tabletunderstøttelse fra på grund af fejl: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Denne linktype understøttes ikke endnu!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL'en {0} har en ikke-understøttet eller farlig protokol og åbnes ikke</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>En nyere version af type!beat er fundet ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Klik her for at downloade den nye version, som kan installeres oven på den eksisterende installation</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Spørg pakkehåndteringen / udbyderen om at opdatere type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Opdateringen er klar til installation. Klik for at genstarte!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Uploader skærmbillede...</value>
   </data>
 </root>

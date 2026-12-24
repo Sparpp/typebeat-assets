@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} вече се обновява</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Отказ</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Промените ти започват от v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Промените ти започват от по-стара версия</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Продължи</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>Промените ти не можаха да се преобразуват</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Преобразувай локалните промени в бележки от прегледа</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Промените ти започват от по-стара версия на тази карта, затова преобразуването им отбелязва и онова, което мапърът е променил оттогава, все едно трябва да се отмени. Да се преобразуват ли въпреки това?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Този вид карта не може да се преобразува</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} промени вече са отбелязани с бележка</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 промяна вече е отбелязана с бележка</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>достигнат е максималният брой бележки, {0} промени са пропуснати</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>достигнат е максималният брой бележки, 1 промяна е пропусната</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} бележки са създадени от промените ти</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 бележка е създадена от промените ти</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Преобразуване на локалните ти промени...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Изтрий прегледа ми</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>Да се изтрие ли прегледът на {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>Да се изтрие ли прегледът ти?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Изтрий</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Тази трудност вече не е част от картата</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Само качени трудности могат да се преглеждат</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Отхвърли промените</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>Да се презапише ли копието ти с картата от сървъра? Промените ти ще бъдат загубени</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>{0} бележки бяха премахнати</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>1 бележка беше премахната</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>По-ранни версии ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Извличане на картата...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Извличане на картата ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} бележки</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 бележка</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Бележката е обновена</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Отбелязано като поправено</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Бележката е преместена. Изпрати прегледа си, за да се изпрати отново</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Бележката е отворена отново</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Бележката е оттеглена</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Отбелязано като "няма да се поправя"</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Незапазените ти промени са запазени</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Незапазените промени са възстановени</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Незапазените промени са възстановени, но тази трудност е променена оттогава, затова ги провери преди запазване</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Скрити ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Скрий</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Зареждане на прегледите...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Локалната ти карта се различава от картата на сървъра</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>Картата беше обновена по време на преобразуването, опитай пак</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>Прегледът трябва да се прави върху оригиналната карта</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Качена е по-нова версия на тази карта</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Този преглед или бележка вече не съществува</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Още няма прегледи</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Тази карта не може да се преглежда в момента</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Всички промени вече са отбелязани с бележки</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Няма какво да се преобразува, локалната ти карта съвпада с тази от сървъра</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Копието ти е по-стара версия на картата</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Копието ти вече не съвпада с картата на сървъра</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>Не можеш да прегледаш собствената си карта</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (ти)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>преглед</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>преглеждане</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Прегледът е изтрит</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>достигнат е максималният брой бележки</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Прегледът ти е пълен ({0} бележки)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Прегледът е скрит</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Прегледът е изпратен</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Прегледът е показан</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Тази трудност не е на сървъра</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>преглеждане (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>Прегледите не са налични за тази карта</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Само качени карти могат да се преглеждат</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Покажи отговорените бележки</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Влез, за да преглеждаш карти</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Влез, за да виждаш и пишеш прегледи</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Започни преглед</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Прегледите още се зареждат</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Спри прегледа</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Изпрати</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Тази версия</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Опитай пак</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Покажи</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Неизвестен играч</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} неизпратени бележки</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 неизпратена бележка</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Бележките ти не могат да бъдат изпратени в момента</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Обновяването презаписва копието ти и губи незапазените ти промени в {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Обнови копието ми</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Обновяване на {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Нещо се обърка. Опитай пак след малко</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Твоят преглед</value>
+  </data>
+</root>

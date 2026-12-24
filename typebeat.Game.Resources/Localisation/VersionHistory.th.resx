@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>เพิ่ม {0} แล้ว</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>แมปเหมือนกับ v{0} อยู่แล้ว</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>เสียงเพลง</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>เสียงของ v{0} ไม่ตรงกับเสียงที่แมปนี้ใช้ตอนนี้ จังหวะเวลาจึงอาจไม่พอดี</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>ภาพพื้นหลัง</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} การเปลี่ยนแปลง</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 การเปลี่ยนแปลง</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>เปรียบเทียบ</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>เพิ่มแล้ว</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} ไม่มีระดับความยากนี้</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>ลบแล้ว</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>การเปลี่ยนแปลงถูกนำมาใช้แล้ว แต่เก็บ ID ออนไลน์ของแมปไว้ไม่ได้ ก่อนส่ง ให้ย้อนกลับไปเวอร์ชันนั้นอีกครั้งแล้วทำการเปลี่ยนแปลงใหม่</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>อัปโหลดครั้งแรก</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>ฟอนต์</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>ระดับความยากนี้: นำแมปของ v{0} ใส่ในเครื่องมือแก้ไข เป็นการเปลี่ยนแปลงเดียวที่ยกเลิกได้ รายละเอียดเพลงและไฟล์ยังคงเดิม
+ทั้งชุด: แทนที่สำเนาในเครื่องด้วย v{0}
+จะไม่มีอะไรเปลี่ยนทางออนไลน์จนกว่าจะส่ง</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>โหลด v{0} ไม่ได้ จึงไม่มีการเปลี่ยนแปลง</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>แมปนี้ย้อนกลับตอนนี้ไม่ได้ จึงไม่มีการเปลี่ยนแปลง</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>ย้อนกลับไป v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>โหลดประวัติเวอร์ชันไม่ได้</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>กำลังหาระดับความยากนี้ใน v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>ประวัติเวอร์ชัน...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>แมปไม่มีการเปลี่ยนแปลง</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>ไม่มีเวอร์ชันก่อนหน้าให้เปรียบเทียบ</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>ย้อนกลับไป v{0} แล้ว แต่เก็บ ID ออนไลน์ไว้ไม่ได้ ให้ย้อนกลับไปอีกครั้งก่อนส่ง</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>อื่นๆ</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>ลบ {0} แล้ว</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>การดำเนินการนี้จะแทนที่สำเนาในเครื่องด้วย v{0} การเปลี่ยนแปลงที่ยังไม่เคยส่งจะหายไป จะไม่มีอะไรเปลี่ยนทางออนไลน์จนกว่าจะส่ง</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>ระดับความยากนี้</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>ระดับความยากนี้ต่อไป</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>ประวัติเวอร์ชัน</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>ไม่มีประวัติเวอร์ชันของแมปนี้</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>วิดีโอ</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>เสียงร้อง</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>ทั้งชุด</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>คุณ</value>
+  </data>
+</root>

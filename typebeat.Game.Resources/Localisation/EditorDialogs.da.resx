@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,39 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>Vil du gerne oprette en blank sværhedsgrad?</value>
-  </data>
-  <data name="create_new" xml:space="preserve">
-    <value>Ja, lad os starte fra bunden!</value>
-  </data>
-  <data name="create_copy" xml:space="preserve">
-    <value>Nej, opret en nøjagtig kopi af denne sværhedsgrad</value>
-  </data>
-  <data name="keep_editing" xml:space="preserve">
-    <value>Jeg har ændret min mening, jeg vil blive ved med at redigere denne sværhedsgrad</value>
-  </data>
-  <data name="save_dialog_header" xml:space="preserve">
-    <value>Vil du gemme dine ændringer?</value>
-  </data>
-  <data name="save" xml:space="preserve">
-    <value>Gem mit mesterværk!</value>
-  </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>Glem alle ændringer</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>Alle bogmærker</value>
   </data>
   <data name="continue_editing" xml:space="preserve">
     <value>Ups, fortsæt redigering</value>
   </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>Editoren skal genindlæses for at anvende denne ændring. Beatmappet vil blive gemt.</value>
+  <data name="create_copy" xml:space="preserve">
+    <value>Nej, lav en nøjagtig kopi af denne sværhedsgrad</value>
+  </data>
+  <data name="create_new" xml:space="preserve">
+    <value>Ja, lad os starte forfra!</value>
+  </data>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>Sværhedsgrad "{0}" med {1} objekter</value>
   </data>
   <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>Kassér alle ikke-gemte ændringer? Dette kan ikke fortrydes.</value>
+    <value>Kassér alle ugemte ændringer? Det kan ikke fortrydes</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>Editoren skal genindlæses for at anvende ændringen. Beatmappen gemmes</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>Glem alle ændringer</value>
+  </data>
+  <data name="keep_editing" xml:space="preserve">
+    <value>Jeg har skiftet mening, jeg vil blive ved med at redigere denne sværhedsgrad</value>
+  </data>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>Opret en tom sværhedsgrad?</value>
+  </data>
+  <data name="save" xml:space="preserve">
+    <value>Gem mit mesterværk!</value>
+  </data>
+  <data name="save_dialog_header" xml:space="preserve">
+    <value>Gem ændringerne?</value>
+  </data>
+  <data name="save_required_dialog_header" xml:space="preserve">
+    <value>Beatmappen gemmes for at fortsætte med denne handling</value>
+  </data>
+  <data name="sounds_good" xml:space="preserve">
+    <value>Lyder godt, kom så!</value>
+  </data>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>Dette overskriver kunstner, titel, kilde og tags på alle andre sværhedsgrader. Det kan ikke fortrydes</value>
+  </data>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>Vælg de timingattributter, der skal synkroniseres fra denne sværhedsgrad til alle andre. Det kan ikke fortrydes</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>Synkronisér timingattributter?</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>Bogmærker</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>Forhåndsvisningspunkt</value>
   </data>
 </root>

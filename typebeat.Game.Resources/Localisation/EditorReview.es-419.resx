@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="already_updating_map" xml:space="preserve">
+    <value>{0} ya se está actualizando</value>
+  </data>
+  <data name="cancel_fetch" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="changes_from_older_version" xml:space="preserve">
+    <value>Tus cambios partieron de la v{0}</value>
+  </data>
+  <data name="changes_from_older_version_unnumbered" xml:space="preserve">
+    <value>Tus cambios partieron de una versión anterior</value>
+  </data>
+  <data name="continue_review" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="convert_failed" xml:space="preserve">
+    <value>No se pudieron convertir tus cambios</value>
+  </data>
+  <data name="convert_local_changes" xml:space="preserve">
+    <value>Convertir cambios locales en señales de revisión</value>
+  </data>
+  <data name="convert_older_changes_confirm" xml:space="preserve">
+    <value>Tus cambios partieron de una versión anterior de este mapa, así que al convertirlos también se señala lo que el mapper cambió desde entonces, como si hubiera que deshacerlo. ¿Convertir de todos modos?</value>
+  </data>
+  <data name="convert_unavailable" xml:space="preserve">
+    <value>Este tipo de mapa no se puede convertir</value>
+  </data>
+  <data name="converted_already_said" xml:space="preserve">
+    <value>{0} cambios ya estaban señalados</value>
+  </data>
+  <data name="converted_already_said_one" xml:space="preserve">
+    <value>1 cambio ya estaba señalado</value>
+  </data>
+  <data name="converted_dropped" xml:space="preserve">
+    <value>Límite máximo de señales alcanzado, {0} cambios omitidos</value>
+  </data>
+  <data name="converted_dropped_one" xml:space="preserve">
+    <value>Límite máximo de señales alcanzado, 1 cambio omitido</value>
+  </data>
+  <data name="converted_flags" xml:space="preserve">
+    <value>{0} señales creadas a partir de tus cambios</value>
+  </data>
+  <data name="converted_flags_one" xml:space="preserve">
+    <value>1 señal creada a partir de tus cambios</value>
+  </data>
+  <data name="converting_local_changes" xml:space="preserve">
+    <value>Convirtiendo tus cambios locales...</value>
+  </data>
+  <data name="delete_my_review" xml:space="preserve">
+    <value>Eliminar mi revisión</value>
+  </data>
+  <data name="delete_others_review_confirm" xml:space="preserve">
+    <value>¿Eliminar la revisión de {0}?</value>
+  </data>
+  <data name="delete_own_review_confirm" xml:space="preserve">
+    <value>¿Eliminar tu revisión?</value>
+  </data>
+  <data name="delete_review" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="difficulty_not_live" xml:space="preserve">
+    <value>Esta dificultad ya no forma parte del mapa</value>
+  </data>
+  <data name="difficulty_not_uploaded" xml:space="preserve">
+    <value>Solo se pueden revisar dificultades subidas</value>
+  </data>
+  <data name="discard_changes" xml:space="preserve">
+    <value>Descartar cambios</value>
+  </data>
+  <data name="discard_saved_changes_confirm" xml:space="preserve">
+    <value>¿Sobrescribir tu copia con el mapa del servidor? Perderás tus cambios</value>
+  </data>
+  <data name="discarded_drafts" xml:space="preserve">
+    <value>Se eliminaron {0} señales</value>
+  </data>
+  <data name="discarded_drafts_one" xml:space="preserve">
+    <value>Se eliminó 1 señal</value>
+  </data>
+  <data name="earlier_versions" xml:space="preserve">
+    <value>Versiones anteriores ({0})</value>
+  </data>
+  <data name="fetching_uploaded_map" xml:space="preserve">
+    <value>Obteniendo el mapa...</value>
+  </data>
+  <data name="fetching_uploaded_map_progress" xml:space="preserve">
+    <value>Obteniendo el mapa ({0}%)...</value>
+  </data>
+  <data name="flag_count" xml:space="preserve">
+    <value>{0} señales</value>
+  </data>
+  <data name="flag_count_one" xml:space="preserve">
+    <value>1 señal</value>
+  </data>
+  <data name="flag_edited" xml:space="preserve">
+    <value>Señal actualizada</value>
+  </data>
+  <data name="flag_fixed" xml:space="preserve">
+    <value>Marcada como corregida</value>
+  </data>
+  <data name="flag_moved" xml:space="preserve">
+    <value>Señal movida. Envía tu revisión para enviarla de nuevo</value>
+  </data>
+  <data name="flag_reopened" xml:space="preserve">
+    <value>Señal reabierta</value>
+  </data>
+  <data name="flag_withdrawn" xml:space="preserve">
+    <value>Señal retirada</value>
+  </data>
+  <data name="flag_wont_fix" xml:space="preserve">
+    <value>Marcada como sin corrección</value>
+  </data>
+  <data name="held_edits_kept" xml:space="preserve">
+    <value>Se conservan tus cambios sin guardar</value>
+  </data>
+  <data name="held_edits_restored" xml:space="preserve">
+    <value>Se restauraron los cambios sin guardar</value>
+  </data>
+  <data name="held_edits_restored_changed" xml:space="preserve">
+    <value>Se restauraron los cambios sin guardar, pero esta dificultad cambió desde entonces, así que revísalos antes de guardar</value>
+  </data>
+  <data name="hidden_reviews" xml:space="preserve">
+    <value>Ocultas ({0})</value>
+  </data>
+  <data name="hide_review" xml:space="preserve">
+    <value>Ocultar</value>
+  </data>
+  <data name="loading_reviews" xml:space="preserve">
+    <value>Cargando revisiones...</value>
+  </data>
+  <data name="local_copy_differs" xml:space="preserve">
+    <value>Tu mapa local difiere del mapa del servidor</value>
+  </data>
+  <data name="map_changed_while_converting" xml:space="preserve">
+    <value>El mapa se actualizó durante la conversión, inténtalo de nuevo</value>
+  </data>
+  <data name="needs_map_as_uploaded" xml:space="preserve">
+    <value>La revisión debe hacerse sobre el mapa original</value>
+  </data>
+  <data name="newer_upload_while_reviewing" xml:space="preserve">
+    <value>Se subió una versión más reciente de este mapa</value>
+  </data>
+  <data name="no_longer_exists" xml:space="preserve">
+    <value>Esa revisión o señal ya no existe</value>
+  </data>
+  <data name="no_reviews_yet" xml:space="preserve">
+    <value>Aún no hay revisiones</value>
+  </data>
+  <data name="not_reviewable" xml:space="preserve">
+    <value>Este mapa no se puede revisar ahora</value>
+  </data>
+  <data name="nothing_new_to_convert" xml:space="preserve">
+    <value>Todos tus cambios ya están señalados</value>
+  </data>
+  <data name="nothing_to_convert" xml:space="preserve">
+    <value>Nada que convertir, tu mapa local coincide con el del servidor</value>
+  </data>
+  <data name="older_version" xml:space="preserve">
+    <value>Tu copia es una versión anterior del mapa</value>
+  </data>
+  <data name="out_of_date" xml:space="preserve">
+    <value>Tu copia ya no coincide con el mapa del servidor</value>
+  </data>
+  <data name="own_map" xml:space="preserve">
+    <value>No puedes revisar tu propio mapa</value>
+  </data>
+  <data name="own_review_author" xml:space="preserve">
+    <value>{0} (tú)</value>
+  </data>
+  <data name="review_button" xml:space="preserve">
+    <value>revisar</value>
+  </data>
+  <data name="review_button_placing" xml:space="preserve">
+    <value>revisando</value>
+  </data>
+  <data name="review_deleted" xml:space="preserve">
+    <value>Revisión eliminada</value>
+  </data>
+  <data name="review_full" xml:space="preserve">
+    <value>límite máximo de señales alcanzado</value>
+  </data>
+  <data name="review_full_sent" xml:space="preserve">
+    <value>Tu revisión está llena ({0} señales)</value>
+  </data>
+  <data name="review_hidden" xml:space="preserve">
+    <value>Revisión oculta</value>
+  </data>
+  <data name="review_sent" xml:space="preserve">
+    <value>Revisión enviada</value>
+  </data>
+  <data name="review_shown" xml:space="preserve">
+    <value>Revisión visible</value>
+  </data>
+  <data name="reviewing_other_difficulty" xml:space="preserve">
+    <value>Esta dificultad no está en el servidor</value>
+  </data>
+  <data name="reviewing_uploaded_map" xml:space="preserve">
+    <value>revisando (v{0})</value>
+  </data>
+  <data name="reviews_unavailable" xml:space="preserve">
+    <value>No hay revisiones disponibles para este mapa</value>
+  </data>
+  <data name="set_not_uploaded" xml:space="preserve">
+    <value>Solo se pueden revisar mapas subidos</value>
+  </data>
+  <data name="show_answered_flags" xml:space="preserve">
+    <value>Mostrar señales respondidas</value>
+  </data>
+  <data name="sign_in_to_review" xml:space="preserve">
+    <value>Inicia sesión para revisar mapas</value>
+  </data>
+  <data name="sign_in_to_see_reviews" xml:space="preserve">
+    <value>Inicia sesión para ver y escribir revisiones</value>
+  </data>
+  <data name="start_review" xml:space="preserve">
+    <value>Iniciar una revisión</value>
+  </data>
+  <data name="still_loading" xml:space="preserve">
+    <value>Las revisiones aún se están cargando</value>
+  </data>
+  <data name="stop_reviewing" xml:space="preserve">
+    <value>Dejar de revisar</value>
+  </data>
+  <data name="submit_review" xml:space="preserve">
+    <value>Enviar</value>
+  </data>
+  <data name="this_version" xml:space="preserve">
+    <value>Esta versión</value>
+  </data>
+  <data name="try_again" xml:space="preserve">
+    <value>Reintentar</value>
+  </data>
+  <data name="unhide_review" xml:space="preserve">
+    <value>Mostrar</value>
+  </data>
+  <data name="unknown_player" xml:space="preserve">
+    <value>Jugador desconocido</value>
+  </data>
+  <data name="unsent_count" xml:space="preserve">
+    <value>{0} señales sin enviar</value>
+  </data>
+  <data name="unsent_count_one" xml:space="preserve">
+    <value>1 señal sin enviar</value>
+  </data>
+  <data name="unsent_kept" xml:space="preserve">
+    <value>Tus señales no se pueden enviar ahora</value>
+  </data>
+  <data name="update_loses_held_edits" xml:space="preserve">
+    <value>Al actualizar se sobrescribe tu copia y se pierden tus cambios sin guardar en {0}</value>
+  </data>
+  <data name="update_my_copy" xml:space="preserve">
+    <value>Actualizar mi copia</value>
+  </data>
+  <data name="updating_map" xml:space="preserve">
+    <value>Actualizando {0}</value>
+  </data>
+  <data name="version_number" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="write_failed" xml:space="preserve">
+    <value>Algo salió mal. Inténtalo de nuevo en un momento</value>
+  </data>
+  <data name="your_review" xml:space="preserve">
+    <value>Tu revisión</value>
+  </data>
+</root>

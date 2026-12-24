@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,141 +7,189 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmap_editor" xml:space="preserve">
-    <value>Редактор карт</value>
-  </data>
-  <data name="waveform_opacity" xml:space="preserve">
-    <value>Непрозрачность осциллограммы</value>
-  </data>
-  <data name="show_storyboard" xml:space="preserve">
-    <value>Показывать сториборд</value>
-  </data>
-  <data name="show_hit_markers" xml:space="preserve">
-    <value>Показывать попадание в ноту</value>
-  </data>
-  <data name="auto_seek_on_placement" xml:space="preserve">
-    <value>Переходить к новому объекту автоматически</value>
-  </data>
-  <data name="timing" xml:space="preserve">
-    <value>Тайминг</value>
-  </data>
-  <data name="set_preview_point_to_current" xml:space="preserve">
-    <value>Установить аудиопревью с текущего тайм-кода</value>
-  </data>
-  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
-    <value>Сдвигать все объекты на таймлайне с изменениями тайминга</value>
-  </data>
-  <data name="export_for_editing" xml:space="preserve">
-    <value>В формате для редактирования (.olz)</value>
-  </data>
-  <data name="export_for_compatibility" xml:space="preserve">
-    <value>В совместимом формате (.osz)</value>
-  </data>
-  <data name="export_guest_difficulty" xml:space="preserve">
-    <value>Как гостевую сложность (.osu)</value>
-  </data>
-  <data name="create_new_difficulty" xml:space="preserve">
-    <value>Создать новую сложность</value>
-  </data>
-  <data name="change_difficulty" xml:space="preserve">
-    <value>Сменить сложность</value>
-  </data>
-  <data name="delete_difficulty" xml:space="preserve">
-    <value>Удалить сложность</value>
-  </data>
-  <data name="edit_externally" xml:space="preserve">
-    <value>Изменить в папке</value>
-  </data>
-  <data name="submit_beatmap" xml:space="preserve">
-    <value>Опубликовать карту</value>
-  </data>
-  <data name="setup_screen" xml:space="preserve">
-    <value>настройка</value>
-  </data>
-  <data name="compose_screen" xml:space="preserve">
-    <value>редактор</value>
-  </data>
-  <data name="design_screen" xml:space="preserve">
-    <value>дизайн</value>
-  </data>
-  <data name="timing_screen" xml:space="preserve">
-    <value>тайминг</value>
-  </data>
-  <data name="verify_screen" xml:space="preserve">
-    <value>проверка</value>
-  </data>
-  <data name="playback_speed" xml:space="preserve">
-    <value>Скорость воспроизведения</value>
-  </data>
-  <data name="test_beatmap" xml:space="preserve">
-    <value>Тест!</value>
-  </data>
-  <data name="rotation_unsnapped" xml:space="preserve">
-    <value>{0:0}°</value>
-  </data>
-  <data name="rotation_snapped" xml:space="preserve">
-    <value>{0:0}° (шаг 15°)</value>
-  </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Интервальная расстановка только для текущего тайм-кода</value>
-  </data>
-  <data name="contract_sidebars" xml:space="preserve">
-    <value>Сворачивать боковые панели автоматически</value>
-  </data>
-  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
-    <value>Откройте редактор карт, чтобы взаимодействовать с ссылками на тайм-коды</value>
-  </data>
-  <data name="failed_to_parse_edtior_link" xml:space="preserve">
-    <value>Не удалось интерпретировать ссылку на тайм-код</value>
-  </data>
-  <data name="timeline" xml:space="preserve">
-    <value>Таймлайн</value>
-  </data>
-  <data name="timeline_show_timing_changes" xml:space="preserve">
-    <value>Показывать тайминг-секции</value>
-  </data>
   <data name="Finish editing and import changes" xml:space="preserve">
-    <value>Применить внесённые изменения</value>
-  </data>
-  <data name="timeline_show_breaks" xml:space="preserve">
-    <value>Показывать паузы</value>
-  </data>
-  <data name="timeline_show_ticks" xml:space="preserve">
-    <value>Показывать тики</value>
-  </data>
-  <data name="bookmarks" xml:space="preserve">
-    <value>Закладки</value>
+    <value>Завершить правку и импортировать изменения</value>
   </data>
   <data name="add_bookmark" xml:space="preserve">
     <value>Добавить закладку</value>
   </data>
+  <data name="autosave" xml:space="preserve">
+    <value>Автосохранение</value>
+  </data>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Бит-мапа подключена извне</value>
+  </data>
+  <data name="blank_beatmap_cannot_be_tested" xml:space="preserve">
+    <value>Играть пока нечего: добавьте строку текста песни, прежде чем тестировать игровой процесс</value>
+  </data>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Закладки</value>
+  </data>
+  <data name="change_difficulty" xml:space="preserve">
+    <value>Сменить сложность</value>
+  </data>
+  <data name="compose_screen" xml:space="preserve">
+    <value>создание</value>
+  </data>
+  <data name="create_new_difficulty" xml:space="preserve">
+    <value>Создать новую сложность</value>
+  </data>
+  <data name="delete_difficulty" xml:space="preserve">
+    <value>Удалить сложность...</value>
+  </data>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Правка во внешней программе...</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Ошибка экспорта!</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Для правки (.typb)</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Очистка...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Экспорт для правки...</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Все изменения в экспортированной папке будут импортированы в игру, включая добавление, изменение и удаление файлов</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Не удалось разобрать ссылку редактора</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Ошибка импорта!</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Для обработки ссылок редактора нужно находиться в редакторе</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Открыть папку</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Играть с начала трека</value>
+  </data>
+  <data name="playback_speed" xml:space="preserve">
+    <value>Скорость воспроизведения</value>
+  </data>
   <data name="remove_closest_bookmark" xml:space="preserve">
     <value>Удалить ближайшую закладку</value>
   </data>
-  <data name="seek_to_previous_bookmark" xml:space="preserve">
-    <value>Перейти к предыдущей закладке</value>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Сбросить закладки...</value>
+  </data>
+  <data name="reset_playback_speed" xml:space="preserve">
+    <value>Сбросить до 100%</value>
+  </data>
+  <data name="rotation_snapped" xml:space="preserve">
+    <value>{0:0}° (с привязкой)</value>
+  </data>
+  <data name="rotation_unsnapped" xml:space="preserve">
+    <value>{0:0}°</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Для этого режима сохранение пока не поддерживается, увы!</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Перемотка назад</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Перемотка вперёд</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Перемотка к последнему объекту / концу трека</value>
   </data>
   <data name="seek_to_next_bookmark" xml:space="preserve">
-    <value>Перейти к следующей закладке</value>
+    <value>К следующей закладке</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Удалить все закладки</value>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>К следующей точке тайминга</value>
   </data>
-  <data name="open_info_page" xml:space="preserve">
-    <value>Открыть страницу с информацией о карте</value>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>К предыдущей закладке</value>
   </data>
-  <data name="open_discussion_page" xml:space="preserve">
-    <value>Открыть страницу обсуждения карты</value>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>К предыдущей точке тайминга</value>
   </data>
-  <data name="check_current_difficulty" xml:space="preserve">
-    <value>Текущая сложность</value>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>К первому объекту / началу трека</value>
   </data>
-  <data name="check_entire_beatmap_set" xml:space="preserve">
-    <value>Все сложности</value>
+  <data name="select_tool" xml:space="preserve">
+    <value>Выбор</value>
+  </data>
+  <data name="set_preview_point_to_current" xml:space="preserve">
+    <value>Задать точку предпросмотра на текущем времени</value>
+  </data>
+  <data name="setup_screen" xml:space="preserve">
+    <value>настройка</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Показать сториборд</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Отправить бит-мапу...</value>
+  </data>
+  <data name="test_beatmap" xml:space="preserve">
+    <value>Тест!</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Шкала времени</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Показать изменения тайминга</value>
+  </data>
+  <data name="timing" xml:space="preserve">
+    <value>Тайминг</value>
+  </data>
+  <data name="timing_screen" xml:space="preserve">
+    <value>тайминг</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Банк сэмплов дополнения: авто</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Банк сэмплов дополнения: драм</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Банк сэмплов дополнения: обычный</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Банк сэмплов дополнения: мягкий</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Переключить хлопок</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Переключить финишный звук</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Переключить новое комбо</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Банк обычных сэмплов: авто</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Банк обычных сэмплов: драм</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Банк обычных сэмплов: обычный</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Банк обычных сэмплов: мягкий</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Переключить паузу</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Переключить свист</value>
+  </data>
+  <data name="waveform_opacity" xml:space="preserve">
+    <value>Непрозрачность волны</value>
   </data>
 </root>

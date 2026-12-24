@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>MapReviewNotification.AddedFlags (string reviewer, string map, int flags)	{0}님이 {1} 검수에 플래그 {2}개를 추가했습니다</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>MapReviewNotification.AddedFlagsBeforeNotifications (string reviewer, string map, int flags)	{0}님이 {1} 검수에 플래그 {2}개를 추가했습니다 (알림 도입 전)</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>MapReviewNotification.AddedFlagsBeforeNotifications (string reviewer, string map, int flags)	{0}님이 {1} 검수에 플래그 1개를 추가했습니다 (알림 도입 전)</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>MapReviewNotification.AddedFlags (string reviewer, string map, int flags)	{0}님이 {1} 검수에 플래그 1개를 추가했습니다</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>MapReviewNotification.Answered (string owner, string map, LocalisableString counts)	{0}님이 {1}에 대한 검수에 답변했습니다 ({2})</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>MapReviewNotification.AnsweredBeforeNotifications (string owner, string map, LocalisableString counts)	{0}님이 {1}에 대한 검수에 답변했습니다 ({2}, 알림 도입 전)</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>MapReviewNotification.AnsweredReviews (int count)	매퍼가 검수 {0}건에 답변했습니다</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>MapReviewNotification.AnsweredReviewsBeforeNotifications (int count)	매퍼가 검수 {0}건에 답변했습니다 (알림 도입 전)</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>{0}개 수정됨</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>MapReviewNotification.NewReviews (int count)	내 맵에 새 검수 {0}건</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>MapReviewNotification.ReopenedCount (int count)	재오픈 {0}건</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>MapReviewNotification.Reviewed (string reviewer, string map, int flags)	{0}님이 {1}을(를) 검수했습니다 (플래그 {2}개)</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>MapReviewNotification.ReviewedBeforeNotifications (string reviewer, string map, int flags)	{0}님이 {1}을(를) 검수했습니다 (플래그 {2}개, 알림 도입 전)</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>MapReviewNotification.ReviewedBeforeNotifications (string reviewer, string map, int flags)	{0}님이 {1}을(를) 검수했습니다 (플래그 1개, 알림 도입 전)</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>{0}님이 {1} 검수함 (플래그 1개)</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>MapReviewNotification.ReviewsBeforeNotifications (int count)	내 맵에 검수 {0}건</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>MapReviewNotification.ReviewsWithNewFlags (int count)	내 맵 검수 {0}건에 새 플래그가 있습니다</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>MapReviewNotification.WontFixCount (int count)	수정 안 함 {0}건</value>
+  </data>
+</root>

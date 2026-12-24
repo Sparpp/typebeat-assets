@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} WPM 이상</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>별 {0}개 미만</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>인트로에서 활성화</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>즐겨찾기</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>지난달</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>지난주</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0}분 이하</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>{0}개월 전</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>내 맵</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>플레이한 적 없음</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>인트로 미설정</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>언어 미설정</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>컬렉션에 없음</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>인트로에 없음</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>{0} BPM 초과</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>{0}분 초과</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>{0}개월 이상 전</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>별 {0}개 초과</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0} ~ {1} WPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>별 {0}개</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>오늘</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>{0} BPM 미만</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>{0} WPM 미만</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>미플레이</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>언랭크</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>출처 없음</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>어제</value>
+  </data>
+</root>

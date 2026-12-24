@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,21 +7,74 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_text" xml:space="preserve">
-    <value>注意</value>
-  </data>
-  <data name="deletion_header_text" xml:space="preserve">
-    <value>本当に削除してもよろしいですか？</value>
-  </data>
-  <data name="confirm" xml:space="preserve">
-    <value>はい、続けます！</value>
+  <data name="beatmap_clear_scores_body_text" xml:space="preserve">
+    <value>{0}のローカルスコアをすべて削除</value>
   </data>
   <data name="cancel" xml:space="preserve">
-    <value>やっぱり、やめておきます！</value>
+    <value>いいえ、中止します</value>
+  </data>
+  <data name="confirm" xml:space="preserve">
+    <value>はい、実行します</value>
+  </data>
+  <data name="confirm_abort_match_header_text" xml:space="preserve">
+    <value>試合を中止してよろしいですか?</value>
+  </data>
+  <data name="confirm_discard_changes_body_text" xml:space="preserve">
+    <value>保存されていない変更は破棄されます</value>
+  </data>
+  <data name="confirm_discard_changes_cancel_button" xml:space="preserve">
+    <value>いいえ、間違いです</value>
+  </data>
+  <data name="confirm_discard_changes_header_text" xml:space="preserve">
+    <value>戻ってよろしいですか?</value>
+  </data>
+  <data name="confirm_exit_body_text" xml:space="preserve">
+    <value>引き返せる最後のチャンスです</value>
+  </data>
+  <data name="confirm_exit_body_text_ongoing_operations" xml:space="preserve">
+    <value>実行中のバックグラウンド処理があり、続行すると中断されます:
+
+{0}</value>
+  </data>
+  <data name="confirm_exit_body_text_other_ongoing_operations" xml:space="preserve">
+    <value>実行中のバックグラウンド処理があり、続行すると中断されます:
+
+{0}
+
+ほか{1}件の処理。</value>
+  </data>
+  <data name="confirm_exit_cancel_button" xml:space="preserve">
+    <value>もう少し続ける</value>
+  </data>
+  <data name="confirm_exit_header_text" xml:space="preserve">
+    <value>type!beatを終了してよろしいですか?</value>
+  </data>
+  <data name="confirm_exit_multiplayer_match_body_text" xml:space="preserve">
+    <value>このマルチプレイの試合から退出してよろしいですか?</value>
+  </data>
+  <data name="confirm_exit_ok_button" xml:space="preserve">
+    <value>終了する</value>
+  </data>
+  <data name="delete_comment_body_text" xml:space="preserve">
+    <value>コメントを本当に削除しますか?</value>
+  </data>
+  <data name="deletion_header_text" xml:space="preserve">
+    <value>次のものを削除してよろしいですか:</value>
+  </data>
+  <data name="external_link_body_text" xml:space="preserve">
+    <value>次のリンクをWebブラウザーで開いてよろしいですか?
+
+{0}</value>
+  </data>
+  <data name="external_link_ok_button" xml:space="preserve">
+    <value>ブラウザーで開く</value>
+  </data>
+  <data name="header_text" xml:space="preserve">
+    <value>注意</value>
   </data>
 </root>

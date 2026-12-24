@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Pievienota: {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Kartes saturs jau ir tāds pats kā v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>v{0} audio nav tas pats, kas šai kartei ir tagad, tāpēc laiks var neatbilst</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>fons</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>Izmaiņas: {0}</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>Izmaiņas: 1</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Salīdzināt</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>pievienota</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} nav šīs grūtības pakāpes</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>noņemta</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Tavas izmaiņas ir ieviestas, bet kartes tiešsaistes ID netika saglabāti. Pirms iesniegšanas atgriezies pie šīs versijas vēlreiz un atkārto izmaiņas.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>pirmā augšupielāde</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>fonts</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Šī grūtības pakāpe: ielādē v{0} kartes saturu redaktorā kā vienu izmaiņu, ko var atsaukt. Dziesmas informācija un faili paliek nemainīti.
+Viss komplekts: aizstāj tavu vietējo kopiju ar v{0}.
+Tiešsaistē nekas nemainās, kamēr neiesniedz.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Neizdevās ielādēt v{0}, tāpēc nekas netika mainīts</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Šobrīd šai kartei nevar atgriezties, tāpēc nekas netika mainīts</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Atgriezties pie v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Neizdevās ielādēt versiju vēsturi</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Meklē šo grūtības pakāpi v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Versiju vēsture...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Kartei nav izmaiņu</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Nav agrākas versijas, ar ko salīdzināt</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Atgriezies pie v{0}, bet tās tiešsaistes ID netika saglabāti. Pirms iesniegšanas atgriezies pie tās vēlreiz.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>cits</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Noņemta: {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Tas aizstās tavu vietējo kopiju ar v{0}. Neiesniegtās izmaiņas tiks zaudētas. Tiešsaistē nekas nemainās, kamēr neiesniedz.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Šī grūtības pakāpe</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Tāpat šī grūtības pakāpe</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Versiju vēsture</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Šai kartei nav pieejama versiju vēsture</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>vokāls</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Viss komplekts</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+</root>

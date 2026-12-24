@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="and_over_wpm" xml:space="preserve">
+    <value>{0} MPM et plus</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Moins de {0} étoile|Moins de {0} étoiles</value>
+  </data>
+  <data name="enabled_on_intro" xml:space="preserve">
+    <value>Activé sur l'intro</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Favoris</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Le mois dernier</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>La semaine dernière</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} minute ou moins|{0} minutes ou moins</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>Il y a {0} mois|Il y a {0} mois</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Mes maps</value>
+  </data>
+  <data name="never_played" xml:space="preserve">
+    <value>Jamais</value>
+  </data>
+  <data name="no_intro_set" xml:space="preserve">
+    <value>Aucune intro définie</value>
+  </data>
+  <data name="no_language_set" xml:space="preserve">
+    <value>Aucune langue définie</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Hors collection</value>
+  </data>
+  <data name="not_on_intro" xml:space="preserve">
+    <value>Absent de l'intro</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Autres</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Plus de {0} BPM</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Plus de {0} minute|Plus de {0} minutes</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Il y a plus de {0} mois|Il y a plus de {0} mois</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Plus de {0} étoile|Plus de {0} étoiles</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="range_wpm" xml:space="preserve">
+    <value>{0} à {1} MPM</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} étoile|{0} étoiles</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Aujourd'hui</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Moins de {0} BPM</value>
+  </data>
+  <data name="under_wpm" xml:space="preserve">
+    <value>Moins de {0} MPM</value>
+  </data>
+  <data name="unknown_wpm" xml:space="preserve">
+    <value>Inconnu</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Non jouées</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Non classées</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Sans source</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Hier</value>
+  </data>
+</root>

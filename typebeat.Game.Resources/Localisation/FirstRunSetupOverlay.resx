@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Get started</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
     <value>Click to resume first-run setup at any point</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>In the editor, you can go to View -&gt; Vocals waveform to toggle the waveform view between the full audio vs the audio with just the singing. To extract the track, the Demucs model is required to be installed locally</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>Set up type!beat to suit you</value>
   </data>
   <data name="first_run_setup_title" xml:space="preserve">
     <value>First-run setup</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Set up osu! to suit you</value>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Gameplay preset</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Welcome</value>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Choose how your gameplay looks. Everything can be changed later in Settings &gt; Gameplay.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Get started</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Install Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Install the local auto-aligner</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Auto-aligner</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>When you create a map, type!beat can use an ML aligner to time the song's lyrics to the audio.
+
+The aligner runs on your own machine, it's a download of roughly 4-5 GB, and it is worth installing if you have a decent graphics card or a fast CPU.
+
+You can always install the aligner later from Settings.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Recommended maps</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>The size of the type!beat user interface can be adjusted to your liking</value>
   </data>
   <data name="welcome_description" xml:space="preserve">
     <value>Welcome to the first-run setup guide!
 
-osu! is a very configurable game, and diving straight into the settings can sometimes be overwhelming. This guide will help you get the important choices out of the way to ensure a great first experience!</value>
+type!beat is a very configurable game, and diving straight into the settings can sometimes be overwhelming. This guide will help you get the important choices out of the way to ensure a great first experience!</value>
   </data>
-  <data name="ui_scale_description" xml:space="preserve">
-    <value>The size of the osu! user interface can be adjusted to your liking.</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Behaviour</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Some new defaults for game behaviours have been implemented, with the aim of improving the game experience and making it more accessible to everyone.
-
-We recommend you give the new defaults a try, but if you'd like to have things feel more like classic versions of osu!, you can easily apply some sane defaults below.</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>New defaults</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Classic defaults</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Welcome</value>
   </data>
 </root>

@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,161 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>bildirimler</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Hesabında yapılan bir değişiklik nedeniyle oturumun kapatıldı. Lütfen tekrar giriş yap</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>seni bekliyoruz</value>
-  </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Çalışan Görevler</value>
-  </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Tümünü Temizle</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Pil seviyeniz düşük! Oyun esnasında kesilmeleri önlemek için cihazınızı şarj edin.</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Oyun ses düzeyiniz bir şey duymak için çok düşük! Geri yüklemek için buraya tıklayın.</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Mevcut kural setinde otomatik oynatma modu mevcut değil!</value>
-  </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! sesi doğru şekilde çalamıyor gibi görünüyor.\n\nLütfen ses cihazınızı çalışan bir ayara değiştirmeyi deneyin.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Skor arayüzü şu anda devre dışıdır. Bunu {0} tuşuna basarak değiştirebilirsiniz.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>{0} URL'si desteklenmeyen veya tehlikeli bir protokole sahip ve açılmayacak.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Sonraki mesajlar günlüğe kaydedildi. Günlük dosyalarını görüntülemek için tıklayın.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Şu hata nedeniyle tablet desteği devre dışı bırakılıyor: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Tablet uyarısıyla karşılaşıldı, tabletiniz düzgün çalışmayabilir. Desteklenen tüm tabletlerin listesi için buraya tıklayın.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Bu bağlantı türü henüz desteklenmiyor!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} sizi "{1}" çok oyunculu maçına davet etti! Katılmak için tıklayın.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Tekrar oynatım için beatmap'e sahip değilsiniz.</value>
-  </data>
-  <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Tekrar oynatım için eksik beatmapler indiriliyor...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Bu geri oynatım için olan beatmap'in yerel kopyası, beklenenden farklı çıktı. Güncellemeniz veya tekrar yüklemeniz gerekebilir.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Şu anda osu!'nun {0} sürümündesin.
-Yenilikleri görmek için tıkla!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Güncelleme kurulmaya hazır. Yeniden başlatmak için tıkla!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Bu sürüm, oyunun resmi bir sürümü değildir. Skorların kaydedilmemesine ek olarak çevrim içi sistemler beklendiği gibi çalışmayabilir.</value>
-  </data>
-  <data name="downloading_update" xml:space="preserve">
-    <value>Güncelleme indiriliyor...</value>
-  </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Bu çok oyunculu oda sona erdi. Oda sonuçlarını görüntülemek için tıklayın.</value>
-  </data>
-  <data name="mention" xml:space="preserve">
-    <value>Bahsetmek</value>
-  </data>
-  <data name="friend_online" xml:space="preserve">
-    <value>Çevrimiçi: {0}</value>
-  </data>
-  <data name="friend_offline" xml:space="preserve">
-    <value>Çevrimdışı: {0}</value>
-  </data>
-  <data name="api_connection_interrupted" xml:space="preserve">
-    <value>Çevrimiçi servislerde bağlantı kesildi. osu! sınırlı işlevlerle çalışacak.</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Bir iletişim kutusu gösterildiği için bir eylem yarıda kesildi</value>
   </data>
   <data name="another_device_disconnect" xml:space="preserve">
-    <value>Hesabınıza başka bir cihazdan giriş yapıldığı için bu cihazda hesabınızdan çıkış yapıldı.</value>
+    <value>Hesabına başka bir cihazdan giriş yapıldığı için bu cihazdaki oturumun kapatıldı</value>
   </data>
-  <data name="account_change_disconnect" xml:space="preserve">
-    <value>Hesabınızda bir değişiklikten dolayı hesabınızdan çıkış yapıltı. Lütfen tekrar giriş yapın.</value>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Çevrimiçi hizmetlerle bağlantı kesildi. type!beat sınırlı işlevselliğle çalışacak</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat sesi doğru çalamıyor gibi görünüyor.
+
+Lütfen ses cihazını çalışan bir ayarla değiştirmeyi dene.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Pil seviyen düşük! Oynanış sırasında kesinti yaşamamak için cihazını şarj et</value>
+  </data>
+  <data name="clear_all" xml:space="preserve">
+    <value>Tümünü temizle</value>
+  </data>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Koleksiyon içe aktarımı başlatılıyor...</value>
+  </data>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>{0} koleksiyon içe aktarıldı</value>
+  </data>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>{1} koleksiyondan {0} tanesi içe aktarıldı</value>
   </data>
   <data name="downloading" xml:space="preserve">
     <value>{0} indiriliyor</value>
   </data>
-  <data name="collections_import_initialising" xml:space="preserve">
-    <value>Koleksiyon içeri aktarımı başlatılıyor...</value>
+  <data name="downloading_beatmap_for_replay" xml:space="preserve">
+    <value>Bu tekrar oynatma için eksik beatmap indiriliyor...</value>
+  </data>
+  <data name="downloading_update" xml:space="preserve">
+    <value>Güncelleme indiriliyor...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>type!beat'i {0} olarak çalıştırmak performansı artırmaz, entegrasyonları bozabilir ve güvenlik riski oluşturur. Lütfen oyunu normal kullanıcı olarak çalıştır</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Tablet uyarısıyla karşılaşıldı, tabletin düzgün çalışmayabilir. Desteklenen tüm tabletlerin listesi için buraya tıkla</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Bu hata geliştirici ekibe otomatik olarak bildirildi</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>{0} dışa aktarıldı! Görmek için tıkla</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>{0} dışa aktarılıyor...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Çevrimdışı: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Çevrimiçi: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Oyun sesin hiçbir şeyi duyamayacağın kadar kısık! Geri yüklemek için buraya tıkla</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>senin için bekliyor</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>bildirimler</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} seni "{1}" çok oyunculu maçına davet etti! Katılmak için tıkla</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Günlükler dışa aktarıldı! Görmek için tıkla</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Günlükler dışa aktarılıyor...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>macOS'ta type!beat'i /Applications veya {0}/Applications dışındaki bir dizine kurmak oyunun güncellenmesinde sorunlara yol açabilir. Lütfen oyun kurulumunu bu konumlardan birine taşı</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>Bahsetme</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{1} içinde {0}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Bu tekrar oynatma için yerel beatmap kopyan beklenenden farklı görünüyor. Güncellemen ya da yeniden indirmen gerekebilir</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Bu tekrar oynatma için beatmap'e sahip değilsin</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Çok oyunculu sunucu birazdan geri gelecek...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Çok oyunculu sunucu {0} içinde yeniden başlatılıyor</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>Mevcut oyun kuralı setinde otomatik oynatma modu yok!</value>
   </data>
   <data name="reading_collections" xml:space="preserve">
     <value>Koleksiyonlar okunuyor...</value>
   </data>
-  <data name="collections_import_progress" xml:space="preserve">
-    <value>{0} koleksiyon içeri aktarıldı</value>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Çalışan görevler</value>
   </data>
-  <data name="collections_import_progress_total" xml:space="preserve">
-    <value>{1} koleksiyondan {0} içeri aktarıldı</value>
-  </data>
-  <data name="error_automatically_reported" xml:space="preserve">
-    <value>Bu hata otomatik olarak geliştiricilere bildirildi.</value>
-  </data>
-  <data name="update_available" xml:space="preserve">
-    <value>osu!'nun daha yeni bir sürümü bulundu ({0} → {1})</value>
-  </data>
-  <data name="update_available_manual_install" xml:space="preserve">
-    <value>Yeni sürümü indirmek için tıklayın. Varolan yüklemenizin üzerine yüklenecektir.</value>
-  </data>
-  <data name="update_available_package_managed" xml:space="preserve">
-    <value>osu!'yu güncellemek için paket yöneticisini / sağlayıcısını kontrol edin!</value>
-  </data>
-  <data name="action_interrupted_by_dialog" xml:space="preserve">
-    <value>Bir diyalog görüntülendiği için bir işlem yarıda kesildi.</value>
-  </data>
-  <data name="file_export_ongoing" xml:space="preserve">
-    <value>Dışa aktarılıyor {0}...</value>
-  </data>
-  <data name="file_export_finished" xml:space="preserve">
-    <value>Dışa aktarıldı {0}! Görüntülemek için tıklayın.</value>
-  </data>
-  <data name="logs_export_ongoing" xml:space="preserve">
-    <value>Günlükler dışarı aktarılıyor...</value>
-  </data>
-  <data name="logs_export_finished" xml:space="preserve">
-    <value>Günlükler dışarı aktarıldı! Görüntülemek için tıklayın</value>
-  </data>
-  <data name="elevated_privileges" xml:space="preserve">
-    <value>osu!'yu {0} olarak çalıştırmak performansı iyileştırmez, entegrasyonları bozabilir ve güvenlik riski oluşturur. Lütfen oyunu normal kullanıcı olarak çalıştırın.</value>
-  </data>
-  <data name="macos_app_location" xml:space="preserve">
-    <value>macOS’ta osu!’yu /Applications veya {0}/Applications dışındaki bir dizine kurmak, oyunu güncellerken sorunlara yol açabilir. Lütfen oyun kurulumunu bu konumlardan birine taşı.</value>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Skor arayüz katmanı şu an devre dışı. {0} tuşuna basarak açıp kapatabilirsin</value>
   </data>
   <data name="screenshot_saved" xml:space="preserve">
-    <value>Ekran görüntüsü kaydedildi! Görüntülemek için tıklayın.
+    <value>Ekran görüntüsü kaydedildi! Görmek için tıkla.
 {0}</value>
   </data>
-  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
-    <value>Çok oyunculu sunucusu birazdan geri gelecek...</value>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Ekran görüntülerini çok hızlı yüklemeye çalışıyorsun!</value>
   </data>
-  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
-    <value>Çok oyunculu sunucusu {0} içinde yeniden başlatılıyor.</value>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Ekran görüntüsü yüklenemedi</value>
   </data>
-  <data name="collection_created" xml:space="preserve">
-    <value>Yeni koleksiyon "{0}" {1} beatmaple oluşturuldu.</value>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Ekran görüntüsü yüklendi! Bağlantı panoya kopyalandı</value>
   </data>
-  <data name="collection_beatmaps_added" xml:space="preserve">
-    <value>{0} beatmap koleksiyona eklendi "{1}".</value>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Sonraki iletiler günlüğe kaydedildi. Günlük dosyalarını görmek için tıkla</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Hata nedeniyle tablet desteği devre dışı bırakılıyor: "{0}"</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Bu bağlantı türü henüz desteklenmiyor!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>{0} URL'si desteklenmeyen veya tehlikeli bir protokol içeriyor ve açılmayacak</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>type!beat'in daha yeni bir sürümü bulundu ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Yeni sürümü indirmek için buraya tıkla, mevcut kurulumunun üzerine kurulabilir</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>type!beat'i güncellemek için paket yöneticine / sağlayıcına danış!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Güncelleme kuruluma hazır. Yeniden başlatmak için tıkla!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Ekran görüntüsü yükleniyor...</value>
   </data>
 </root>

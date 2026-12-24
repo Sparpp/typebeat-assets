@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,51 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>Czy na pewno chcesz utworzyć nowy poziom trudności?</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>Wszystkie zakładki</value>
   </data>
-  <data name="create_new" xml:space="preserve">
-    <value>Tak</value>
+  <data name="continue_editing" xml:space="preserve">
+    <value>Ups, kontynuuj edycję</value>
   </data>
   <data name="create_copy" xml:space="preserve">
-    <value>Nie, utwórz kopię tego poziomu trudności</value>
+    <value>Nie, utwórz dokładną kopię tego poziomu trudności</value>
+  </data>
+  <data name="create_new" xml:space="preserve">
+    <value>Tak, zaczynamy od zera!</value>
+  </data>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>Poziom trudności „{0}” z {1} obiektami</value>
+  </data>
+  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
+    <value>Odrzucić wszystkie niezapisane zmiany? Tej operacji nie można cofnąć</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>Edytor musi zostać przeładowany, aby zastosować tę zmianę. Beatmapa zostanie zapisana</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>Zapomnij o wszystkich zmianach</value>
   </data>
   <data name="keep_editing" xml:space="preserve">
-    <value>Anuluj</value>
+    <value>Zmiana planów: chcę dalej edytować ten poziom trudności</value>
+  </data>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>Czy chcesz utworzyć pusty poziom trudności?</value>
+  </data>
+  <data name="save" xml:space="preserve">
+    <value>Zapisz moje arcydzieło!</value>
   </data>
   <data name="save_dialog_header" xml:space="preserve">
     <value>Czy chcesz zapisać zmiany?</value>
   </data>
-  <data name="save" xml:space="preserve">
-    <value>Zapisz</value>
-  </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>Odrzuć wszystkie zmiany</value>
-  </data>
-  <data name="continue_editing" xml:space="preserve">
-    <value>Anuluj</value>
-  </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>Edytor zostanie odświeżony, aby zastosować zmiany. Beatmapa zostanie zapisana.</value>
-  </data>
-  <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>Czy na pewno chcesz odrzucić wszystkie niezapisane zmiany? Ta czynność jest nieodwracalna.</value>
-  </data>
   <data name="save_required_dialog_header" xml:space="preserve">
-    <value>Beatmapa zostanie zapisana wraz z kontynuowaniem tej operacji.</value>
+    <value>Aby kontynuować, beatmapa zostanie zapisana</value>
   </data>
   <data name="sounds_good" xml:space="preserve">
-    <value>Brzmi dobrze, lecimy!</value>
+    <value>Brzmi dobrze, jedziemy!</value>
   </data>
-  <data name="delete_difficulty_details" xml:space="preserve">
-    <value>Poziom trudności „{0}” ({1} obiektów)</value>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>To nadpisze wykonawcę, tytuł, źródło i tagi we wszystkich pozostałych poziomach trudności. Tej operacji nie można cofnąć</value>
   </data>
-  <data name="all_bookmarks" xml:space="preserve">
-    <value>Wszystkie zakładki</value>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>Wybierz atrybuty timingu do zsynchronizowania z tego poziomu trudności do wszystkich pozostałych. Tej operacji nie można cofnąć</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>Zsynchronizować atrybuty timingu?</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>Zakładki</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>Punkt podglądu</value>
   </data>
 </root>

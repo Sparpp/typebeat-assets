@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,99 +7,84 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="user_interface_section_header" xml:space="preserve">
-    <value>ユーザーインターフェース</value>
+  <data name="currently_online" xml:space="preserve">
+    <value>現在オンライン</value>
   </data>
   <data name="cursor_rotation" xml:space="preserve">
-    <value>ドラッグ時にカーソルを回転</value>
+    <value>ドラッグ中にカーソルを回転</value>
   </data>
-  <data name="menu_cursor_size" xml:space="preserve">
-    <value>メニューカーソルのサイズ</value>
+  <data name="device" xml:space="preserve">
+    <value>デバイス</value>
   </data>
-  <data name="show_menu_tips" xml:space="preserve">
-    <value>メニューのヒント</value>
-  </data>
-  <data name="parallax" xml:space="preserve">
-    <value>視差</value>
+  <data name="hold_for_menu" xml:space="preserve">
+    <value>長押しでメニュー</value>
   </data>
   <data name="hold_to_confirm_activation_time" xml:space="preserve">
-    <value>アクティベーション時間を長押しで確認</value>
+    <value>長押し確定の所要時間</value>
+  </data>
+  <data name="intro_random" xml:space="preserve">
+    <value>ランダム</value>
   </data>
   <data name="main_menu_header" xml:space="preserve">
     <value>メインメニュー</value>
   </data>
-  <data name="interface_voices" xml:space="preserve">
-    <value>インターフェイスの声</value>
-  </data>
-  <data name="osu_music_theme" xml:space="preserve">
-    <value>osu!のテーマ音楽</value>
-  </data>
-  <data name="intro_sequence" xml:space="preserve">
-    <value>イントロシーケンス</value>
-  </data>
-  <data name="background_source" xml:space="preserve">
-    <value>背景のソース</value>
-  </data>
-  <data name="seasonal_backgrounds" xml:space="preserve">
-    <value>季節の背景</value>
-  </data>
-  <data name="not_supporter_note" xml:space="preserve">
-    <value>この設定は、osu!サポータータグが有効な場合に適用されます。</value>
-  </data>
-  <data name="song_select_header" xml:space="preserve">
-    <value>曲選択</value>
-  </data>
-  <data name="right_mouse_scroll" xml:space="preserve">
-    <value>マウスの右ドラッグで絶対スクロール</value>
-  </data>
-  <data name="show_converted_beatmaps" xml:space="preserve">
-    <value>コンバートのビートマップを表示</value>
-  </data>
-  <data name="stars_minimum" xml:space="preserve">
-    <value>ビートマップを表示</value>
-  </data>
-  <data name="stars_maximum" xml:space="preserve">
-    <value>最大</value>
-  </data>
-  <data name="random_selection_algorithm" xml:space="preserve">
-    <value>ランダム選択アルゴリズム</value>
+  <data name="menu_cursor_size" xml:space="preserve">
+    <value>メニューのカーソルサイズ</value>
   </data>
   <data name="mod_select_hotkey_style" xml:space="preserve">
-    <value>Mod選択のホットキーの配置</value>
+    <value>Mod選択のホットキー方式</value>
   </data>
   <data name="mod_select_text_search_starts_active" xml:space="preserve">
-    <value>Mod選択画面の検索ボックスに自動的にフォーカスする</value>
-  </data>
-  <data name="no_limit" xml:space="preserve">
-    <value>制限なし</value>
-  </data>
-  <data name="beatmap_with_storyboard" xml:space="preserve">
-    <value>ビートマップ (ストーリーボード・映像あり)</value>
-  </data>
-  <data name="always_seasonal_backgrounds" xml:space="preserve">
-    <value>常に有効</value>
-  </data>
-  <data name="never_seasonal_backgrounds" xml:space="preserve">
-    <value>表示しない</value>
-  </data>
-  <data name="sometimes_seasonal_backgrounds" xml:space="preserve">
-    <value>時々</value>
-  </data>
-  <data name="mods_sequential_hotkeys" xml:space="preserve">
-    <value>標準</value>
+    <value>Mod選択で検索ボックスに自動でフォーカス</value>
   </data>
   <data name="mods_classic_hotkeys" xml:space="preserve">
     <value>クラシック</value>
   </data>
+  <data name="mods_sequential_hotkeys" xml:space="preserve">
+    <value>シーケンシャル</value>
+  </data>
   <data name="never_repeat_random" xml:space="preserve">
-    <value>リピートしない</value>
+    <value>繰り返さない</value>
+  </data>
+  <data name="no_limit" xml:space="preserve">
+    <value>無制限</value>
+  </data>
+  <data name="parallax" xml:space="preserve">
+    <value>視差効果</value>
+  </data>
+  <data name="press_for_menu" xml:space="preserve">
+    <value>押してメニュー</value>
+  </data>
+  <data name="random_selection_algorithm" xml:space="preserve">
+    <value>ランダム選択のアルゴリズム</value>
+  </data>
+  <data name="selected_mods" xml:space="preserve">
+    <value>選択中のMod</value>
+  </data>
+  <data name="separate_all_difficulties" xml:space="preserve">
+    <value>すべての難易度を分離</value>
+  </data>
+  <data name="show_hidden" xml:space="preserve">
+    <value>非表示を表示</value>
+  </data>
+  <data name="show_menu_tips" xml:space="preserve">
+    <value>メニューのヒント</value>
+  </data>
+  <data name="song_select_header" xml:space="preserve">
+    <value>選曲</value>
   </data>
   <data name="true_random" xml:space="preserve">
-    <value>ランダムを有効化する</value>
+    <value>完全ランダム</value>
+  </data>
+  <data name="user_interface_section_header" xml:space="preserve">
+    <value>ユーザーインターフェース</value>
+  </data>
+  <data name="user_search" xml:space="preserve">
+    <value>ユーザー検索</value>
   </data>
 </root>

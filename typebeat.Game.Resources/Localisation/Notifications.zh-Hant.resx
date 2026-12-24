@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,166 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>通知</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>帳號異動，已將登出。請重新登入</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>查看通知列表</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>顯示對話框，操作已中斷</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>執行中的工作</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>帳號已在其他裝置登入，此裝置已登出</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>與線上服務的連線中斷，type!beat 將以有限功能運作</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat 似乎無法正常播放音訊。
+
+請嘗試將音訊裝置切換為可用的設定。</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>電量過低！請為裝置充電，以免遊玩時中斷</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>全部清除</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>您的裝置電量不足！請立即將裝置接上電源，以避免遊玩過程被中斷。</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>正在初始化收藏集匯入...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>您的遊戲音量似乎有點太低囉！按這裡來還原音量。</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>已匯入 {0} 個收藏集</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>目前的遊戲模式沒有提供「自動播放」Mod。</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>已匯入 {0} / {1} 個收藏集</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu! 偵測到目前無法正常輸出聲音。
-
-請嘗試更改您的音效設定來修正這個問題。</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>遊戲介面 (HUD) 已關閉，您可以按下 {0} 來重新開啟或關閉。</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>該網址 {0} 使用了不支援或危險的通訊協定，為了安全起見，此網址將不會被開啟。</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>相關錯誤訊息已經寫入到記錄檔中，按這裡來查看記錄檔。</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>因為遇到錯誤: "{0}"，已自動取消繪圖板支援</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>請注意，您的繪圖板可能不會正常運作。按這裡來查看所有支援的繪圖板清單。</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>目前暫時不支援這種連結類型！</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} 邀請你加入多人遊戲 「{1}」！點選以加入。</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>你沒有對應此重播檔的圖譜。</value>
+  <data name="downloading" xml:space="preserve">
+    <value>正在下載 {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>正在下載此重播檔所需的圖譜...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>本機圖譜與重播檔所需的圖譜有所不同。你可能需要更新或重新下載這張圖譜。</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>osu! 已經更新至最新版本：{0}！
-按這裡看看更新了什麼！</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>已準備好安裝更新。點選以重新啟動遊戲！</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>這不是遊戲的正式發行版本。所取得的成績皆不會提交，並且部分線上系統可能無法依預期工作。</value>
+    <value>正在下載此重播缺少的譜面...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
     <value>正在下載更新...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>此多人遊戲房間已結束，點擊這裡來查看成績。</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>以 {0} 身分執行 type!beat 無法提升效能，可能破壞整合功能並有安全風險。請以一般使用者身分執行遊戲</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>偵測到繪圖板警告，繪圖板可能無法正常運作。點擊查看支援的繪圖板清單</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>此錯誤已自動回報給開發團隊</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>已匯出 {0}！點擊查看</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>正在匯出 {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>離線：{0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>上線：{0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>遊戲音量過低，聽不到聲音！點擊以還原</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>靜候您的到來</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} 邀請加入多人對戰「{1}」！點擊加入</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>已匯出記錄檔！點擊查看</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>正在匯出記錄檔...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>在 macOS 上，將 type!beat 安裝在 /Applications 或 {0}/Applications 以外的位置，可能導致無法更新遊戲。請將遊戲移至上述其中一個位置</value>
   </data>
   <data name="mention" xml:space="preserve">
     <value>提及</value>
   </data>
   <data name="mention_details" xml:space="preserve">
-    <value>在{1}的{0}</value>
+    <value>{0} 在 {1}</value>
   </data>
-  <data name="friend_online" xml:space="preserve">
-    <value>線上：{0}</value>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>此重播對應的本機譜面似乎與預期不同。可能需要更新或重新下載</value>
   </data>
-  <data name="friend_offline" xml:space="preserve">
-    <value>已下線：{0}</value>
-  </data>
-  <data name="api_connection_interrupted" xml:space="preserve">
-    <value>與線上服務的連線已中斷。osu! 會在部分功能受限下繼續運作。</value>
-  </data>
-  <data name="another_device_disconnect" xml:space="preserve">
-    <value>由於您的帳號已在另一部裝置上登入，已在這部裝置上登出。</value>
-  </data>
-  <data name="account_change_disconnect" xml:space="preserve">
-    <value>由於您的帳號發生變更，帳號已登出。請重新登入。</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>正在下載 {0}</value>
-  </data>
-  <data name="collections_import_initialising" xml:space="preserve">
-    <value>正在初始化收藏匯入...</value>
-  </data>
-  <data name="reading_collections" xml:space="preserve">
-    <value>讀取收藏...</value>
-  </data>
-  <data name="collections_import_progress" xml:space="preserve">
-    <value>已匯入 {0} 個收藏</value>
-  </data>
-  <data name="collections_import_progress_total" xml:space="preserve">
-    <value>已匯入 {0}/{1} 個收藏</value>
-  </data>
-  <data name="error_automatically_reported" xml:space="preserve">
-    <value>該錯誤已自動回報給開發團隊。</value>
-  </data>
-  <data name="update_available" xml:space="preserve">
-    <value>發現了新的 osu! 版本 ({0} → {1})。</value>
-  </data>
-  <data name="update_available_manual_install" xml:space="preserve">
-    <value>點擊這裡來下載最新版本，可以直接覆蓋現有版本。</value>
-  </data>
-  <data name="update_available_package_managed" xml:space="preserve">
-    <value>請檢查您的軟體包管理員或供應商，以將 osu! 更新至最新版本！</value>
-  </data>
-  <data name="action_interrupted_by_dialog" xml:space="preserve">
-    <value>因顯示對話方塊而中斷動作。</value>
-  </data>
-  <data name="file_export_ongoing" xml:space="preserve">
-    <value>正在匯出 {0}...</value>
-  </data>
-  <data name="file_export_finished" xml:space="preserve">
-    <value>已匯出 {0}！點擊查看。</value>
-  </data>
-  <data name="logs_export_ongoing" xml:space="preserve">
-    <value>正在匯出紀錄...</value>
-  </data>
-  <data name="logs_export_finished" xml:space="preserve">
-    <value>紀錄已匯出！點擊查看。</value>
-  </data>
-  <data name="elevated_privileges" xml:space="preserve">
-    <value>以 {0} 身分開啟 osu! 並不會提升效能，可能會破壞整合並造成安全問題。請以標準使用者身分開啟遊戲。</value>
-  </data>
-  <data name="macos_app_location" xml:space="preserve">
-    <value>在 macOS 裡，把 osu! 安裝在不是「/Applications」或者「{0}/Applications」的資料夾會導致遊戲的更新系統出現問題。請把您的遊戲安裝檔移動到其中一個位置。</value>
-  </data>
-  <data name="screenshot_saved" xml:space="preserve">
-    <value>螢幕截圖已儲存！按一下即可檢視。
-{0}</value>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>缺少此重播的譜面</value>
   </data>
   <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
-    <value>多人遊戲伺服器正在維護中，請稍後再進行遊玩...</value>
+    <value>多人伺服器即將重新上線...</value>
   </data>
   <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
-    <value>多人遊戲伺服器將於 {0} 後重新啟動。</value>
+    <value>多人伺服器將於 {0} 後重新啟動</value>
   </data>
-  <data name="collection_created" xml:space="preserve">
-    <value>創建新的收藏夾 "{0}"，包含了 {1} 張圖譜。</value>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>目前的規則集沒有可用的自動遊玩 Mod！</value>
   </data>
-  <data name="collection_beatmaps_added" xml:space="preserve">
-    <value>新增 {0} 張圖譜至收藏 "{1}"。</value>
+  <data name="reading_collections" xml:space="preserve">
+    <value>正在讀取收藏集...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>執行中的工作</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>分數浮動面板目前已停用。按 {0} 可切換</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>螢幕截圖已儲存！點擊查看。
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>螢幕截圖上傳過於頻繁！</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>螢幕截圖上傳失敗</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>螢幕截圖已上傳！連結已複製到剪貼簿</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>後續訊息已記錄。點擊查看記錄檔</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>因發生錯誤，已停用繪圖板支援：「{0}」</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>尚不支援此連結類型！</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>網址 {0} 的通訊協定不受支援或有風險，將不會開啟</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>發現 type!beat 新版本（{0} → {1}）</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>點擊下載新版本，可直接覆蓋安裝於現有安裝之上</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>請向套件管理員 / 提供者確認，將 type!beat 更新至最新版本！</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>更新已可安裝。點擊重新啟動！</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>正在上傳螢幕截圖...</value>
   </data>
 </root>

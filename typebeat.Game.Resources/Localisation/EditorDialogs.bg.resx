@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,39 +7,66 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="new_difficulty_dialog_header" xml:space="preserve">
-    <value>Искате ли да създадете празна трудност?</value>
-  </data>
-  <data name="create_new" xml:space="preserve">
-    <value>Естествено, да започнем от нулата!</value>
-  </data>
-  <data name="create_copy" xml:space="preserve">
-    <value>Не, да се създаде копие от настоящата трудност</value>
-  </data>
-  <data name="keep_editing" xml:space="preserve">
-    <value>Промених мнението си, ще продължа редакцията на тази трудност</value>
-  </data>
-  <data name="save_dialog_header" xml:space="preserve">
-    <value>Искате ли да запазите промените?</value>
-  </data>
-  <data name="save" xml:space="preserve">
-    <value>Запазване на шедьовъра ми!</value>
-  </data>
-  <data name="forget_all_changes" xml:space="preserve">
-    <value>Забравяне на всички промени</value>
+  <data name="all_bookmarks" xml:space="preserve">
+    <value>Всички отметки</value>
   </data>
   <data name="continue_editing" xml:space="preserve">
-    <value>Оопс, продължаване на редакцията</value>
+    <value>Опа, продължи редактирането</value>
   </data>
-  <data name="editor_reload_dialog_header" xml:space="preserve">
-    <value>Редакторът трябва да бъде презареден за потвърждение на промените. Бийтмапът ще бъде запазен.</value>
+  <data name="create_copy" xml:space="preserve">
+    <value>Не, създай точно копие на тази трудност</value>
+  </data>
+  <data name="create_new" xml:space="preserve">
+    <value>Да, да започнем от нулата!</value>
+  </data>
+  <data name="delete_difficulty_details" xml:space="preserve">
+    <value>Трудност "{0}" с {1} обекта</value>
   </data>
   <data name="discard_unsaved_changes_dialog_header" xml:space="preserve">
-    <value>Отхвърляне на всички незапазени промени? Това е необратимо.</value>
+    <value>Да се отхвърлят ли всички незапазени промени? Това не може да бъде отменено</value>
+  </data>
+  <data name="editor_reload_dialog_header" xml:space="preserve">
+    <value>Редакторът трябва да се презареди, за да се приложи промяната. Бийтмапът ще бъде запазен</value>
+  </data>
+  <data name="forget_all_changes" xml:space="preserve">
+    <value>Забрави всички промени</value>
+  </data>
+  <data name="keep_editing" xml:space="preserve">
+    <value>Размислих, искам да продължа да редактирам тази трудност</value>
+  </data>
+  <data name="new_difficulty_dialog_header" xml:space="preserve">
+    <value>Искаш ли да създадеш празна трудност?</value>
+  </data>
+  <data name="save" xml:space="preserve">
+    <value>Запази шедьовъра ми!</value>
+  </data>
+  <data name="save_dialog_header" xml:space="preserve">
+    <value>Искаше ли да запазиш промените си?</value>
+  </data>
+  <data name="save_required_dialog_header" xml:space="preserve">
+    <value>Бийтмапът ще бъде запазен, за да продължи операцията</value>
+  </data>
+  <data name="sounds_good" xml:space="preserve">
+    <value>Звучи добре, да вървим!</value>
+  </data>
+  <data name="sync_metadata_confirmation_body" xml:space="preserve">
+    <value>Това презаписва изпълнителя, заглавието, източника и таговете на всички други трудности. Това не може да бъде отменено</value>
+  </data>
+  <data name="sync_timing_confirmation_body" xml:space="preserve">
+    <value>Избери атрибутите на тайминга, които да се синхронизират от тази трудност към всички останали. Това не може да бъде отменено</value>
+  </data>
+  <data name="sync_timing_confirmation_header" xml:space="preserve">
+    <value>Да се синхронизират ли атрибутите на тайминга?</value>
+  </data>
+  <data name="sync_timing_option_bookmarks" xml:space="preserve">
+    <value>Отметки</value>
+  </data>
+  <data name="sync_timing_option_preview_point" xml:space="preserve">
+    <value>Точка за преглед</value>
   </data>
 </root>

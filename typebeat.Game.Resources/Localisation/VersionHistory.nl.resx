@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} toegevoegd</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>VersionHistory.AlreadyTheSame (int version)	De chart is al hetzelfde als in v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>VersionHistory.Audio	audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>VersionHistory.AudioChanged (int version)	De audio van v{0} is niet de audio die deze map nu heeft, dus de timing past mogelijk niet</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>VersionHistory.Background	achtergrond</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} wijzigingen</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 wijziging</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>VersionHistory.Compare	Vergelijken</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>toegevoegd</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>VersionHistory.DifficultyMissing (int version)	v{0} heeft deze moeilijkheidsgraad niet</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>verwijderd</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>VersionHistory.ExternalEditLostOnlineIds	Je wijzigingen zijn doorgevoerd, maar de online-ID's van de map konden niet behouden blijven. Ga voordat je indient opnieuw terug naar die versie en doe je wijzigingen opnieuw.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>VersionHistory.FirstUpload	eerste upload</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>VersionHistory.Font	lettertype</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>VersionHistory.GoBackDescription (int version)	Deze moeilijkheidsgraad: zet de chart van v{0} in de editor, als één wijziging die je ongedaan kunt maken. Songgegevens en bestanden blijven zoals ze zijn.
+Hele set: vervangt je lokale kopie door v{0}.
+Er verandert niets online totdat je indient.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>VersionHistory.GoBackFailed (int version)	v{0} kon niet worden geladen, dus er is niets gewijzigd</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>VersionHistory.GoBackRefused	Deze map kan nu niet teruggaan, dus er is niets gewijzigd</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>VersionHistory.GoBackTo (int version)	Terug naar v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>VersionHistory.LoadFailed	De versiegeschiedenis kon niet worden geladen</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>VersionHistory.LookingForDifficulty (int version)	Zoeken naar deze moeilijkheidsgraad in v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>VersionHistory.MenuItem	Versiegeschiedenis...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>VersionHistory.NoChanges	Geen wijzigingen aan de map</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>VersionHistory.NoUploader	type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>VersionHistory.NothingEarlier	Er is geen eerdere versie om mee te vergelijken</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>VersionHistory.OnlineIdsNotKept (int version)	Teruggegaan naar v{0}, maar de online-ID's konden niet behouden blijven. Ga er opnieuw naartoe voordat je indient.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>VersionHistory.Other	overig</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} verwijderd</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>VersionHistory.ReplacesLocalCopy (int version)	Dit vervangt je lokale kopie door v{0}. Wijzigingen die je nooit hebt ingediend gaan verloren. Er verandert niets online totdat je indient.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>VersionHistory.ThisDifficulty	Deze moeilijkheidsgraad</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>VersionHistory.ThisDifficultyAnyway	Toch deze moeilijkheidsgraad</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>VersionHistory.Title	Versiegeschiedenis</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>VersionHistory.Unavailable	Er is geen versiegeschiedenis beschikbaar voor deze map</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>VersionHistory.Video	video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>VersionHistory.Vocals	zang</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>VersionHistory.WholeSet	Hele set</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>VersionHistory.You	Jij</value>
+  </data>
+</root>

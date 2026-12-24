@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,9 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>Akcentne boje iz pozadine beatmape:</value>
+  </data>
+  <data name="application_scope_selection_title" xml:space="preserve">
+    <value>Primijeniti ovu promjenu na sve težine?</value>
+  </data>
+  <data name="apply_to_all_difficulties" xml:space="preserve">
+    <value>Primijeni na sve težine</value>
+  </data>
+  <data name="apply_to_this_difficulty" xml:space="preserve">
+    <value>Primijeni samo na ovu težinu</value>
+  </data>
+  <data name="approach_rate_description" xml:space="preserve">
+    <value>Brzina kojom se objekti prikazuju igraču</value>
+  </data>
+  <data name="artist" xml:space="preserve">
+    <value>Izvođač</value>
+  </data>
+  <data name="audio_track" xml:space="preserve">
+    <value>Audio skladba</value>
+  </data>
+  <data name="base_velocity" xml:space="preserve">
+    <value>Osnovna brzina</value>
+  </data>
+  <data name="base_velocity_description" xml:space="preserve">
+    <value>Osnovna brzina beatmape, utječe na stvari poput brzine slidera i brzine pomicanja u nekim skupovima pravila</value>
+  </data>
+  <data name="beatmap_setup" xml:space="preserve">
+    <value>Postavke beatmape</value>
+  </data>
+  <data name="beatmap_setup_description" xml:space="preserve">
+    <value>promijeni opće postavke svoje beatmape</value>
+  </data>
+  <data name="circle_size_description" xml:space="preserve">
+    <value>Veličina svih objekata za pogodak</value>
+  </data>
+  <data name="click_to_select_background" xml:space="preserve">
+    <value>Klikni za odabir slike pozadine</value>
+  </data>
+  <data name="click_to_select_track" xml:space="preserve">
+    <value>Klikni za odabir skladbe</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>Klikni za odabir videa</value>
+  </data>
+  <data name="colours_header" xml:space="preserve">
+    <value>Boje</value>
+  </data>
+  <data name="countdown_description" xml:space="preserve">
+    <value>Ako je uključeno, na početak beatmape umetnut će se odbrojavanje "Jesi li spreman/na? 3, 2, 1, KRENI!", ako ima dovoljno vremena</value>
+  </data>
+  <data name="countdown_offset" xml:space="preserve">
+    <value>Pomak odbrojavanja</value>
+  </data>
+  <data name="countdown_offset_description" xml:space="preserve">
+    <value>Ako odbrojavanje zvuči neusklađeno, ovime ga možeš pomaknuti za jedan ili više otkucaja ranije</value>
+  </data>
+  <data name="countdown_speed" xml:space="preserve">
+    <value>Brzina odbrojavanja</value>
+  </data>
+  <data name="creator" xml:space="preserve">
+    <value>Autor</value>
+  </data>
+  <data name="design_header" xml:space="preserve">
+    <value>Dizajn</value>
+  </data>
+  <data name="difficulty_header" xml:space="preserve">
+    <value>Težina</value>
+  </data>
+  <data name="difficulty_name" xml:space="preserve">
+    <value>Naziv težine</value>
+  </data>
+  <data name="drag_to_set_background" xml:space="preserve">
+    <value>Povuci sliku ovdje za postavljanje pozadine beatmape!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>Povuci video ovdje za postavljanje videa beatmape!</value>
+  </data>
+  <data name="drain_rate_description" xml:space="preserve">
+    <value>Brzina pasivnog gubitka zdravlja tijekom igrivog dijela</value>
+  </data>
+  <data name="enable_countdown" xml:space="preserve">
+    <value>Uključi odbrojavanje</value>
+  </data>
+  <data name="epilepsy_warning" xml:space="preserve">
+    <value>Upozorenje za epilepsiju</value>
+  </data>
+  <data name="epilepsy_warning_description" xml:space="preserve">
+    <value>Preporučeno ako storyboard ili video sadrže scene s brzim treperenjem boja</value>
+  </data>
+  <data name="hit_circle_slider_combos" xml:space="preserve">
+    <value>Kombinacije krugova / slidera</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="letterbox_during_breaks" xml:space="preserve">
+    <value>Letterbox tijekom pauza</value>
+  </data>
+  <data name="letterbox_during_breaks_description" xml:space="preserve">
+    <value>Dodaje vodoravne crne trake za filmski izgled tijekom pauza</value>
+  </data>
+  <data name="metadata_header" xml:space="preserve">
+    <value>Metapodaci</value>
+  </data>
+  <data name="overall_difficulty_description" xml:space="preserve">
+    <value>Strogost prozora pogotka i težina posebnih objekata (npr. spinnera)</value>
+  </data>
+  <data name="resources_header" xml:space="preserve">
+    <value>Resursi</value>
+  </data>
+  <data name="romanised_artist" xml:space="preserve">
+    <value>Romanizirani izvođač</value>
+  </data>
+  <data name="romanised_title" xml:space="preserve">
+    <value>Romanizirani naslov</value>
+  </data>
+  <data name="ruleset" xml:space="preserve">
+    <value>Skup pravila ({0})</value>
+  </data>
+  <data name="samples_match_playback_rate" xml:space="preserve">
+    <value>Uzorci prate brzinu reprodukcije</value>
+  </data>
+  <data name="samples_match_playback_rate_description" xml:space="preserve">
+    <value>Kad je uključeno, svi se uzorci ubrzavaju ili usporavaju kad su uključeni modovi koji mijenjaju brzinu</value>
+  </data>
+  <data name="source" xml:space="preserve">
+    <value>Izvor</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>Sinkroniziraj metapodatke sa svim težinama</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>Kopira izvođača, naslov, izvor i oznake na sve težine</value>
+  </data>
+  <data name="tick_rate" xml:space="preserve">
+    <value>Brzina otkucaja</value>
+  </data>
+  <data name="tick_rate_description" xml:space="preserve">
+    <value>Određuje koliko se "otkucaja" stvara unutar dugih objekata za pogodak. Brzina 1 stvara otkucaje na svakom ritmu, 2 dvaput po ritmu itd.</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Naslov</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="widescreen_support" xml:space="preserve">
+    <value>Podrška za široki zaslon</value>
+  </data>
+  <data name="widescreen_support_description" xml:space="preserve">
+    <value>Omogućuje storyboardima korištenje cijelog zaslona umjesto ograničenja na područje 4:3</value>
+  </data>
 </root>

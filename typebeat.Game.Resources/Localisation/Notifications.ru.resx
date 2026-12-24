@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,82 +7,93 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>уведомления</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Выход из аккаунта из-за его изменения. Войдите снова</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>ждут тебя</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Действие прервано из-за показа диалога</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Текущие задачи</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Выход на этом устройстве из-за входа в аккаунт на другом</value>
   </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Очистить</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Ваша батарея разряжена! Зарядите своё устройство во избежания прерываний во время игры.</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Вы ничего не услышите с таким уровнем громкости! Нажмите сюда, чтобы восстановить.</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Мод Autoplay не доступен для текущего режима игры!</value>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Связь с онлайн-сервисами прервана. type!beat будет работать с ограниченными возможностями</value>
   </data>
   <data name="audio_playback_issue" xml:space="preserve">
-    <value>Кажется, osu! неправильно проигрывает звук.
+    <value>type!beat не удаётся правильно воспроизвести звук.
 
-Попробуйте выбрать другое устройство воспроизведения.</value>
+Попробуйте выбрать другое рабочее аудиоустройство.</value>
   </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Внутриигровой интерфейс сейчас отключён. Вы можете включить его, нажав {0}.</value>
+  <data name="battery_low" xml:space="preserve">
+    <value>Низкий заряд батареи! Зарядите устройство, чтобы игра не прервалась</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>Ссылка {0} содержит неподдерживаемый или опасный протокол, поэтому не будет открыта.</value>
+  <data name="clear_all" xml:space="preserve">
+    <value>Очистить все</value>
   </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Последующие сообщения будут записаны. Нажмите сюда, чтобы открыть файлы логов.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Подготовка импорта коллекций...</value>
   </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Драйвер планшета был отключен из-за возникшей ошибки: "{0}"</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Импортировано коллекций: {0}</value>
   </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Предупреждение: возможно, ваш планшет работает неправильно. Нажмите сюда, чтобы посмотреть список всех поддерживаемых планшетов.</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Импортировано коллекций: {0} из {1}</value>
   </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Этот тип ссылок не поддерживается!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} пригласил вас в комнату мультиплеера "{1}"! Нажмите сюда, чтобы присоединиться.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>У вас нет карты для этой записи игры.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Загрузка {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Загрузка недостающей карты для этой записи игры...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Локальная версия карты для этой записи игры отличается от необходимой. Возможно, вам нужно обновить карту или скачать её заново.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>osu! обновлена до версии {0}.
-Нажмите сюда, чтобы узнать о нововведениях!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Обновление готово к установке. Нажмите сюда для перезапуска!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Вы запустили неофициальную сборку osu!. Рекорды не могут быть отправлены на сервер. Некоторые онлайн-функции могут быть недоступны.</value>
+    <value>Загрузка недостающей бит-мапы для реплея...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
     <value>Загрузка обновления...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Игры в этой комнате мультиплеера завершены. Нажмите сюда, чтобы посмотреть итоги.</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Запуск type!beat от имени {0} не ускоряет работу, может нарушить интеграции и небезопасен. Запустите игру от обычного пользователя</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Предупреждение о планшете: он может работать неправильно. Нажмите, чтобы увидеть список поддерживаемых планшетов</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Об ошибке автоматически сообщено разработчикам</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Экспортировано: {0}! Нажмите, чтобы открыть</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Экспорт {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Не в сети: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>В сети: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Громкость игры слишком низкая, ничего не слышно! Нажмите, чтобы вернуть</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>всё самое свежее</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>уведомления</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} приглашает в мультиплеерный матч «{1}»! Нажмите, чтобы войти</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Логи экспортированы! Нажмите, чтобы открыть</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Экспорт логов...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>В macOS установка type!beat не в /Applications и не в {0}/Applications может мешать обновлению игры. Переместите игру в одну из этих папок</value>
   </data>
   <data name="mention" xml:space="preserve">
     <value>Упоминание</value>
@@ -136,83 +101,68 @@
   <data name="mention_details" xml:space="preserve">
     <value>{0} в {1}</value>
   </data>
-  <data name="friend_online" xml:space="preserve">
-    <value>В сети: {0}</value>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Локальная копия бит-мапы для этого реплея отличается от ожидаемой. Возможно, её нужно обновить или скачать заново</value>
   </data>
-  <data name="friend_offline" xml:space="preserve">
-    <value>Не в сети: {0}</value>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Нет бит-мапы для этого реплея</value>
   </data>
-  <data name="api_connection_interrupted" xml:space="preserve">
-    <value>Соединение с онлайн-сервисами было прервано. Связанные функции osu! ограничены.</value>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Мультиплеерный сервер скоро вернётся...</value>
   </data>
-  <data name="another_device_disconnect" xml:space="preserve">
-    <value>Ваша сессия была прервана из-за входа в вашу учётную запись на другом устройстве.</value>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Мультиплеерный сервер перезапустится через {0}</value>
   </data>
-  <data name="account_change_disconnect" xml:space="preserve">
-    <value>Сессия вашего аккаунта была завершена из-за внесённых в него изменений. Пожалуйста, войдите снова.</value>
-  </data>
-  <data name="downloading" xml:space="preserve">
-    <value>Загрузка {0}</value>
-  </data>
-  <data name="collections_import_initialising" xml:space="preserve">
-    <value>Подготовка к импорту коллекций...</value>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>В текущем режиме игры нет мода автоплея!</value>
   </data>
   <data name="reading_collections" xml:space="preserve">
     <value>Чтение коллекций...</value>
   </data>
-  <data name="collections_import_progress" xml:space="preserve">
-    <value>Импортировано коллекций: {0}</value>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Выполняемые задачи</value>
   </data>
-  <data name="collections_import_progress_total" xml:space="preserve">
-    <value>Импорт коллекций: {0} из {1}</value>
-  </data>
-  <data name="error_automatically_reported" xml:space="preserve">
-    <value>Эта ошибка была отправлена команде разработчиков.</value>
-  </data>
-  <data name="update_available" xml:space="preserve">
-    <value>Найдена новейшая версия osu! ({0} → {1}).</value>
-  </data>
-  <data name="update_available_manual_install" xml:space="preserve">
-    <value>Нажмите сюда, чтобы скачать новую версию, которую можно установить поверх текущей версии.</value>
-  </data>
-  <data name="update_available_package_managed" xml:space="preserve">
-    <value>Зайдите в ваш пакетный менеджер/магазин приложений, чтобы обновить игру!</value>
-  </data>
-  <data name="action_interrupted_by_dialog" xml:space="preserve">
-    <value>Действие было прервано из-за отображения другого диалогового окна.</value>
-  </data>
-  <data name="file_export_ongoing" xml:space="preserve">
-    <value>Экспорт {0}...</value>
-  </data>
-  <data name="file_export_finished" xml:space="preserve">
-    <value>Экспортировано: {0}! Нажмите сюда, чтобы посмотреть.</value>
-  </data>
-  <data name="logs_export_ongoing" xml:space="preserve">
-    <value>Экспорт логов...</value>
-  </data>
-  <data name="logs_export_finished" xml:space="preserve">
-    <value>Логи экспортированы! Нажмите сюда, чтобы посмотреть.</value>
-  </data>
-  <data name="elevated_privileges" xml:space="preserve">
-    <value>Запуск osu! от имени {0} не улучшает производительность, может нарушить работу интеграций и представляет угрозу безопасности. Пожалуйста, запустите игру от имени обычного пользователя.</value>
-  </data>
-  <data name="macos_app_location" xml:space="preserve">
-    <value>В macOS установка osu! в каталог, отличный от /Applications или {0}/Applications может вызвать проблемы с обновлением игры. Пожалуйста, переместите установку игры в одно из этих мест.</value>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Оверлей счёта сейчас отключён. Включить его можно клавишей {0}</value>
   </data>
   <data name="screenshot_saved" xml:space="preserve">
-    <value>Скриншот сохранён! Нажмите сюда, чтобы посмотреть.
+    <value>Скриншот сохранён! Нажмите, чтобы открыть.
 {0}</value>
   </data>
-  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
-    <value>Сервер мультиплеера уходит на короткий технический перерыв...</value>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Слишком частая загрузка скриншотов!</value>
   </data>
-  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
-    <value>Сервер мультиплеера будет перезагружен через {0}.</value>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Не удалось загрузить скриншот</value>
   </data>
-  <data name="collection_created" xml:space="preserve">
-    <value>Создана новая коллекция "{0}" с количеством карт: {1}.</value>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Скриншот загружен! Ссылка скопирована в буфер обмена</value>
   </data>
-  <data name="collection_beatmaps_added" xml:space="preserve">
-    <value>В коллекцию "{1}" добавлено карт: {0}.</value>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Последующие сообщения записаны в лог. Нажмите, чтобы открыть файлы логов</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Поддержка планшета отключена из-за ошибки: «{0}»</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Этот тип ссылок пока не поддерживается!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0} использует неподдерживаемый или опасный протокол и не будет открыт</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>Вышла новая версия type!beat ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Нажмите, чтобы скачать новую версию, её можно установить поверх текущей</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Обновите type!beat через менеджер пакетов или у поставщика!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Обновление готово. Нажмите для перезапуска!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Загрузка скриншота...</value>
   </data>
 </root>

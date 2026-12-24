@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,155 +7,318 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  
-  
-  <data name="reset_input_settings" xml:space="preserve">
-    <value>Resetiraj postavke inputa</value>
+  <data name="absolute_scroll_song_list" xml:space="preserve">
+    <value>Apsolutno pomicanje popisa pjesama</value>
   </data>
-  
-  <data name="toggle_settings" xml:space="preserve">
-    <value>Uključi/isključi postavke</value>
+  <data name="activate_next_set" xml:space="preserve">
+    <value>Aktiviraj sljedeći set</value>
   </data>
-  
-  <data name="increase_volume" xml:space="preserve">
-    <value>Pojačavanje glasnoće</value>
-  </data>
-  <data name="decrease_volume" xml:space="preserve">
-    <value>Smanjivanje glasnoće</value>
-  </data>
-  
-  <data name="skip_cutscene" xml:space="preserve">
-    <value>Preskoči cutscene</value>
-  </data>
-  <data name="quick_retry" xml:space="preserve">
-    <value>Brzi ponovni pokušaj (drži)</value>
-  </data>
-  <data name="take_screenshot" xml:space="preserve">
-    <value>Snimi zaslon</value>
-  </data>
-  <data name="toggle_gameplay_mouse_buttons" xml:space="preserve">
-    <value>Uključi/isključi tipke miša tijekom igre</value>
+  <data name="activate_previous_set" xml:space="preserve">
+    <value>Aktiviraj prethodni set</value>
   </data>
   <data name="back" xml:space="preserve">
     <value>Natrag</value>
   </data>
-  <data name="increase_scroll_speed" xml:space="preserve">
-    <value>Povećaj brzinu pomicanja</value>
+  <data name="decrease_mod_speed" xml:space="preserve">
+    <value>Smanji brzinu moda</value>
+  </data>
+  <data name="decrease_offset" xml:space="preserve">
+    <value>Smanji pomak</value>
   </data>
   <data name="decrease_scroll_speed" xml:space="preserve">
     <value>Smanji brzinu pomicanja</value>
   </data>
-  <data name="select" xml:space="preserve">
-    <value>Odaberi</value>
-  </data>
-  <data name="quick_exit" xml:space="preserve">
-    <value>Brzi izlaz (drži)</value>
-  </data>
-  <data name="music_next" xml:space="preserve">
-    <value>Sljedeća pjesma</value>
-  </data>
-  <data name="music_prev" xml:space="preserve">
-    <value>Prethodna pjesma</value>
-  </data>
-  <data name="music_play" xml:space="preserve">
-    <value>Pokreni / zaustavi</value>
-  </data>
-  
-  <data name="select_previous" xml:space="preserve">
-    <value>Prethodni odabir</value>
-  </data>
-  <data name="select_next" xml:space="preserve">
-    <value>Sljedeći odabir</value>
-  </data>
-  
-  
-  <data name="home" xml:space="preserve">
-    <value>Početna</value>
-  </data>
-  <data name="toggle_notifications" xml:space="preserve">
-    <value>Uključi/isključi obavijesti</value>
-  </data>
-  
-  <data name="pause_gameplay" xml:space="preserve">
-    <value>Pauziraj gameplay</value>
-  </data>
-  
-  
-  
-  
-  
-  
-  
-  <data name="editor_test_gameplay" xml:space="preserve">
-    <value>Testiraj gameplay</value>
-  </data>
-  <data name="hold_for_hud" xml:space="preserve">
-    <value>Drži za HUD</value>
-  </data>
-  <data name="random_skin" xml:space="preserve">
-    <value> Nasumičan skin</value>
-  </data>
-  <data name="toggle_pause_replay" xml:space="preserve">
-    <value>Pauziraj / nastavi reprodukciju</value>
-  </data>
-  <data name="toggle_in_game_interface" xml:space="preserve">
-    <value>Uključi/isključi sučelje u igri</value>
-  </data>
-  
-  <data name="toggle_mod_selection" xml:space="preserve">
-    <value>Uključi/isključi Odabir Modova</value>
+  <data name="decrease_volume" xml:space="preserve">
+    <value>Smanji glasnoću</value>
   </data>
   <data name="deselect_all_mods" xml:space="preserve">
-    <value>Poništi sve modove</value>
+    <value>Odznači sve modove</value>
   </data>
-  <data name="select_next_random" xml:space="preserve">
-    <value>Slučajni</value>
+  <data name="editor_add_bookmark" xml:space="preserve">
+    <value>Dodaj knjižnu oznaku</value>
   </data>
-  <data name="select_previous_random" xml:space="preserve">
-    <value>Premotaj</value>
+  <data name="editor_clone_selection" xml:space="preserve">
+    <value>Kloniraj odabir</value>
   </data>
-  <data name="toggle_beatmap_options" xml:space="preserve">
-    <value>Opcije beatmape</value>
+  <data name="editor_compose_mode" xml:space="preserve">
+    <value>Način komponiranja</value>
   </data>
-  
-  
-  
-  <data name="editor_flip_horizontally" xml:space="preserve">
-    <value>Horizontalno okreni odabrano</value>
+  <data name="editor_cycle_grid_spacing" xml:space="preserve">
+    <value>Promijeni razmak mreže</value>
   </data>
-  <data name="editor_flip_vertically" xml:space="preserve">
-    <value>Vertikalno okreni odabrano</value>
+  <data name="editor_cycle_grid_type" xml:space="preserve">
+    <value>Promijeni vrstu mreže</value>
   </data>
-  <data name="editor_increase_distance_spacing" xml:space="preserve">
-    <value>Povećaj razmak udaljenosti</value>
+  <data name="editor_cycle_next_snap_divisor" xml:space="preserve">
+    <value>Sljedeći djelitelj prianjanja na ritam</value>
+  </data>
+  <data name="editor_cycle_previous_beat_snap_divisor" xml:space="preserve">
+    <value>Prethodni djelitelj prianjanja na ritam</value>
   </data>
   <data name="editor_decrease_distance_spacing" xml:space="preserve">
     <value>Smanji razmak udaljenosti</value>
   </data>
-  
-  
-  <data name="toggle_skin_editor" xml:space="preserve">
-    <value>Postavi uređivač skina</value>
+  <data name="editor_design_mode" xml:space="preserve">
+    <value>Način dizajna</value>
   </data>
-  <data name="toggle_fps_counter" xml:space="preserve">
-    <value>Postavi brojač FPS-a</value>
+  <data name="editor_discard_unsaved_changes" xml:space="preserve">
+    <value>Odbaci nespremljene promjene...</value>
   </data>
-  <data name="previous_volume_meter" xml:space="preserve">
-    <value>Prethodni mjerač zvuka</value>
+  <data name="editor_find" xml:space="preserve">
+    <value>Traži</value>
+  </data>
+  <data name="editor_flip_horizontally" xml:space="preserve">
+    <value>Okreni odabir vodoravno</value>
+  </data>
+  <data name="editor_flip_vertically" xml:space="preserve">
+    <value>Okreni odabir okomito</value>
+  </data>
+  <data name="editor_increase_distance_spacing" xml:space="preserve">
+    <value>Povećaj razmak udaljenosti</value>
+  </data>
+  <data name="editor_nudge_left" xml:space="preserve">
+    <value>Pomakni odabir ulijevo</value>
+  </data>
+  <data name="editor_nudge_right" xml:space="preserve">
+    <value>Pomakni odabir udesno</value>
+  </data>
+  <data name="editor_paste" xml:space="preserve">
+    <value>Zalijepi</value>
+  </data>
+  <data name="editor_paste_timings" xml:space="preserve">
+    <value>Zalijepi tajming</value>
+  </data>
+  <data name="editor_remove_closest_bookmark" xml:space="preserve">
+    <value>Ukloni najbližu knjižnu oznaku</value>
+  </data>
+  <data name="editor_scroll_left" xml:space="preserve">
+    <value>Pomakni ulijevo</value>
+  </data>
+  <data name="editor_scroll_right" xml:space="preserve">
+    <value>Pomakni udesno</value>
+  </data>
+  <data name="editor_seek_to_next_bookmark" xml:space="preserve">
+    <value>Idi na sljedeću knjižnu oznaku</value>
+  </data>
+  <data name="editor_seek_to_next_hit_object" xml:space="preserve">
+    <value>Idi na sljedeći objekt pogotka</value>
+  </data>
+  <data name="editor_seek_to_next_sample_point" xml:space="preserve">
+    <value>Idi na sljedeću točku uzorka</value>
+  </data>
+  <data name="editor_seek_to_previous_bookmark" xml:space="preserve">
+    <value>Idi na prethodnu knjižnu oznaku</value>
+  </data>
+  <data name="editor_seek_to_previous_hit_object" xml:space="preserve">
+    <value>Idi na prethodni objekt pogotka</value>
+  </data>
+  <data name="editor_seek_to_previous_sample_point" xml:space="preserve">
+    <value>Idi na prethodnu točku uzorka</value>
+  </data>
+  <data name="editor_setup_mode" xml:space="preserve">
+    <value>Način postavljanja</value>
+  </data>
+  <data name="editor_tap_for_bpm" xml:space="preserve">
+    <value>Tapkaj za BPM</value>
+  </data>
+  <data name="editor_test_gameplay" xml:space="preserve">
+    <value>Testiraj igru</value>
+  </data>
+  <data name="editor_test_play_quick_exit_to_current_time" xml:space="preserve">
+    <value>Brzi izlaz na trenutno vrijeme</value>
+  </data>
+  <data name="editor_test_play_quick_exit_to_initial_time" xml:space="preserve">
+    <value>Brzi izlaz na početno vrijeme</value>
+  </data>
+  <data name="editor_test_play_toggle_autoplay" xml:space="preserve">
+    <value>Uključi/isključi autoplay</value>
+  </data>
+  <data name="editor_test_play_toggle_quick_pause" xml:space="preserve">
+    <value>Uključi/isključi brzu pauzu</value>
+  </data>
+  <data name="editor_timing_mode" xml:space="preserve">
+    <value>Način tajminga</value>
+  </data>
+  <data name="editor_toggle_move_control" xml:space="preserve">
+    <value>Uključi/isključi kontrolu pomicanja</value>
+  </data>
+  <data name="editor_toggle_rotate_control" xml:space="preserve">
+    <value>Uključi/isključi kontrolu rotacije</value>
+  </data>
+  <data name="editor_toggle_scale_control" xml:space="preserve">
+    <value>Uključi/isključi kontrolu skaliranja</value>
+  </data>
+  <data name="editor_verify_mode" xml:space="preserve">
+    <value>Način provjere</value>
+  </data>
+  <data name="expand_next_group" xml:space="preserve">
+    <value>Proširi sljedeću grupu</value>
+  </data>
+  <data name="expand_previous_group" xml:space="preserve">
+    <value>Proširi prethodnu grupu</value>
+  </data>
+  <data name="export_replay" xml:space="preserve">
+    <value>Izvezi replay</value>
+  </data>
+  <data name="fast_forward_replay" xml:space="preserve">
+    <value>Pretoči replay naprijed</value>
+  </data>
+  <data name="hold_for_hud" xml:space="preserve">
+    <value>Drži za HUD</value>
+  </data>
+  <data name="home" xml:space="preserve">
+    <value>Početna</value>
+  </data>
+  <data name="increase_mod_speed" xml:space="preserve">
+    <value>Povećaj brzinu moda</value>
+  </data>
+  <data name="increase_offset" xml:space="preserve">
+    <value>Povećaj pomak</value>
+  </data>
+  <data name="increase_scroll_speed" xml:space="preserve">
+    <value>Povećaj brzinu pomicanja</value>
+  </data>
+  <data name="increase_volume" xml:space="preserve">
+    <value>Povećaj glasnoću</value>
+  </data>
+  <data name="music_next" xml:space="preserve">
+    <value>Sljedeća skladba</value>
+  </data>
+  <data name="music_play" xml:space="preserve">
+    <value>Reprodukcija / pauza</value>
+  </data>
+  <data name="music_prev" xml:space="preserve">
+    <value>Prethodna skladba</value>
+  </data>
+  <data name="next_skin" xml:space="preserve">
+    <value>Sljedeći skin</value>
   </data>
   <data name="next_volume_meter" xml:space="preserve">
-    <value>Sljedeći mjerač zvuka</value>
+    <value>Sljedeći mjerač glasnoće</value>
   </data>
-  
-  
-  
-  
-  
-  
-  
+  <data name="pause_gameplay" xml:space="preserve">
+    <value>Pauziraj / nastavi igru</value>
+  </data>
+  <data name="previous_skin" xml:space="preserve">
+    <value>Prethodni skin</value>
+  </data>
+  <data name="previous_volume_meter" xml:space="preserve">
+    <value>Prethodni mjerač glasnoće</value>
+  </data>
+  <data name="quick_exit" xml:space="preserve">
+    <value>Brzi izlaz (drži)</value>
+  </data>
+  <data name="quick_retry" xml:space="preserve">
+    <value>Brzi ponovni pokušaj (drži)</value>
+  </data>
+  <data name="random_skin" xml:space="preserve">
+    <value>Nasumični skin</value>
+  </data>
+  <data name="reset_input_settings" xml:space="preserve">
+    <value>Resetiraj postavke unosa</value>
+  </data>
+  <data name="save_replay" xml:space="preserve">
+    <value>Spremi replay</value>
+  </data>
+  <data name="seek_replay_backward" xml:space="preserve">
+    <value>Premotaj replay unatrag</value>
+  </data>
+  <data name="seek_replay_forward" xml:space="preserve">
+    <value>Premotaj replay naprijed</value>
+  </data>
+  <data name="select" xml:space="preserve">
+    <value>Odaberi</value>
+  </data>
+  <data name="select_next" xml:space="preserve">
+    <value>Sljedeći odabir</value>
+  </data>
+  <data name="select_next_random" xml:space="preserve">
+    <value>Nasumično</value>
+  </data>
+  <data name="select_previous" xml:space="preserve">
+    <value>Prethodni odabir</value>
+  </data>
+  <data name="select_previous_random" xml:space="preserve">
+    <value>Prethodni nasumični</value>
+  </data>
+  <data name="skip_cutscene" xml:space="preserve">
+    <value>Preskoči animaciju</value>
+  </data>
+  <data name="step_replay_backward" xml:space="preserve">
+    <value>Replay jedan kadar unatrag</value>
+  </data>
+  <data name="step_replay_forward" xml:space="preserve">
+    <value>Replay jedan kadar naprijed</value>
+  </data>
+  <data name="take_and_upload_screenshot" xml:space="preserve">
+    <value>Snimi i učitaj snimku zaslona</value>
+  </data>
+  <data name="take_screenshot" xml:space="preserve">
+    <value>Snimi zaslon</value>
+  </data>
+  <data name="toggle_beatmap_listing" xml:space="preserve">
+    <value>Prikaži/sakrij popis beatmapa</value>
+  </data>
+  <data name="toggle_beatmap_options" xml:space="preserve">
+    <value>Opcije beatmapa</value>
+  </data>
+  <data name="toggle_chat" xml:space="preserve">
+    <value>Prikaži/sakrij chat</value>
+  </data>
+  <data name="toggle_chat_focus" xml:space="preserve">
+    <value>Prebaci fokus na chat</value>
+  </data>
+  <data name="toggle_current_group" xml:space="preserve">
+    <value>Proširi/sažmi trenutnu grupu</value>
+  </data>
+  <data name="toggle_fps_counter" xml:space="preserve">
+    <value>Prikaži/sakrij brojač FPS-a</value>
+  </data>
+  <data name="toggle_gameplay_mouse_buttons" xml:space="preserve">
+    <value>Uključi/isključi tipke miša u igri</value>
+  </data>
+  <data name="toggle_in_game_interface" xml:space="preserve">
+    <value>Prikaži/sakrij sučelje u igri</value>
+  </data>
+  <data name="toggle_in_game_leaderboard" xml:space="preserve">
+    <value>Prikaži/sakrij ljestvicu u igri</value>
+  </data>
+  <data name="toggle_mod_selection" xml:space="preserve">
+    <value>Prikaži/sakrij odabir modova</value>
+  </data>
+  <data name="toggle_mute" xml:space="preserve">
+    <value>Uključi/isključi zvuk</value>
+  </data>
+  <data name="toggle_notifications" xml:space="preserve">
+    <value>Prikaži/sakrij obavijesti</value>
+  </data>
+  <data name="toggle_now_playing" xml:space="preserve">
+    <value>Prikaži/sakrij prikaz aktualne skladbe</value>
+  </data>
+  <data name="toggle_pause_replay" xml:space="preserve">
+    <value>Pauziraj / nastavi replay</value>
+  </data>
+  <data name="toggle_profile" xml:space="preserve">
+    <value>Prikaži/sakrij profil</value>
+  </data>
+  <data name="toggle_replay_settings" xml:space="preserve">
+    <value>Prikaži/sakrij postavke replaya</value>
+  </data>
+  <data name="toggle_settings" xml:space="preserve">
+    <value>Prikaži/sakrij postavke</value>
+  </data>
+  <data name="toggle_skin_editor" xml:space="preserve">
+    <value>Prikaži/sakrij editor skina</value>
+  </data>
+  <data name="toggle_social" xml:space="preserve">
+    <value>Prikaži/sakrij društveni prikaz</value>
+  </data>
+  <data name="toggle_toolbar" xml:space="preserve">
+    <value>Prikaži/sakrij alatnu traku</value>
+  </data>
 </root>

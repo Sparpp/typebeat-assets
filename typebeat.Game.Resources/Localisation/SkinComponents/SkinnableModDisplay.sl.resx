@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="always_contracted" xml:space="preserve">
+    <value>Vedno strnjeno</value>
+  </data>
+  <data name="always_expanded" xml:space="preserve">
+    <value>Vedno razširjeno</value>
+  </data>
+  <data name="display_direction" xml:space="preserve">
+    <value>Smer prikaza</value>
+  </data>
+  <data name="expand_on_hover" xml:space="preserve">
+    <value>Razširi ob prehodu miške</value>
+  </data>
+  <data name="expansion_mode" xml:space="preserve">
+    <value>Način razširitve</value>
+  </data>
+  <data name="how_the_mod_display_expands" xml:space="preserve">
+    <value>Kako se prikaz modov razširi ob interakciji</value>
+  </data>
+  <data name="show_extended_information" xml:space="preserve">
+    <value>Pokaži razširjene podatke</value>
+  </data>
+  <data name="whether_to_show_extended_information" xml:space="preserve">
+    <value>Ali naj se za vsak mod prikažejo razširjeni podatki</value>
+  </data>
+</root>

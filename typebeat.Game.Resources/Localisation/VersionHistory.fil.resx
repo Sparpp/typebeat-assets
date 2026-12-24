@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>Idinagdag ang {0}</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Pareho na ang chart sa v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Hindi ito ang kasalukuyang audio ng mapang ito ang audio ng v{0}, kaya maaaring hindi tumugma ang timing</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>background</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} pagbabago</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 pagbabago</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Ihambing</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>idinagdag</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>Walang ganitong hirap ang v{0}</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>inalis</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Nailapat ang mga pagbabago mo, pero hindi napanatili ang mga online ID ng mapa. Bago mag-submit, bumalik muli sa bersyong iyon at gawing muli ang mga pagbabago.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>unang upload</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>font</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Hirap na ito: ilalagay sa editor ang chart ng v{0}, bilang isang pagbabagong maaaring i-undo. Mananatili ang mga detalye ng kanta at mga file.
+Buong set: papalitan ng v{0} ang lokal mong kopya.
+Walang magbabago online hanggang mag-submit ka.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Hindi ma-load ang v{0}, kaya walang binago</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Hindi makakabalik ang mapang ito ngayon, kaya walang binago</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Bumalik sa v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Hindi ma-load ang kasaysayan ng bersyon</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Hinahanap ang hirap na ito sa v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Kasaysayan ng bersyon...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Walang pagbabago sa mapa</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Walang naunang bersyon na maihahambing</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Bumalik sa v{0}, pero hindi napanatili ang mga online ID nito. Bumalik muli rito bago mag-submit.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>iba pa</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>Inalis ang {0}</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Papalitan nito ng v{0} ang lokal mong kopya. Mawawala ang mga pagbabagong hindi mo pa na-submit. Walang magbabago online hanggang mag-submit ka.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Hirap na ito</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Hirap na ito pa rin</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Kasaysayan ng bersyon</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Walang kasaysayan ng bersyon para sa mapang ito</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>vocals</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Buong set</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Ikaw</value>
+  </data>
+</root>

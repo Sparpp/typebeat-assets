@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Bắt đầu</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Nhấn vào đây để tiếp tục quá trình thiết lập lần đầu bất cứ lúc nào</value>
+    <value>Nhấp để tiếp tục thiết lập lần đầu bất cứ lúc nào</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>Trong trình chỉnh sửa, bạn có thể vào Xem -&gt; Dạng sóng giọng hát để chuyển dạng sóng giữa toàn bộ âm thanh và chỉ phần giọng hát. Để tách bản nhạc, cần cài mô hình Demucs trên máy</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>Thiết lập type!beat theo ý bạn</value>
   </data>
   <data name="first_run_setup_title" xml:space="preserve">
     <value>Thiết lập lần đầu</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Cài đặt osu! để phù hợp với bạn</value>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Thiết lập sẵn gameplay</value>
+  </data>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Chọn giao diện gameplay của bạn. Mọi thứ đều có thể đổi sau trong Cài đặt &gt; Gameplay.</value>
+  </data>
+  <data name="get_started" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Cài Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Cài trình tự căn chỉnh cục bộ</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Trình tự căn chỉnh</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Khi tạo map, type!beat có thể dùng trình căn chỉnh ML để khớp thời gian lời bài hát với âm thanh.
+
+Trình căn chỉnh chạy trên máy của bạn, dung lượng tải khoảng 4-5 GB, và đáng cài nếu bạn có card đồ họa khá hoặc CPU nhanh.
+
+Bạn luôn có thể cài trình căn chỉnh sau trong Cài đặt.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Map đề xuất</value>
+  </data>
+  <data name="ui_scale_description" xml:space="preserve">
+    <value>Có thể chỉnh kích thước giao diện type!beat theo ý bạn</value>
+  </data>
+  <data name="welcome_description" xml:space="preserve">
+    <value>Chào mừng bạn đến với phần hướng dẫn thiết lập lần đầu!
+
+type!beat là game có rất nhiều tùy chỉnh, và lao thẳng vào cài đặt đôi khi có thể gây choáng ngợp. Phần hướng dẫn này sẽ giúp bạn chọn xong những thiết lập quan trọng để có trải nghiệm đầu tiên thật tốt!</value>
   </data>
   <data name="welcome_title" xml:space="preserve">
     <value>Chào mừng</value>
-  </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Chào mừng đến với hướng dẫn thiết lập lần đầu!
-
-osu! là game có tính tuỳ chỉnh cao, nên việc vào phần cài đặt bây giờ có thể khiến bạn choáng ngợp. Hướng dẫn này sẽ giúp bạn chọn những thiết lập quan trọng để có trải nghiệm ban đầu tốt nhất!</value>
-  </data>
-  <data name="ui_scale_description" xml:space="preserve">
-    <value>Kích thước giao diện osu! có thể đặt theo cách bạn muốn.</value>
-  </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Hành vi</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Một số thiết lập mặc định mới cho các hành vi của trò chơi đã được áp dụng, nhằm cải thiện trải nghiệm chơi và giúp game dễ tiếp cận hơn
-
-Chúng tôi khuyến nghị bạn thử những thiết lập mặc định mới, nhưng nếu bạn muốn có trải nghiệm gần với phiên bản cổ điển của osu! hơn, bạn cũng có thể chọn các thiết lập dưới đây.</value>
-  </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Thiết lập mặc định mới</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Thiết lập mặc định cổ điển</value>
   </data>
 </root>

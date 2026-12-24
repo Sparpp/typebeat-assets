@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,46 +7,60 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="get_started" xml:space="preserve">
-    <value>Давайце пачнем</value>
-  </data>
   <data name="click_to_resume_first_run_setup_at_any_point" xml:space="preserve">
-    <value>Націсніце сюды, каб працягнуць першапачатковую наладу</value>
+    <value>Націсні, каб працягнуць першапачатковую наладу ў любы момант</value>
+  </data>
+  <data name="demucs_description" xml:space="preserve">
+    <value>У рэдактары можна перайсці ў Выгляд -&gt; Хвалевая форма вакалу, каб пераключаць хвалевую форму паміж поўным гукам і гукам толькі са спевам. Для вылучэння трэка трэба ўсталяваць лакальна мадэль Demucs</value>
+  </data>
+  <data name="first_run_setup_description" xml:space="preserve">
+    <value>Наладзь type!beat пад сябе</value>
   </data>
   <data name="first_run_setup_title" xml:space="preserve">
     <value>Першапачатковая налада</value>
   </data>
-  <data name="first_run_setup_description" xml:space="preserve">
-    <value>Наладзьце osu! пад сябе</value>
+  <data name="gameplay_preset" xml:space="preserve">
+    <value>Шаблон геймплэя</value>
   </data>
-  <data name="welcome_title" xml:space="preserve">
-    <value>Сардэчна запрашаем</value>
+  <data name="gameplay_preset_description" xml:space="preserve">
+    <value>Абяры, як выглядае твой геймплэй. Усё можна змяніць пазней у Налады &gt; Геймплэй.</value>
   </data>
-  <data name="welcome_description" xml:space="preserve">
-    <value>Сардэчна запрашаем у інструктаж першага запуску!
+  <data name="get_started" xml:space="preserve">
+    <value>Пачаць</value>
+  </data>
+  <data name="install_demucs" xml:space="preserve">
+    <value>Усталяваць Demucs</value>
+  </data>
+  <data name="install_local_aligner" xml:space="preserve">
+    <value>Усталяваць лакальны аўтавыраўнівальнік</value>
+  </data>
+  <data name="local_aligner" xml:space="preserve">
+    <value>Аўтавыраўніванне</value>
+  </data>
+  <data name="local_aligner_description" xml:space="preserve">
+    <value>Пры стварэнні мапы type!beat можа выкарыстоўваць ML-выраўнівальнік, каб прывязаць тэкст песні да гуку.
 
-osu! вельмі наладжваемая гульня, і знаёмства з наладамі часам можа быць ашаламляльным. Гэты інструктаж дапаможа зрабіць папраўны выбар, каб забяспечыць выдатны першы вопыт!</value>
+Выраўнівальнік працуе на тваім камп'ютары, яго загрузка займае каля 4-5 ГБ, і яго варта ўсталяваць, калі ў цябе добрая відэакарта або хуткі працэсар.
+
+Выраўнівальнік можна ўсталяваць і пазней у наладах.</value>
+  </data>
+  <data name="recommended_maps" xml:space="preserve">
+    <value>Рэкамендаваныя мапы</value>
   </data>
   <data name="ui_scale_description" xml:space="preserve">
-    <value>Памер osu! інтэрфэйса можа быць адрэдагаваны як вам падабаецца.</value>
+    <value>Памер інтэрфейсу type!beat можна наладзіць пад сябе</value>
   </data>
-  <data name="behaviour" xml:space="preserve">
-    <value>Паводзіны</value>
-  </data>
-  <data name="behaviour_description" xml:space="preserve">
-    <value>Былі рэалізаваны некаторыя новыя налады па змаўчанні для паводзін у гульні, з мэтай паляпшэння гульнявога вопыту і зрабення яго больш даступным для ўсіх.
+  <data name="welcome_description" xml:space="preserve">
+    <value>Вітаем у кіраўніцтве першапачатковай налады!
 
-Мы рэкамендуем вам паспрабаваць новыя налады па змаўчанні, але калі вы хочаце, каб усё было больш падобна на класічныя версіі osu!, вы можаце лёгка ўжыць некаторыя налады па змаўчанні ніжэй.</value>
+type!beat вельмі наладжвальная гульня, і адразу ўзяцца за налады бывае складана. Гэтае кіраўніцтва дапаможа вырашыць важныя пытанні, каб першы досвед быў выдатным!</value>
   </data>
-  <data name="new_defaults" xml:space="preserve">
-    <value>Новыя стандартныя наладкі</value>
-  </data>
-  <data name="classic_defaults" xml:space="preserve">
-    <value>Класічныя налады</value>
+  <data name="welcome_title" xml:space="preserve">
+    <value>Вітаем</value>
   </data>
 </root>

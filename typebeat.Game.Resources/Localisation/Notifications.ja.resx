@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,84 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>アカウントの変更によりログアウトしました。もう一度ログインしてください</value>
+  </data>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>ダイアログが表示されたため、操作が中断されました</value>
+  </data>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>別のデバイスでログインしたため、このデバイスからログアウトしました</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>オンラインサービスへの接続が中断されました。type!beatは機能が制限された状態で動作します</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beatで音声を正しく再生できないようです。
+
+オーディオデバイスを正常に動作する設定に変更してみてください。</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>バッテリー残量が少なくなっています! ゲームプレイ中の中断を防ぐため、充電してください</value>
+  </data>
+  <data name="clear_all" xml:space="preserve">
+    <value>すべてクリア</value>
+  </data>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>コレクションのインポートを準備中...</value>
+  </data>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>コレクションを{0}個インポートしました</value>
+  </data>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>コレクションを{1}個中{0}個インポートしました</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>{0}をダウンロード中</value>
+  </data>
+  <data name="downloading_beatmap_for_replay" xml:space="preserve">
+    <value>このリプレイに必要なビートマップをダウンロード中...</value>
+  </data>
+  <data name="downloading_update" xml:space="preserve">
+    <value>アップデートをダウンロード中...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>{0}としてtype!beatを実行してもパフォーマンスは向上せず、連携機能が壊れる恐れがあり、セキュリティ上のリスクもあります。通常のユーザーとして実行してください</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>タブレットの警告が発生しました。タブレットが正常に動作しない可能性があります。対応タブレットの一覧はここをクリックしてください</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>このエラーは開発チームに自動的に報告されました</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>{0}をエクスポートしました! クリックして表示</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>{0}をエクスポート中...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>オフライン: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>オンライン: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>ゲームの音量が小さすぎて聞こえません! ここをクリックして元に戻します</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>お待ちしてました</value>
+  </data>
   <data name="header_title" xml:space="preserve">
     <value>通知</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>お待ちしております</value>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0}がマルチプレイヤーマッチ「{1}」に招待しました! クリックして参加</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>ログをエクスポートしました! クリックして表示</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>ログをエクスポート中...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>macOSでは、/Applicationsまたは{0}/Applications以外にtype!beatをインストールすると、アップデートに問題が生じる場合があります。いずれかの場所にゲームを移動してください</value>
+  </data>
+  <data name="mention" xml:space="preserve">
+    <value>メンション</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{1}の{0}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>このリプレイ用のビートマップのローカルコピーが想定と異なるようです。更新または再ダウンロードが必要な場合があります</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>このリプレイのビートマップがありません</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>マルチプレイヤーサーバーはまもなく戻ります...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>マルチプレイヤーサーバーは{0}後に再起動します</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>現在のルールセットには使用できるオートプレイModがありません!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>コレクションを読み込み中...</value>
   </data>
   <data name="running_tasks" xml:space="preserve">
     <value>実行中のタスク</value>
   </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>すべて消去</value>
-  </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>バッテリー残量が低くなっています！ゲームプレイ中の中断を防ぐためにデバイスを充電してください。</value>
-  </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>ゲーム音量が低すぎて何も聞こえません！ここをクリックして復元してください。</value>
-  </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>現在のルールセットにオートプレイmodはありません！</value>
-  </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>osu!はオーディオを正しく再生できないようです。
-
-お使いのオーディオデバイスを動作中の設定に変更してみてください。</value>
-  </data>
   <data name="score_overlay_disabled" xml:space="preserve">
-    <value>スコアオーバーレイは現在無効になっています。 {0} を押して切り替えることができます。</value>
+    <value>スコアオーバーレイは現在無効です。{0}を押すと切り替えられます</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>URL {0} はサポートされていないか危険なプロトコルを持つため、開けません。</value>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>スクリーンショットを保存しました! クリックして表示。
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>スクリーンショットのアップロードが速すぎます!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>スクリーンショットをアップロードできませんでした</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>スクリーンショットをアップロードしました! リンクをクリップボードにコピーしました</value>
   </data>
   <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>それ以降のメッセージはログに記録されました。ログファイルを表示するにはクリックします。</value>
+    <value>以降のメッセージはログに記録されました。クリックしてログファイルを表示</value>
   </data>
   <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>タブレットのサポートは次のエラーが原因で無効になります: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>タブレットの警告が発生しました。お使いのタブレットは正しく機能しない可能性があります。サポートされているすべてのタブレットのリストを表示するには、ここをクリックしてください。</value>
+    <value>エラーのためタブレット対応を無効にします:「{0}」</value>
   </data>
   <data name="unsupported_link_type" xml:space="preserve">
-    <value>このリンクタイプはまだサポートされていません!</value>
+    <value>このリンクの種類にはまだ対応していません!</value>
   </data>
-  <data name="private_message_received" xml:space="preserve">
-    <value>'{0}' からプライベートメッセージを受信しました。クリックして読んでください!</value>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0}は未対応または危険なプロトコルのため、開きません</value>
   </data>
-  <data name="your_name_was_mentioned" xml:space="preserve">
-    <value>'{0}' からあなたがチャットでメンションされました。クリックして理由を確認してください!</value>
+  <data name="update_available" xml:space="preserve">
+    <value>type!beatの新しいリリースが見つかりました ({0} → {1})</value>
   </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} があなたをマルチプレイヤーマッチ「{1}」に招待しました! クリックして参加します。</value>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>ここをクリックして新バージョンをダウンロードします。既存のインストールに上書きしてインストールできます</value>
   </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>このリプレイのビートマップがありません。</value>
-  </data>
-  <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>リプレイのために未所持のビートマップをダウンロードしています...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>このリプレイのビートマップのローカルコピーが通常とは異なっているようです。更新するか、再ダウンロードする必要があるかもしれません。</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>現在、osu! {0}を実行しています。
-クリックして新着情報を確認してください!</value>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>パッケージマネージャー / 提供元でtype!beatを最新にしてください!</value>
   </data>
   <data name="update_ready_to_install" xml:space="preserve">
-    <value>アップデートをインストールする準備ができました。クリックして再起動します!</value>
+    <value>アップデートの準備ができました。クリックして再起動!</value>
   </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>このゲームのビルドは公式のものではありません。スコアは送信されず、オンラインシステムは意図した通りに動作しない可能性があります。</value>
-  </data>
-  <data name="downloading_update" xml:space="preserve">
-    <value>アップデートをダウンロードしています...</value>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>スクリーンショットをアップロード中...</value>
   </data>
 </root>

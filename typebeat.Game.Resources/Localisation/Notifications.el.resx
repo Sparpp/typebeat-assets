@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,82 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Αποσυνδέθηκες λόγω αλλαγής στον λογαριασμό σου. Συνδέσου ξανά</value>
+  </data>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Μια ενέργεια διακόπηκε λόγω εμφάνισης διαλόγου</value>
+  </data>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Αποσυνδέθηκες από αυτή τη συσκευή λόγω σύνδεσης στον λογαριασμό σου από άλλη συσκευή</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Η σύνδεση με τις διαδικτυακές υπηρεσίες διακόπηκε. Το type!beat θα λειτουργεί με περιορισμένη λειτουργικότητα</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>Το type!beat δεν φαίνεται να μπορεί να αναπαράγει σωστά τον ήχο.
+
+Δοκίμασε να αλλάξεις συσκευή ήχου σε μία που λειτουργεί.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Η μπαταρία σου είναι χαμηλή! Φόρτισε τη συσκευή για να αποφύγεις διακοπές κατά το gameplay</value>
+  </data>
+  <data name="clear_all" xml:space="preserve">
+    <value>Εκκαθάριση όλων</value>
+  </data>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Έναρξη εισαγωγής συλλογών...</value>
+  </data>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Εισήχθησαν {0} συλλογές</value>
+  </data>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Εισήχθησαν {0} από {1} συλλογές</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Λήψη {0}</value>
+  </data>
+  <data name="downloading_beatmap_for_replay" xml:space="preserve">
+    <value>Λήψη του beatmap που λείπει για αυτή την επανάληψη...</value>
+  </data>
+  <data name="downloading_update" xml:space="preserve">
+    <value>Λήψη ενημέρωσης...</value>
+  </data>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Η εκτέλεση του type!beat ως {0} δεν βελτιώνει την απόδοση, μπορεί να χαλάσει ενσωματώσεις και αποτελεί κίνδυνο ασφαλείας. Εκτέλεσε το παιχνίδι ως κανονικός χρήστης</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Εντοπίστηκε προειδοποίηση tablet, το tablet σου μπορεί να μη λειτουργεί σωστά. Κάνε κλικ εδώ για λίστα με όλα τα υποστηριζόμενα tablet</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Αυτό το σφάλμα αναφέρθηκε αυτόματα στην ομάδα ανάπτυξης</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Έγινε εξαγωγή του {0}! Κάνε κλικ για προβολή</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Εξαγωγή {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Εκτός σύνδεσης: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>Σε σύνδεση: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Η ένταση του παιχνιδιού είναι πολύ χαμηλή για να ακούσεις κάτι! Κάνε κλικ εδώ για επαναφορά</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>σε περιμένουν</value>
+  </data>
   <data name="header_title" xml:space="preserve">
     <value>ειδοποιήσεις</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>περιμένουν για 'σένα</value>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} σε προσκάλεσε στον αγώνα πολλών παικτών "{1}"! Κάνε κλικ για συμμετοχή</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Τρέχουσες Εργασίες</value>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Έγινε εξαγωγή αρχείων καταγραφής! Κάνε κλικ για προβολή</value>
   </data>
-  <data name="clear_all" xml:space="preserve">
-    <value>Εκκαθάριση Όλων</value>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Εξαγωγή αρχείων καταγραφής...</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>Το επίπεδο της μπαταρίας σου είναι χαμηλό! Φόρτισε τη συσκευή σου για να αποτραπούν διακοπές κατά τη διάρκεια του παιχνιδιού.</value>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>Στο macOS, η εγκατάσταση του type!beat σε κατάλογο εκτός του /Applications ή του {0}/Applications μπορεί να προκαλέσει προβλήματα στην ενημέρωση του παιχνιδιού. Μετακίνησε την εγκατάσταση σε μία από αυτές τις τοποθεσίες</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Η ένταση του παιχνιδιού είναι πολύ χαμηλή για να ακούσεις οτιδήποτε! Κάνε κλικ εδώ για να την επαναφέρεις.</value>
+  <data name="mention" xml:space="preserve">
+    <value>Αναφορά</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} στο {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Το τοπικό αντίγραφο του beatmap για αυτή την επανάληψη φαίνεται διαφορετικό από το αναμενόμενο. Ίσως χρειαστεί να το ενημερώσεις ή να το κατεβάσεις ξανά</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>Δεν έχεις το beatmap για αυτή την επανάληψη</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Ο διακομιστής πολλών παικτών επανέρχεται άμεσα...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Ο διακομιστής πολλών παικτών επανεκκινείται σε {0}</value>
   </data>
   <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Το τρέχον σύνολο κανόνων δεν έχει διαθέσιμη λειτουργία αυτόματης τοποθέτησης!</value>
+    <value>Το τρέχον ruleset δεν έχει διαθέσιμο mod autoplay!</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>Το osu! φαίνεται ότι δε μπορεί να αναπαράγει ήχο σωστά.\n\nΠαρακαλώ προσπάθησε να αλλάξεις τη συσκευή ήχου σου σε μια λειτουργική ρύθμιση.</value>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Ανάγνωση συλλογών...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Εργασίες σε εκτέλεση</value>
   </data>
   <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Η επικάλυψη της βαθμολογίας είναι απενεργοποιημένη. Μπορείτε να το εναλλάξετε πατώντας {0}.</value>
+    <value>Η επικάλυψη σκορ είναι προς το παρόν απενεργοποιημένη. Μπορείς να την εναλλάξεις πατώντας {0}</value>
   </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>Το URL {0} έχει ένα μη υποστηριζόμενο ή επικίνδυνο πρωτόκολλο και δεν θα ανοίξει.</value>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Το στιγμιότυπο οθόνης αποθηκεύτηκε! Κάνε κλικ για προβολή.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Ανεβάζεις στιγμιότυπα οθόνης πολύ γρήγορα!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Αποτυχία ανεβάσματος στιγμιότυπου οθόνης</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Το στιγμιότυπο οθόνης ανέβηκε! Ο σύνδεσμος αντιγράφηκε στο πρόχειρο</value>
   </data>
   <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Τα επόμενα μηνύματα έχουν καταγραφεί. Κάντε κλικ για να δείτε τα αρχεία καταγραφής.</value>
+    <value>Επόμενα μηνύματα καταγράφηκαν. Κάνε κλικ για προβολή των αρχείων καταγραφής</value>
   </data>
   <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Απενεργοποίηση υποστήριξης γραφίδας λόγω σφάλματος: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Ενδέχεται να μην λειτουργεί σωστά το tablet σας. Κάντε κλικ εδώ για μια λίστα με όλα τα υποστηριζόμενα δισκία.</value>
+    <value>Απενεργοποίηση υποστήριξης tablet λόγω σφάλματος: "{0}"</value>
   </data>
   <data name="unsupported_link_type" xml:space="preserve">
     <value>Αυτός ο τύπος συνδέσμου δεν υποστηρίζεται ακόμα!</value>
   </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} σε προσκάλεσε/σαν στον αγώνα πολλαπλών παιχτών ''{1}''! Κάνε κλικ για να συμμετάσχεις </value>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>Το URL {0} έχει μη υποστηριζόμενο ή επικίνδυνο πρωτόκολλο και δεν θα ανοιχτεί</value>
   </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>Δεν έχεις το beatmap για αυτήν την επανάληψη.</value>
+  <data name="update_available" xml:space="preserve">
+    <value>Βρέθηκε νεότερη έκδοση του type!beat ({0} → {1})</value>
   </data>
-  <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Λήψη χαμένου beatmap για αυτήν την επανάληψη...</value>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Κάνε κλικ εδώ για λήψη της νέας έκδοσης, που μπορεί να εγκατασταθεί πάνω από την υπάρχουσα εγκατάσταση</value>
   </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Το τοπικό σου αντίγραφο του beatmap για αυτήν την επανάληψη φαίνεται να είναι διαφορετικό από το αναμενόμενο. Ίσως, να χρειαστεί να το κάνεις ενημέρωση ή να το ξανακατεβάσεις.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Τώρα τρέχει το osu! {0}
-Κάνε κλικ για να δεις τα νέα!</value>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Έλεγξε με τον διαχειριστή πακέτων / πάροχό σου για ενημέρωση του type!beat!</value>
   </data>
   <data name="update_ready_to_install" xml:space="preserve">
-    <value>Ενημέρωση έτοιμη για εγκατάσταση. Κάνε κλικ για επανεκκίνηση!</value>
+    <value>Η ενημέρωση είναι έτοιμη για εγκατάσταση. Κάνε κλικ για επανεκκίνηση!</value>
   </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Αυτή δεν είναι μια επίσημη κατασκευή του παιχνιδιού. Βαθμοί δεν θα υποβληθούν και άλλα online συστήματα μπορεί να μην λειτουργούν όπως προβλέπεται.</value>
-  </data>
-  <data name="downloading_update" xml:space="preserve">
-    <value>Λήψη ενημέρωσης</value>
-  </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Αυτό το δωμάτιο πολλαπλών παικτών τελείωσε. Κάνε κλικ για να δεις τα αποτελέσματα του δωματίου.</value>
-  </data>
-  <data name="mention" xml:space="preserve">
-    <value>Αναφορά (όχι report)</value>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Ανέβασμα στιγμιότυπου οθόνης...</value>
   </data>
 </root>

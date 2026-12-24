@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} tillagd</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>VersionHistory.AlreadyTheSame (int version)	Kartan är redan likadan som i v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>VersionHistory.Audio	ljud</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>VersionHistory.AudioChanged (int version)	Ljudet i v{0} är inte det som kartan har nu, så timingen kanske inte stämmer</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>VersionHistory.Background	bakgrund</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>VersionHistory.ChangeCount (int count)	{0} ändringar</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 ändring</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>VersionHistory.Compare	Jämför</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>tillagd</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>VersionHistory.DifficultyMissing (int version)	v{0} saknar den här svårighetsgraden</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>borttagen</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>VersionHistory.ExternalEditLostOnlineIds	Ändringarna är gjorda, men kartans online-ID:n kunde inte behållas. Gå tillbaka till den versionen igen och gör om ändringarna innan inskickning.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>VersionHistory.FirstUpload	första uppladdningen</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>VersionHistory.Font	typsnitt</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>VersionHistory.GoBackDescription (int version)	Den här svårighetsgraden: lägger kartan från v{0} i redigeraren, som en ändring som kan ångras. Låtinformation och filer påverkas inte.
+Hela setet: ersätter din lokala kopia med v{0}.
+Inget ändras online förrän du skickar in.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>VersionHistory.GoBackFailed (int version)	v{0} kunde inte läsas in, inget ändrades</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>VersionHistory.GoBackRefused	Kartan kan inte gå tillbaka just nu, inget ändrades</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>VersionHistory.GoBackTo (int version)	Gå tillbaka till v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>VersionHistory.LoadFailed	Versionshistoriken kunde inte läsas in</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>VersionHistory.LookingForDifficulty (int version)	Letar efter den här svårighetsgraden i v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>VersionHistory.MenuItem	Versionshistorik...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>VersionHistory.NoChanges	Inga ändringar i kartan</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>VersionHistory.NoUploader	type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>VersionHistory.NothingEarlier	Det finns ingen tidigare version att jämföra med</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>VersionHistory.OnlineIdsNotKept (int version)	Gick tillbaka till v{0}, men dess online-ID:n kunde inte behållas. Gå tillbaka dit igen innan inskickning.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>VersionHistory.Other	övrigt</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} borttagen</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>VersionHistory.ReplacesLocalCopy (int version)	Detta ersätter din lokala kopia med v{0}. Ändringar som aldrig skickats in går förlorade. Inget ändras online förrän du skickar in.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>VersionHistory.ThisDifficulty	Den här svårighetsgraden</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>VersionHistory.ThisDifficultyAnyway	Den här svårighetsgraden ändå</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>VersionHistory.Title	Versionshistorik</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>VersionHistory.Unavailable	Ingen versionshistorik finns för den här kartan</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>VersionHistory.Video	video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>VersionHistory.Vocals	sång</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>VersionHistory.WholeSet	Hela setet</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>VersionHistory.You	Du</value>
+  </data>
+</root>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added" xml:space="preserve">
+    <value>{0} adăugată</value>
+  </data>
+  <data name="already_the_same" xml:space="preserve">
+    <value>Harta e deja la fel ca în v{0}</value>
+  </data>
+  <data name="audio" xml:space="preserve">
+    <value>audio</value>
+  </data>
+  <data name="audio_changed" xml:space="preserve">
+    <value>Audio-ul din v{0} nu este cel pe care îl are acum această hartă, deci sincronizarea ar putea să nu se potrivească</value>
+  </data>
+  <data name="background" xml:space="preserve">
+    <value>fundal</value>
+  </data>
+  <data name="change_count" xml:space="preserve">
+    <value>{0} modificări</value>
+  </data>
+  <data name="change_count_one" xml:space="preserve">
+    <value>1 modificare</value>
+  </data>
+  <data name="compare" xml:space="preserve">
+    <value>Compară</value>
+  </data>
+  <data name="difficulty_added" xml:space="preserve">
+    <value>adăugată</value>
+  </data>
+  <data name="difficulty_missing" xml:space="preserve">
+    <value>v{0} nu are această dificultate</value>
+  </data>
+  <data name="difficulty_removed" xml:space="preserve">
+    <value>eliminată</value>
+  </data>
+  <data name="external_edit_lost_online_ids" xml:space="preserve">
+    <value>Modificările tale au fost aplicate, dar ID-urile online ale hărții nu au putut fi păstrate. Înainte de trimitere, revino din nou la acea versiune și refă modificările.</value>
+  </data>
+  <data name="first_upload" xml:space="preserve">
+    <value>prima încărcare</value>
+  </data>
+  <data name="font" xml:space="preserve">
+    <value>font</value>
+  </data>
+  <data name="go_back_description" xml:space="preserve">
+    <value>Această dificultate: pune harta din v{0} în editor, ca o singură modificare pe care o poți anula. Detaliile melodiei și fișierele rămân neschimbate.
+Setul întreg: înlocuiește copia ta locală cu v{0}.
+Nimic nu se schimbă online până nu trimiți.</value>
+  </data>
+  <data name="go_back_failed" xml:space="preserve">
+    <value>Nu s-a putut încărca v{0}, deci nu s-a schimbat nimic</value>
+  </data>
+  <data name="go_back_refused" xml:space="preserve">
+    <value>Această hartă nu poate reveni acum, deci nu s-a schimbat nimic</value>
+  </data>
+  <data name="go_back_to" xml:space="preserve">
+    <value>Revino la v{0}</value>
+  </data>
+  <data name="load_failed" xml:space="preserve">
+    <value>Nu s-a putut încărca istoricul versiunilor</value>
+  </data>
+  <data name="looking_for_difficulty" xml:space="preserve">
+    <value>Se caută această dificultate în v{0}...</value>
+  </data>
+  <data name="menu_item" xml:space="preserve">
+    <value>Istoricul versiunilor...</value>
+  </data>
+  <data name="no_changes" xml:space="preserve">
+    <value>Nicio modificare la hartă</value>
+  </data>
+  <data name="no_uploader" xml:space="preserve">
+    <value>type!beat</value>
+  </data>
+  <data name="nothing_earlier" xml:space="preserve">
+    <value>Nu există o versiune anterioară cu care să compari</value>
+  </data>
+  <data name="online_ids_not_kept" xml:space="preserve">
+    <value>Ai revenit la v{0}, dar ID-urile ei online nu au putut fi păstrate. Revino la ea din nou înainte de trimitere.</value>
+  </data>
+  <data name="other" xml:space="preserve">
+    <value>altele</value>
+  </data>
+  <data name="removed" xml:space="preserve">
+    <value>{0} eliminată</value>
+  </data>
+  <data name="replaces_local_copy" xml:space="preserve">
+    <value>Aceasta înlocuiește copia ta locală cu v{0}. Modificările netrimise vor fi pierdute. Nimic nu se schimbă online până nu trimiți.</value>
+  </data>
+  <data name="this_difficulty" xml:space="preserve">
+    <value>Această dificultate</value>
+  </data>
+  <data name="this_difficulty_anyway" xml:space="preserve">
+    <value>Această dificultate, oricum</value>
+  </data>
+  <data name="title" xml:space="preserve">
+    <value>Istoricul versiunilor</value>
+  </data>
+  <data name="unavailable" xml:space="preserve">
+    <value>Nu există istoric de versiuni pentru această hartă</value>
+  </data>
+  <data name="video" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="vocals" xml:space="preserve">
+    <value>voce</value>
+  </data>
+  <data name="whole_set" xml:space="preserve">
+    <value>Setul întreg</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+</root>

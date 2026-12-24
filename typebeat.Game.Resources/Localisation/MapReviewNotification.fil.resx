@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="added_flags" xml:space="preserve">
+    <value>Nagdagdag ng {2} flag ang {0} sa review ng {1}</value>
+  </data>
+  <data name="added_flags_before_notifications" xml:space="preserve">
+    <value>Nagdagdag ng {2} flag ang {0} sa review ng {1} (bago pa ang mga abiso)</value>
+  </data>
+  <data name="added_flags_before_notifications_one" xml:space="preserve">
+    <value>Nagdagdag ng 1 flag ang {0} sa review ng {1} (bago pa ang mga abiso)</value>
+  </data>
+  <data name="added_flags_one" xml:space="preserve">
+    <value>Nagdagdag ng 1 flag ang {0} sa review ng {1}</value>
+  </data>
+  <data name="answered" xml:space="preserve">
+    <value>Sinagot ng {0} ang review mo ng {1} ({2})</value>
+  </data>
+  <data name="answered_before_notifications" xml:space="preserve">
+    <value>Sinagot ng {0} ang review mo ng {1} ({2}, bago pa ang mga abiso)</value>
+  </data>
+  <data name="answered_reviews" xml:space="preserve">
+    <value>Sinagot ng mga mapper ang {0} sa mga review mo</value>
+  </data>
+  <data name="answered_reviews_before_notifications" xml:space="preserve">
+    <value>Sinagot ng mga mapper ang {0} sa mga review mo (bago pa ang mga abiso)</value>
+  </data>
+  <data name="fixed_count" xml:space="preserve">
+    <value>{0} naayos</value>
+  </data>
+  <data name="new_reviews" xml:space="preserve">
+    <value>{0} bagong review sa mga mapa mo</value>
+  </data>
+  <data name="reopened_count" xml:space="preserve">
+    <value>{0} muling binuksan</value>
+  </data>
+  <data name="reviewed" xml:space="preserve">
+    <value>Nag-review ang {0} ng {1} ({2} flag)</value>
+  </data>
+  <data name="reviewed_before_notifications" xml:space="preserve">
+    <value>Nag-review ang {0} ng {1} ({2} flag, bago pa ang mga abiso)</value>
+  </data>
+  <data name="reviewed_before_notifications_one" xml:space="preserve">
+    <value>Nag-review ang {0} ng {1} (1 flag, bago pa ang mga abiso)</value>
+  </data>
+  <data name="reviewed_one" xml:space="preserve">
+    <value>Nag-review ang {0} ng {1} (1 flag)</value>
+  </data>
+  <data name="reviews_before_notifications" xml:space="preserve">
+    <value>{0} review sa mga mapa mo</value>
+  </data>
+  <data name="reviews_with_new_flags" xml:space="preserve">
+    <value>{0} review sa mga mapa mo ang may bagong flag</value>
+  </data>
+  <data name="wont_fix_count" xml:space="preserve">
+    <value>{0} hindi aayusin</value>
+  </data>
+</root>

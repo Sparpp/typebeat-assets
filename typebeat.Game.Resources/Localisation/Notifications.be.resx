@@ -1,51 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -53,84 +7,162 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="header_title" xml:space="preserve">
-    <value>апавяшчэнні</value>
+  <data name="account_change_disconnect" xml:space="preserve">
+    <value>Цябе выйшлі з сістэмы з-за змены ва ўліковым запісе. Увайдзі зноў</value>
   </data>
-  <data name="header_description" xml:space="preserve">
-    <value>чакаюць цябе</value>
+  <data name="action_interrupted_by_dialog" xml:space="preserve">
+    <value>Дзеянне перапынена з-за паказанага дыялога</value>
   </data>
-  <data name="running_tasks" xml:space="preserve">
-    <value>Бягучыя задачы</value>
+  <data name="another_device_disconnect" xml:space="preserve">
+    <value>Цябе выйшлі з сістэмы на гэтай прыладзе, бо ўвайшлі ва ўліковы запіс на іншай</value>
+  </data>
+  <data name="api_connection_interrupted" xml:space="preserve">
+    <value>Злучэнне з анлайн-сэрвісамі перапынена. type!beat будзе працаваць з абмежаванымі функцыямі</value>
+  </data>
+  <data name="audio_playback_issue" xml:space="preserve">
+    <value>type!beat, здаецца, не можа правільна прайграваць гук.
+
+Паспрабуй абраць працоўную аўдыёпрыладу.</value>
+  </data>
+  <data name="battery_low" xml:space="preserve">
+    <value>Нізкі зарад акумулятара! Зарадзі прыладу, каб не было перапынкаў у гульні</value>
   </data>
   <data name="clear_all" xml:space="preserve">
     <value>Ачысціць усё</value>
   </data>
-  <data name="battery_low" xml:space="preserve">
-    <value>У вас нізкі ўзровень зарада батарэі! Зарадзіце ваша прылада, каб прадухіліць перапынення падчас гульнявога працэсу.</value>
+  <data name="collections_import_initialising" xml:space="preserve">
+    <value>Ініцыялізацыя імпарту калекцый...</value>
   </data>
-  <data name="game_volume_too_low" xml:space="preserve">
-    <value>Гучнасць вашай гульні занадта малая, каб нешта чуць! Націсніце тут, каб аднавіць яго.</value>
+  <data name="collections_import_progress" xml:space="preserve">
+    <value>Імпартавана калекцый: {0}</value>
   </data>
-  <data name="no_autoplay_mod" xml:space="preserve">
-    <value>Мод autoplay недаступны для бягучага рэжыму гульні!</value>
+  <data name="collections_import_progress_total" xml:space="preserve">
+    <value>Імпартавана калекцый: {0} з {1}</value>
   </data>
-  <data name="audio_playback_issue" xml:space="preserve">
-    <value>Здаецца, osu! не можа правільна прайграваць аўдыя.
-
-Спрабуйце абраць другую прыладу вываду.</value>
-  </data>
-  <data name="score_overlay_disabled" xml:space="preserve">
-    <value>Ігравой інтэрфейс зараз адключаны. Вы можаце яго ўключыць, націснуў {0}.</value>
-  </data>
-  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
-    <value>Спасылка з пратаколам {0} не падтрымліваецца але небяспечна і таму не будзе адкрыта.</value>
-  </data>
-  <data name="subsequent_messages_logged" xml:space="preserve">
-    <value>Наступныя паведамленні былі запісаны. Націсніце, каб праглядзець файлы журналаў.</value>
-  </data>
-  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
-    <value>Падтрымка планшэту адключана з памылкай: "{0}"</value>
-  </data>
-  <data name="encountered_tablet_warning" xml:space="preserve">
-    <value>Узнікла папярэджанне планшэту, ён можа працаваць няправільна. Націсніце, каб прагледзіць спіс падтрымліваемых планшэтаў.</value>
-  </data>
-  <data name="unsupported_link_type" xml:space="preserve">
-    <value>Гэты тып спасылкі яшчэ не падтрымліваецца!</value>
-  </data>
-  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
-    <value>{0} запрасіў вас у шматкарыстальніцкую гульню "{1}"! Націсніце, каб далучыцца.</value>
-  </data>
-  <data name="missing_beatmap_for_replay" xml:space="preserve">
-    <value>У вас няма бітмапа для гэтага паўтору.</value>
+  <data name="downloading" xml:space="preserve">
+    <value>Спампоўка {0}</value>
   </data>
   <data name="downloading_beatmap_for_replay" xml:space="preserve">
-    <value>Спампоўваецца адсутная бітмапа для гэтага паўтору...</value>
-  </data>
-  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
-    <value>Здаецца, ваша лакальная копія бітмапы для гэтага паўтору адрозніваецца ад чаканай. Магчыма, вам спатрэбіцца абнавіць або загрузіць яго паўторна.</value>
-  </data>
-  <data name="game_version_after_update" xml:space="preserve">
-    <value>Цяпер вы выкарыстоўваеце osu! {0}.
-Націсніце, каб убачыць, што новага!</value>
-  </data>
-  <data name="update_ready_to_install" xml:space="preserve">
-    <value>Абнаўленне гатова да ўсталёўкі. Націсніце, каб перазапусціць!</value>
-  </data>
-  <data name="not_official_build" xml:space="preserve">
-    <value>Гэта не афіцыйная зборка гульні. Вынікі не будуць выгружаны, і іншыя анлайн-сістэмы могуць не працаваць належным чынам.</value>
+    <value>Спампоўка адсутнага бітмапа для гэтага паўтору...</value>
   </data>
   <data name="downloading_update" xml:space="preserve">
     <value>Спампоўка абнаўлення...</value>
   </data>
-  <data name="multiplayer_room_ended" xml:space="preserve">
-    <value>Гульні ў гэтым пакоі мультыплэера завершаны. Націсніце сюды, каб паглядзець вынікі.</value>
+  <data name="elevated_privileges" xml:space="preserve">
+    <value>Запуск type!beat ад імя {0} не павышае прадукцыйнасць, можа парушыць інтэграцыі і небяспечны. Запускай гульню як звычайны карыстальнік</value>
+  </data>
+  <data name="encountered_tablet_warning" xml:space="preserve">
+    <value>Папярэджанне пра планшэт: ён можа працаваць няправільна. Націсні тут, каб убачыць спіс падтрымоўваных планшэтаў</value>
+  </data>
+  <data name="error_automatically_reported" xml:space="preserve">
+    <value>Пра гэту памылку аўтаматычна паведамлена распрацоўшчыкам</value>
+  </data>
+  <data name="file_export_finished" xml:space="preserve">
+    <value>Экспартавана: {0}! Націсні, каб паглядзець</value>
+  </data>
+  <data name="file_export_ongoing" xml:space="preserve">
+    <value>Экспарт {0}...</value>
+  </data>
+  <data name="friend_offline" xml:space="preserve">
+    <value>Не ў сетцы: {0}</value>
+  </data>
+  <data name="friend_online" xml:space="preserve">
+    <value>У сетцы: {0}</value>
+  </data>
+  <data name="game_volume_too_low" xml:space="preserve">
+    <value>Гучнасць гульні занадта нізкая, нічога не чутно! Націсні тут, каб вярнуць яе</value>
+  </data>
+  <data name="header_description" xml:space="preserve">
+    <value>чакаем цябе</value>
+  </data>
+  <data name="header_title" xml:space="preserve">
+    <value>апавяшчэнні</value>
+  </data>
+  <data name="invited_you_to_the_multiplayer" xml:space="preserve">
+    <value>{0} запрашае цябе ў мультыплэернае спаборніцтва «{1}»! Націсні, каб далучыцца</value>
+  </data>
+  <data name="logs_export_finished" xml:space="preserve">
+    <value>Журналы экспартаваны! Націсні, каб паглядзець</value>
+  </data>
+  <data name="logs_export_ongoing" xml:space="preserve">
+    <value>Экспарт журналаў...</value>
+  </data>
+  <data name="macos_app_location" xml:space="preserve">
+    <value>У macOS усталёўка type!beat не ў /Applications або {0}/Applications можа перашкодзіць абнаўленню. Перанясі гульню ў адно з гэтых месцаў</value>
   </data>
   <data name="mention" xml:space="preserve">
-    <value>Упамянуць</value>
+    <value>Згадванне</value>
+  </data>
+  <data name="mention_details" xml:space="preserve">
+    <value>{0} у {1}</value>
+  </data>
+  <data name="mismatching_beatmap_for_replay" xml:space="preserve">
+    <value>Лакальная копія бітмапа для гэтага паўтору, здаецца, адрозніваецца ад чаканай. Магчыма, трэба абнавіць або спампаваць яе нанова</value>
+  </data>
+  <data name="missing_beatmap_for_replay" xml:space="preserve">
+    <value>У цябе няма бітмапа для гэтага паўтору</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_immediately" xml:space="preserve">
+    <value>Мультыплэерны сервер хутка вернецца...</value>
+  </data>
+  <data name="multiplayer_server_shutting_down_remaining" xml:space="preserve">
+    <value>Мультыплэерны сервер перазапусціцца праз {0}</value>
+  </data>
+  <data name="no_autoplay_mod" xml:space="preserve">
+    <value>У бягучым рэжыме гульні няма мода аўтагульні!</value>
+  </data>
+  <data name="reading_collections" xml:space="preserve">
+    <value>Чытанне калекцый...</value>
+  </data>
+  <data name="running_tasks" xml:space="preserve">
+    <value>Актыўныя задачы</value>
+  </data>
+  <data name="score_overlay_disabled" xml:space="preserve">
+    <value>Накладанне выніку зараз адключана. Пераключыць яго можна клавішай {0}</value>
+  </data>
+  <data name="screenshot_saved" xml:space="preserve">
+    <value>Здымак экрана захаваны! Націсні, каб паглядзець.
+{0}</value>
+  </data>
+  <data name="screenshot_too_many_uploads" xml:space="preserve">
+    <value>Ты занадта хутка загружаеш здымкі экрана!</value>
+  </data>
+  <data name="screenshot_upload_failure" xml:space="preserve">
+    <value>Не ўдалося загрузіць здымак экрана</value>
+  </data>
+  <data name="screenshot_upload_success" xml:space="preserve">
+    <value>Здымак экрана загружаны! Спасылка скапіравана ў буфер абмену</value>
+  </data>
+  <data name="subsequent_messages_logged" xml:space="preserve">
+    <value>Наступныя паведамленні запісаны ў журнал. Націсні, каб адкрыць файлы журнала</value>
+  </data>
+  <data name="tablet_support_disabled_due_to_error" xml:space="preserve">
+    <value>Падтрымка планшэта адключана праз памылку: «{0}»</value>
+  </data>
+  <data name="unsupported_link_type" xml:space="preserve">
+    <value>Гэты тып спасылак пакуль не падтрымліваецца!</value>
+  </data>
+  <data name="unsupported_or_dangerous_url_protocol" xml:space="preserve">
+    <value>URL {0} мае неподдзерживаемы або небяспечны пратакол і не будзе адкрыты</value>
+  </data>
+  <data name="update_available" xml:space="preserve">
+    <value>Знойдзены новы рэліз type!beat ({0} → {1})</value>
+  </data>
+  <data name="update_available_manual_install" xml:space="preserve">
+    <value>Націсні тут, каб спампаваць новую версію, якую можна ўсталяваць паверх існуючай</value>
+  </data>
+  <data name="update_available_package_managed" xml:space="preserve">
+    <value>Звярніся да пакетнага менеджара або пастаўшчыка, каб абнавіць type!beat!</value>
+  </data>
+  <data name="update_ready_to_install" xml:space="preserve">
+    <value>Абнаўленне гатова да ўсталёўкі. Націсні, каб перазапусціць!</value>
+  </data>
+  <data name="uploading_screenshot" xml:space="preserve">
+    <value>Загрузка здымка экрана...</value>
   </data>
 </root>
