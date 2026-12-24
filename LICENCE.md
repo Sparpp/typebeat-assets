@@ -15,7 +15,7 @@ written permission.
 
 ## Other people's files
 
-Some pictures, fonts and sounds come from other people and stay under their own licences, all of which allow
+Some pictures, fonts and one sound come from other people and stay under their own licences, all of which allow
 commercial use. Those licences, not this one, set how you may use those files, and each licence ships beside
 the files it covers:
 
@@ -27,9 +27,6 @@ the files it covers:
   Fonts/Venera and the Gameplay/Fonts counter digits: the LICENCE file in each font folder. Under that licence
   the fonts may not be sold by themselves.
 - Inter (SIL Open Font Licence 1.1, Fonts/Inter/OFL.txt) and Noto (Apache-2.0, Fonts/Noto/LICENSE.txt).
-- Five sounds are CC0 1.0 recordings from Freesound (public domain dedication; no notice is required, they are
-  listed so nobody mistakes them for type!beat's own): Samples/Menu/osu-logo-select.wav, button-play-select.wav
-  and button-default-select.wav are "Spacey 1up/Power up" by GameAudio (https://freesound.org/people/GameAudio/sounds/220173/),
-  retuned; Samples/SongSelect/confirm-selection.wav is "resonant reverb pop layers" by Saltbearer
-  (https://freesound.org/people/Saltbearer/sounds/476007/); Samples/Gameplay/restart.wav is "record rewind" by
-  richienoodles (https://freesound.org/people/richienoodles/sounds/178555/).
+- Samples/Gameplay/restart.wav is "record rewind" by richienoodles
+  (https://freesound.org/people/richienoodles/sounds/178555/), a CC0 1.0 recording from Freesound (public domain
+  dedication; no notice is required, it is listed so nobody mistakes it for type!beat's own).
