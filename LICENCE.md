@@ -27,6 +27,6 @@ the files it covers:
   Fonts/Venera and the Gameplay/Fonts counter digits: the LICENCE file in each font folder. Under that licence
   the fonts may not be sold by themselves.
 - Inter (SIL Open Font Licence 1.1, Fonts/Inter/OFL.txt) and Noto (Apache-2.0, Fonts/Noto/LICENSE.txt).
-- Samples/SongSelect/confirm-selection.wav: "card-fan-2" from Kenney's "54 casino sound effects"
+- Samples/SongSelect/confirm-selection.wav: "card-place-1" from Kenney's "54 casino sound effects"
   (https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips), released under CC0 1.0 (public
   domain dedication). No notice is required; it is listed here so nobody mistakes it for type!beat's own.
