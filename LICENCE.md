@@ -29,6 +29,6 @@ the files it covers:
 - Inter (SIL Open Font Licence 1.1, Fonts/Inter/OFL.txt) and Noto (Apache-2.0, Fonts/Noto/LICENSE.txt).
 - Samples/Gameplay/restart.wav is "record rewind" by richienoodles
   (https://freesound.org/people/richienoodles/sounds/178555/), and Samples/SongSelect/confirm-selection.wav is
-  "Sonar Ping" by SamsterBirdies (https://freesound.org/people/SamsterBirdies/sounds/539957/), retuned, trimmed
-  and with its reverb reduced. Both are CC0 1.0 recordings from Freesound (public domain dedications; no notice is
+  "Sonar Ping" by SamsterBirdies (https://freesound.org/people/SamsterBirdies/sounds/539957/), retuned, trimmed,
+  with its reverb reduced and two quieter repeats added. Both are CC0 1.0 recordings from Freesound (public domain dedications; no notice is
   required, they are listed so nobody mistakes them for type!beat's own).
