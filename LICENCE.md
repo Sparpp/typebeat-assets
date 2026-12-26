@@ -38,8 +38,9 @@ the files it covers:
   - Samples/UI/card-hover.wav: one flick from "Flicking a playing card" by PhenixTheCat (https://freesound.org/people/PhenixTheCat/sounds/841390/).
   - Samples/SongSelect/leaderboard-score.wav, and leaderboard-score-1 to -4 cut from it: a riffle from "card flipping.aif" by trundlefly (https://freesound.org/people/trundlefly/sounds/196575/).
   - Samples/UI/shutter.wav: "Canon 550d dslr shutter.wav" by tom_woysky (https://freesound.org/people/tom_woysky/sounds/232684/).
-  - Samples/Keyboard: key-press-1, key-press-2, key-press-3, key-press-4, key-caps and select-word by StavSounds
-    (https://freesound.org/people/StavSounds/sounds/766630/, 766628, 766631, 766639, 766635 and 766640); key-confirm by Sadiquecat
+  - Samples/Keyboard: key-press-1 to key-press-4, each with its own effect, from "Razer Yellow Linear Switch Click" by loganzsound
+    (https://freesound.org/people/loganzsound/sounds/878280/); key-caps and select-word by StavSounds
+    (https://freesound.org/people/StavSounds/sounds/766635/ and 766640); key-confirm by Sadiquecat
     (https://freesound.org/people/Sadiquecat/sounds/789630/); key-delete by yottasounds (https://freesound.org/people/yottasounds/sounds/380141/); key-movement by
     alpinemesh (https://freesound.org/people/alpinemesh/sounds/627647/).
   From Kenney (kenney.nl):
