@@ -27,7 +27,7 @@ the files it covers:
   Fonts/Venera and the Gameplay/Fonts counter digits: the LICENCE file in each font folder. Under that licence
   the fonts may not be sold by themselves.
 - Inter (SIL Open Font Licence 1.1, Fonts/Inter/OFL.txt) and Noto (Apache-2.0, Fonts/Noto/LICENSE.txt).
-- 23 sound files are built on recordings released under CC0 1.0 (public domain dedications; no notice is required,
+- 27 sound files are built on recordings released under CC0 1.0 (public domain dedications; no notice is required,
   they are listed so nobody mistakes them for type!beat's own), trimmed, retuned or layered with type!beat's own
   processing. From Freesound:
   - Samples/Gameplay/restart.wav: a button press and rewind by Sassaby (https://freesound.org/people/Sassaby/sounds/469897/).
@@ -36,7 +36,7 @@ the files it covers:
   - Samples/Menu/osu-logo-select.wav, button-play-select.wav and button-default-select.wav: "Zippo Click" by
     bangcorrupt (https://freesound.org/people/bangcorrupt/sounds/833248/), with a type!beat electronic tail.
   - Samples/UI/card-hover.wav: one flick from "Flicking a playing card" by PhenixTheCat (https://freesound.org/people/PhenixTheCat/sounds/841390/).
-  - Samples/SongSelect/leaderboard-score.wav: a riffle from "card flipping.aif" by trundlefly (https://freesound.org/people/trundlefly/sounds/196575/).
+  - Samples/SongSelect/leaderboard-score.wav, and leaderboard-score-1 to -4 cut from it: a riffle from "card flipping.aif" by trundlefly (https://freesound.org/people/trundlefly/sounds/196575/).
   - Samples/UI/shutter.wav: "Canon 550d dslr shutter.wav" by tom_woysky (https://freesound.org/people/tom_woysky/sounds/232684/).
   - Samples/Keyboard: key-press-1, key-press-2, key-press-3, key-press-4, key-caps and select-word by StavSounds
     (https://freesound.org/people/StavSounds/sounds/766630/, 766628, 766631, 766639, 766635 and 766640); key-confirm by Sadiquecat
