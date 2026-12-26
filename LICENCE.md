@@ -13,6 +13,9 @@ reserved. You may download the typebeat.Game.Resources package to build and run 
 the files here. You may not copy, change, redistribute or sell them, or use them in anything else, without
 written permission.
 
+Textures/Icons/Mods/mod-fletcher.png is an exception: it is reduced from a photo, and type!beat claims no rights
+in that photo.
+
 ## Other people's files
 
 Some pictures, fonts and sounds come from other people and stay under their own licences, all of which allow
@@ -20,7 +23,8 @@ commercial use. Those licences, not this one, set how you may use those files, a
 the files it covers:
 
 - Icons drawn from Iconoir, Tabler Icons, Phosphor, Huge Icons, Humbleicons, Lucide, Majesticons, Meteor Icons,
-  Myna UI Icons and IconOven (MIT), and from MingCute and Material Symbols (Apache-2.0), with any changes noted:
+  Myna UI Icons and IconOven (MIT), and from MingCute, Material Symbols and Material Design Icons (Apache-2.0),
+  with any changes noted:
   Textures/LICENCE-ICONS.txt.
 - Country flags from flag-icons by Panayiotis Lipiridis (MIT): Textures/Flags/LICENCE-flag-icons.txt.
 - Sora and Michroma (SIL Open Font Licence 1.1), drawn as the picture fonts in Fonts/Torus, Fonts/Torus-Alternate,
