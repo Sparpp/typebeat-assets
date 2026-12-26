@@ -11,6 +11,7 @@ Huge Icons
 Humbleicons
   Icons/Mods/mod-daycore.png: sun
   Icons/Mods/mod-relax.png: coffee
+  Icons/Mods/mod-wind-down.png: wind, turned upside down and mirrored
   Icons/Mods/mod-wind-up.png: wind
   Cursor/menu-cursor-additive.png: cursor (changed: filled white)
   Cursor/menu-cursor.png: cursor (changed: filled dark with a white border, two corners rounded)
@@ -62,7 +63,6 @@ Phosphor
   Icons/BeatmapDetails/bpm.png: metronome-fill
   Icons/Mods/mod-nightcore.png: headphones-fill
   Icons/Mods/mod-sudden-death.png: skull
-  Icons/Mods/mod-wind-down.png: wind-bold, mirrored
 
 Tabler Icons
   Icons/LeftCircle.png: circle-chevron-left
